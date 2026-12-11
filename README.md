@@ -1,5 +1,7 @@
 # 漏洞研究综述助手（vuln-review-agent）
 
+[![tests](https://github.com/JaceyX/vuln-survey-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/JaceyX/vuln-survey-agent/actions/workflows/tests.yml)
+
 面向漏洞研究方向的**可核验文献综述系统**：多 Agent 编排 + MCP 工具 + 引用逐条落地到 `chunk_id`，审稿不通过就驳回重写，而不是把一堆看着像论文的段落直接吐给你。
 
 ## 当前状态（别信空话，看这张表）
