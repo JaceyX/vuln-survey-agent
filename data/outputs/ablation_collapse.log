@@ -1,0 +1,20 @@
+collapse: 55 facet(s)
+{
+  "facets": 55,
+  "raw": {
+    "r10": 0.2636,
+    "r20": 0.3909,
+    "mrr": 0.2208
+  },
+  "collapsed_nofuse": {
+    "r20": 0.5273
+  },
+  "fused": {
+    "r20": 0.5909
+  },
+  "dup_slots_avg": 7.13,
+  "dup_slots_median": 7,
+  "facets_all_dup": 51,
+  "seconds": 17.0
+}
+report -> data\outputs\ablation_collapse.md

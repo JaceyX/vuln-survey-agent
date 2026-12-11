@@ -1,0 +1,287 @@
+{
+  "topic_id": "T08",
+  "name": "LLM agent repository level issue resolution",
+  "note": "仓库级修 issue / SWE-bench 类",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3769082",
+      "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+      "year": 2025,
+      "venue": "ACM Computing Surveys",
+      "cited_by_count": 256,
+      "paper_id": "doi:10.1145/3769082",
+      "relevance": 6.002
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/access.2026.3704541",
+      "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+      "year": 2026,
+      "venue": "IEEE Access",
+      "cited_by_count": 121,
+      "paper_id": "doi:10.1109/access.2026.3704541",
+      "relevance": 6.732
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3691620.3695537",
+      "title": "Enhancing Automated Program Repair with Solution Design",
+      "year": 2024,
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "cited_by_count": 42,
+      "paper_id": "doi:10.1145/3691620.3695537",
+      "relevance": 9.38
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2026.3684016",
+      "title": "Parameter-Efficient Fine-Tuning With Attributed Patch Semantic Graph for Automated Patch Correctness Assessment",
+      "year": 2026,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 8,
+      "paper_id": "doi:10.1109/tse.2026.3684016",
+      "relevance": 6.715
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2509.20491",
+      "title": "SpecDetect4ML: Detecting Non-Local ML Code Smells with Code Property Graphs",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 7,
+      "paper_id": "doi:10.48550/arxiv.2509.20491",
+      "relevance": 7.984
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icst69053.2026.00041",
+      "title": "Improving Automated Patch Correctness Assessment by Designing LLM-Based Oracles",
+      "year": 2026,
+      "venue": "IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+      "cited_by_count": 1,
+      "paper_id": "doi:10.1109/icst69053.2026.00041",
+      "relevance": 5.545
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "SIExBench: A Benchmark for Automated Repair of Sensitive Information Exposure",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2611.10776",
+      "relevance": 16.686
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Trojan Horse: Automated Repository Poisoning against Coding Agents",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2610.23109",
+      "relevance": 13.234
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "From Trace to Line: LLM Agent for Real-World OSS Vulnerability Localization",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2510.02389",
+      "relevance": 11.913
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "LLM Agents for Bug Localization in Cloud-Native Network Functions via Code Property Graphs",
+      "year": 2026,
+      "venue": "Helda - University of Helsinki Institutional Repository",
+      "cited_by_count": 0,
+      "paper_id": "openalex:W7197134613",
+      "relevance": 11.381
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "AgentXploit: Autonomous Repository-to-Runtime Red-Teaming for AI Agents",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2609.31318",
+      "relevance": 11.033
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Context Matters: Repository-Aware Security Analysis of the Agent Skill Ecosystem",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2603.16572",
+      "relevance": 9.565
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T08-F0",
+      "route": "主题主干",
+      "query": "LLM agent repository level issue resolution",
+      "must_cite": [
+        "arxiv:2612.04546",
+        "arxiv:2612.11350"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3769082",
+          "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+          "year": 2025,
+          "cited_by_count": 256
+        },
+        {
+          "paper_id": "doi:10.1109/access.2026.3704541",
+          "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+          "year": 2026,
+          "cited_by_count": 121
+        },
+        {
+          "paper_id": "doi:10.1145/3691620.3695537",
+          "title": "Enhancing Automated Program Repair with Solution Design",
+          "year": 2024,
+          "cited_by_count": 42
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2026.3684016",
+          "title": "Parameter-Efficient Fine-Tuning With Attributed Patch Semantic Graph for Automated Patch Correctness Assessment",
+          "year": 2026,
+          "cited_by_count": 8
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2509.20491",
+          "title": "SpecDetect4ML: Detecting Non-Local ML Code Smells with Code Property Graphs",
+          "year": 2025,
+          "cited_by_count": 7
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3769082",
+        "doi:10.1109/access.2026.3704541"
+      ],
+      "status": "frozen",
+      "note": "仓级 agent 主干：Hyenas（仓级协作发现）+ SWE-Fuzz（编码 agent 做 fuzz）；原 suggested 全是跑题论文",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T08-F4",
+      "route": "agent / 工具调用",
+      "query": "LLM agent repository level issue resolution agent tool use",
+      "must_cite": [
+        "arxiv:2510.02389",
+        "arxiv:2610.23109"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/access.2026.3704541",
+          "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+          "year": 2026,
+          "cited_by_count": 121
+        },
+        {
+          "paper_id": "arxiv:2610.23109",
+          "title": "Trojan Horse: Automated Repository Poisoning against Coding Agents",
+          "year": 2026,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2510.02389",
+          "title": "From Trace to Line: LLM Agent for Real-World OSS Vulnerability Localization",
+          "year": 2025,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2609.31318",
+          "title": "AgentXploit: Autonomous Repository-to-Runtime Red-Teaming for AI Agents",
+          "year": 2026,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2603.16572",
+          "title": "Context Matters: Repository-Aware Security Analysis of the Agent Skill Ecosystem",
+          "year": 2026,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/access.2026.3704541",
+        "arxiv:2610.23109"
+      ],
+      "status": "frozen",
+      "note": "agent 工具使用：Trace-to-Line（OSS 漏洞定位 agent）+ 仓库投毒攻击",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T08-F9",
+      "route": "补丁与修复",
+      "query": "LLM agent repository level issue resolution patch program repair",
+      "must_cite": [
+        "doi:10.1145/3691620.3695537",
+        "doi:10.1109/icst69053.2026.00041"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3691620.3695537",
+          "title": "Enhancing Automated Program Repair with Solution Design",
+          "year": 2024,
+          "cited_by_count": 42
+        },
+        {
+          "paper_id": "doi:10.1109/icst69053.2026.00041",
+          "title": "Improving Automated Patch Correctness Assessment by Designing LLM-Based Oracles",
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3691620.3695537",
+        "doi:10.1109/icst69053.2026.00041"
+      ],
+      "status": "frozen",
+      "note": "补丁/修复分支：Solution Design APR + LLM 设计补丁正确性评估",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T08-F2",
+      "route": "图 / 程序依赖 / 代码表示",
+      "query": "LLM agent repository level issue resolution graph code property graph",
+      "must_cite": [
+        "openalex:W7197134613",
+        "arxiv:2612.04546"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2509.20491",
+          "title": "SpecDetect4ML: Detecting Non-Local ML Code Smells with Code Property Graphs",
+          "year": 2025,
+          "cited_by_count": 7
+        },
+        {
+          "paper_id": "openalex:W7197134613",
+          "title": "LLM Agents for Bug Localization in Cloud-Native Network Functions via Code Property Graphs",
+          "year": 2026,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "doi:10.48550/arxiv.2509.20491",
+        "openalex:W7197134613"
+      ],
+      "status": "frozen",
+      "note": "去 SpecDetect4ML（ML 代码坏味）；换 Hyenas（仓级漏洞发现，待你复核）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

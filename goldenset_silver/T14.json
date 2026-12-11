@@ -1,0 +1,258 @@
+{
+  "topic_id": "T14",
+  "name": "vulnerability localization",
+  "note": "函数/行级定位",
+  "status": "silver",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse55347.2025.00038",
+      "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+      "year": 2025,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 555,
+      "paper_id": "doi:10.1109/icse55347.2025.00038",
+      "relevance": 1.777
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3468264.3468597",
+      "title": "Vulnerability detection with fine-grained interpretations",
+      "year": 2021,
+      "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+      "cited_by_count": 481,
+      "paper_id": "doi:10.1145/3468264.3468597",
+      "relevance": 1.709
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse48619.2023.00022",
+      "title": "Data Quality for Software Vulnerability Datasets",
+      "year": 2023,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 351,
+      "paper_id": "doi:10.1109/icse48619.2023.00022",
+      "relevance": 1.781
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3639478.3643065",
+      "title": "Prompt-Enhanced Software Vulnerability Detection Using ChatGPT",
+      "year": 2024,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 191,
+      "paper_id": "doi:10.1145/3639478.3643065",
+      "relevance": 1.718
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3510003.3510177",
+      "title": "DEAR: a novel deep learning-based approach for automated program repair",
+      "year": 2022,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 189,
+      "paper_id": "doi:10.1145/3510003.3510177",
+      "relevance": 3.122
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597503.3623345",
+      "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+      "year": 2024,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 153,
+      "paper_id": "doi:10.1145/3597503.3623345",
+      "relevance": 1.706
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2311.12420",
+      "title": "How Far Have We Gone in Vulnerability Detection Using Large Language Models",
+      "year": 2023,
+      "venue": "arXiv",
+      "cited_by_count": 134,
+      "paper_id": "doi:10.48550/arxiv.2311.12420",
+      "relevance": 1.766
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3715004",
+      "title": "Hybrid Automated Program Repair by Combining Large Language Models and Program Analysis",
+      "year": 2025,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "cited_by_count": 101,
+      "paper_id": "doi:10.1145/3715004",
+      "relevance": 3.327
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3551349.3560428",
+      "title": "Reentrancy Vulnerability Detection and Localization: A Deep Learning Based Two-phase Approach",
+      "year": 2022,
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "cited_by_count": 98,
+      "paper_id": "doi:10.1145/3551349.3560428",
+      "relevance": 4.846
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tdsc.2022.3199769",
+      "title": "mVulPreter: A Multi-Granularity Vulnerability Detection System With Interpretations",
+      "year": 2022,
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "cited_by_count": 49,
+      "paper_id": "doi:10.1109/tdsc.2022.3199769",
+      "relevance": 1.874
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2025.3649250",
+      "title": "Evaluating Large Language Models for Line-Level Vulnerability Localization",
+      "year": 2025,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 44,
+      "paper_id": "doi:10.1109/tse.2025.3649250",
+      "relevance": 7.174
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1007/s10515-023-00379-9",
+      "title": "bjXnet: an improved bug localization model based on code property graph and attention mechanism",
+      "year": 2023,
+      "venue": "Automated Software Engineering",
+      "cited_by_count": 25,
+      "paper_id": "doi:10.1007/s10515-023-00379-9",
+      "relevance": 5.677
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T14-F0",
+      "route": "主题主干",
+      "query": "vulnerability localization",
+      "must_cite": [
+        "doi:10.1145/3468264.3468597",
+        "doi:10.1145/3510003.3510177"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/icse55347.2025.00038",
+          "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+          "year": 2025,
+          "cited_by_count": 555
+        },
+        {
+          "paper_id": "doi:10.1145/3468264.3468597",
+          "title": "Vulnerability detection with fine-grained interpretations",
+          "year": 2021,
+          "cited_by_count": 481
+        },
+        {
+          "paper_id": "doi:10.1109/icse48619.2023.00022",
+          "title": "Data Quality for Software Vulnerability Datasets",
+          "year": 2023,
+          "cited_by_count": 351
+        },
+        {
+          "paper_id": "doi:10.1145/3639478.3643065",
+          "title": "Prompt-Enhanced Software Vulnerability Detection Using ChatGPT",
+          "year": 2024,
+          "cited_by_count": 191
+        },
+        {
+          "paper_id": "doi:10.1145/3510003.3510177",
+          "title": "DEAR: a novel deep learning-based approach for automated program repair",
+          "year": 2022,
+          "cited_by_count": 189
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3468264.3468597",
+        "doi:10.1145/3510003.3510177"
+      ]
+    },
+    {
+      "facet_id": "T14-F9",
+      "route": "补丁与修复",
+      "query": "vulnerability localization patch program repair",
+      "must_cite": [
+        "doi:10.1145/3510003.3510177",
+        "doi:10.1145/3715004"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3510003.3510177",
+          "title": "DEAR: a novel deep learning-based approach for automated program repair",
+          "year": 2022,
+          "cited_by_count": 189
+        },
+        {
+          "paper_id": "doi:10.1145/3715004",
+          "title": "Hybrid Automated Program Repair by Combining Large Language Models and Program Analysis",
+          "year": 2025,
+          "cited_by_count": 101
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3510003.3510177",
+        "doi:10.1145/3715004"
+      ]
+    },
+    {
+      "facet_id": "T14-F2",
+      "route": "图 / 程序依赖 / 代码表示",
+      "query": "vulnerability localization graph code property graph",
+      "must_cite": [
+        "doi:10.1145/3597503.3623345",
+        "doi:10.1007/s10515-023-00379-9"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3597503.3623345",
+          "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+          "year": 2024,
+          "cited_by_count": 153
+        },
+        {
+          "paper_id": "doi:10.1007/s10515-023-00379-9",
+          "title": "bjXnet: an improved bug localization model based on code property graph and attention mechanism",
+          "year": 2023,
+          "cited_by_count": 25
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3597503.3623345",
+        "doi:10.1007/s10515-023-00379-9"
+      ]
+    },
+    {
+      "facet_id": "T14-F10",
+      "route": "定位与切片",
+      "query": "vulnerability localization vulnerability localization slicing",
+      "must_cite": [
+        "doi:10.1109/tse.2025.3649250",
+        "doi:10.1145/3551349.3560428"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3551349.3560428",
+          "title": "Reentrancy Vulnerability Detection and Localization: A Deep Learning Based Two-phase Approach",
+          "year": 2022,
+          "cited_by_count": 98
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2025.3649250",
+          "title": "Evaluating Large Language Models for Line-Level Vulnerability Localization",
+          "year": 2025,
+          "cited_by_count": 44
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/tse.2025.3649250",
+        "doi:10.1145/3551349.3560428"
+      ]
+    }
+  ],
+  "note_silver": "must_cite 由 scripts/make_silver.py 从 prefill 复制，未经人工确认，不可对外引用"
+}

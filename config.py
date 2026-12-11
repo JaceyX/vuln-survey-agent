@@ -1,0 +1,37 @@
+"""全局路径与配置。所有可调参数走环境变量，方便本地/容器两套跑法。"""
+from __future__ import annotations
+
+import os
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent          # 项目根（review-agent/）
+DATA = Path(os.getenv("RA_DATA_DIR", ROOT / "data"))
+RAW = DATA / "raw"
+CORPUS = DATA / "corpus"
+INDEX = DATA / "index"
+RUNS = DATA / "runs"
+OUTPUTS = DATA / "outputs"
+
+for _d in (RAW, CORPUS, INDEX, RUNS, OUTPUTS):
+    _d.mkdir(parents=True, exist_ok=True)
+
+# 检索
+TOP_K = int(os.getenv("RA_TOP_K", "20"))
+RERANK_TOP_N = int(os.getenv("RA_RERANK_TOP_N", "50"))
+EMBED_MODEL = os.getenv("RA_EMBED_MODEL", "hashing")  # hashing | bge-m3
+RERANK_MODEL = os.getenv("RA_RERANK_MODEL", "")      # 空 = 不重排（W2 接 bge-reranker-v2-m3）
+
+# 存储
+STORE = os.getenv("RA_STORE", "local")               # local | milvus
+INDEX_NAME = os.getenv("RA_INDEX_NAME", "local")     # 本地索引目录名；demo 用 "demo"，别覆盖生产索引
+MILVUS_URI = os.getenv("RA_MILVUS_URI", "http://localhost:19530")
+COLLECTION = os.getenv("RA_COLLECTION", "vuln_review_chunks")
+
+# 模型
+LLM_BASE_URL = os.getenv("RA_LLM_BASE_URL", "")
+LLM_API_KEY = os.getenv("RA_LLM_API_KEY", "")
+LLM_MODEL = os.getenv("RA_LLM_MODEL", "")
+LLM_TIMEOUT = int(os.getenv("RA_LLM_TIMEOUT", "120"))
+
+# 语料规模目标（写进报告，不参与计算）
+TARGET_PAPERS = int(os.getenv("RA_TARGET_PAPERS", "300"))

@@ -1,0 +1,227 @@
+{
+  "topic_id": "T02",
+  "name": "dataset leakage and benchmark validity in vulnerability detection",
+  "note": "数据集泄漏、重复函数、评测口径失效",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.18653/v1/2022.acl-long.297",
+      "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+      "year": 2022,
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "cited_by_count": 899,
+      "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+      "relevance": 5.995
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse55347.2025.00038",
+      "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+      "year": 2025,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 555,
+      "paper_id": "doi:10.1109/icse55347.2025.00038",
+      "relevance": 6.696
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3607199.3607242",
+      "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection",
+      "year": 2023,
+      "venue": "International Symposium on Research in Attacks, Intrusions and Defenses (RAID)",
+      "cited_by_count": 531,
+      "paper_id": "doi:10.1145/3607199.3607242",
+      "relevance": 7.494
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3769082",
+      "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+      "year": 2025,
+      "venue": "ACM Computing Surveys",
+      "cited_by_count": 256,
+      "paper_id": "doi:10.1145/3769082",
+      "relevance": 6.6
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse-seip52600.2021.00020",
+      "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+      "year": 2021,
+      "venue": "IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+      "cited_by_count": 256,
+      "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+      "relevance": 6.234
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/access.2025.3546700",
+      "title": "Finetuning Large Language Models for Vulnerability Detection",
+      "year": 2025,
+      "venue": "IEEE Access",
+      "cited_by_count": 171,
+      "paper_id": "doi:10.1109/access.2025.3546700",
+      "relevance": 6.177
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2311.12420",
+      "title": "How Far Have We Gone in Vulnerability Detection Using Large Language Models",
+      "year": 2023,
+      "venue": "arXiv",
+      "cited_by_count": 134,
+      "paper_id": "doi:10.48550/arxiv.2311.12420",
+      "relevance": 7.708
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2304.07232",
+      "title": "Evaluation of ChatGPT Model for Vulnerability Detection",
+      "year": 2023,
+      "venue": "arXiv",
+      "cited_by_count": 129,
+      "paper_id": "doi:10.48550/arxiv.2304.07232",
+      "relevance": 6.296
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/access.2026.3704541",
+      "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+      "year": 2026,
+      "venue": "IEEE Access",
+      "cited_by_count": 121,
+      "paper_id": "doi:10.1109/access.2026.3704541",
+      "relevance": 8.264
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tifs.2021.3139777",
+      "title": "Gradient Leakage Attack Resilient Deep Learning",
+      "year": 2021,
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "cited_by_count": 95,
+      "paper_id": "doi:10.1109/tifs.2021.3139777",
+      "relevance": 6.334
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2502.06215",
+      "title": "LessLeak-Bench: A First Investigation of Data Leakage in LLMs Across 83 Software Engineering Benchmarks",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 86,
+      "paper_id": "doi:10.48550/arxiv.2502.06215",
+      "relevance": 13.213
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2406.07595",
+      "title": "VulDetectBench: Evaluating the Deep Capability of Vulnerability Detection with Large Language Models",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 75,
+      "paper_id": "doi:10.48550/arxiv.2406.07595",
+      "relevance": 6.919
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T02-F0",
+      "route": "主题主干",
+      "query": "dataset leakage and benchmark validity in vulnerability detection",
+      "must_cite": [
+        "doi:10.1145/3607199.3607242",
+        "doi:10.48550/arxiv.2502.06215"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+          "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+          "year": 2022,
+          "cited_by_count": 899
+        },
+        {
+          "paper_id": "doi:10.1109/icse55347.2025.00038",
+          "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+          "year": 2025,
+          "cited_by_count": 555
+        },
+        {
+          "paper_id": "doi:10.1145/3607199.3607242",
+          "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection",
+          "year": 2023,
+          "cited_by_count": 531
+        },
+        {
+          "paper_id": "doi:10.1145/3769082",
+          "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+          "year": 2025,
+          "cited_by_count": 256
+        },
+        {
+          "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+          "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+          "year": 2021,
+          "cited_by_count": 256
+        }
+      ],
+      "prefill": [
+        "doi:10.18653/v1/2022.acl-long.297",
+        "doi:10.1145/3607199.3607242"
+      ],
+      "status": "frozen",
+      "note": "去 LexGLUE（法律基准）；换 LessLeak-Bench（数据泄漏，检索名次 14）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T02-F5",
+      "route": "基准与数据集",
+      "query": "dataset leakage and benchmark validity in vulnerability detection benchmark dataset",
+      "must_cite": [
+        "doi:10.1145/3607199.3607242",
+        "doi:10.1109/icse48619.2023.00022"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+          "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+          "year": 2022,
+          "cited_by_count": 899
+        },
+        {
+          "paper_id": "doi:10.1145/3607199.3607242",
+          "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection",
+          "year": 2023,
+          "cited_by_count": 531
+        },
+        {
+          "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+          "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+          "year": 2021,
+          "cited_by_count": 256
+        },
+        {
+          "paper_id": "doi:10.1109/tifs.2021.3139777",
+          "title": "Gradient Leakage Attack Resilient Deep Learning",
+          "year": 2021,
+          "cited_by_count": 95
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2502.06215",
+          "title": "LessLeak-Bench: A First Investigation of Data Leakage in LLMs Across 83 Software Engineering Benchmarks",
+          "year": 2025,
+          "cited_by_count": 86
+        }
+      ],
+      "prefill": [
+        "doi:10.18653/v1/2022.acl-long.297",
+        "doi:10.1145/3607199.3607242"
+      ],
+      "status": "frozen",
+      "note": "去 LexGLUE；换 Data Quality for Software Vulnerability Datasets（名次 28）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

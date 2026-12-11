@@ -1,0 +1,105 @@
+"""评测指标：全部可复算，不许出现"平均分 4.2"这种没法追的口径。
+
+指标：
+- recall_at_k      关键论文召回率（按主题平均）
+- mrr              平均倒数排名，衡量"关键论文排多前"
+- citation_stats   引用核验通过率 + 引用准确率（后者需人工标注，这里只算前者）
+- coverage         覆盖度：每个子问题的 claim 数
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+CITE_RE = re.compile(r"\[([A-Za-z0-9_.:\-/]+#[a-z]+#\d+)\]")
+
+
+def recall_at_k(retrieved_ids: list[str], must_cite: list[str], k: int = 20) -> float:
+    if not must_cite:
+        return 0.0
+    top = set(retrieved_ids[:k])
+    hit = sum(1 for pid in must_cite if pid in top)
+    return round(hit / len(must_cite), 4)
+
+
+def mrr(retrieved_ids: list[str], must_cite: list[str]) -> float:
+    if not must_cite:
+        return 0.0
+    must = set(must_cite)
+    for rank, pid in enumerate(retrieved_ids, start=1):
+        if pid in must:
+            return round(1.0 / rank, 4)
+    return 0.0
+
+
+def dedupe_ids(ids: list[str]) -> list[str]:
+    """检索结果按 paper 级去重，保留首次出现顺序。"""
+    seen, out = set(), []
+    for pid in ids:
+        if pid not in seen:
+            seen.add(pid)
+            out.append(pid)
+    return out
+
+
+def citation_stats(draft: str, valid_chunk_ids: set[str]) -> dict:
+    cited = CITE_RE.findall(draft)
+    total = len(cited)
+    if total == 0:
+        # 一条引用都没写 ≠ 引用全错。这里必须给 None：早先返回 0.0，
+        # 把"模型根本没挂引用"算成"核验通过率 0%"，聚合时会把真实通过率往下拽。
+        return {"total": 0, "invalid": 0, "pass_rate": None, "invalid_ids": []}
+    invalid = [c for c in cited if c not in valid_chunk_ids]
+    return {
+        "total": total,
+        "invalid": len(invalid),
+        "pass_rate": round(1 - len(invalid) / total, 4),
+        "invalid_ids": invalid[:10],
+    }
+
+
+def evaluate_topic(topic: dict, retrieved_ids: list[str], draft: str, valid_chunk_ids: set[str]) -> dict:
+    ids = dedupe_ids(retrieved_ids)
+    return {
+        "topic_id": topic["topic_id"],
+        "recall@10": recall_at_k(ids, topic.get("must_cite", []), 10),
+        "recall@20": recall_at_k(ids, topic.get("must_cite", []), 20),
+        "mrr": mrr(ids, topic.get("must_cite", [])),
+        "citations": citation_stats(draft, valid_chunk_ids),
+        "must_cite": len(topic.get("must_cite", [])),
+    }
+
+
+def aggregate(rows: list[dict]) -> dict:
+    if not rows:
+        return {}
+    n = len(rows)
+    with_cites = [r for r in rows if r["citations"]["total"] and r["citations"]["pass_rate"] is not None]
+    return {
+        "topics": n,
+        "recall@10": round(sum(r["recall@10"] for r in rows) / n, 4),
+        "recall@20": round(sum(r["recall@20"] for r in rows) / n, 4),
+        "mrr": round(sum(r["mrr"] for r in rows) / n, 4),
+        # 没跑生成时不该显示 0.0，那是"没测"不是"全错"；一条引用都没挂的草稿也不参与平均
+        "citation_pass_rate": (
+            round(sum(r["citations"]["pass_rate"] for r in with_cites) / len(with_cites), 4)
+            if with_cites else None
+        ),
+        "topics_with_citations": len(with_cites),
+    }
+
+
+def load_goldenset(path: str | Path) -> list[dict]:
+    """goldenset 目录下每条一个 JSON：{topic_id, name, must_cite[], evidence[], note}"""
+    path = Path(path)
+    return [json.loads(p.read_text(encoding="utf-8")) for p in sorted(path.glob("*.json"))]
+
+
+def to_markdown(report: dict, path: str | Path) -> Path:
+    path = Path(path)
+    lines = ["# 评测报告", "", "| 指标 | 值 |", "|---|---|"]
+    for key, value in report.items():
+        lines.append(f"| {key} | {value} |")
+    path.write_text("\n".join(lines), encoding="utf-8")
+    return path

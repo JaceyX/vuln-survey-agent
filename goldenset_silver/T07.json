@@ -1,0 +1,249 @@
+{
+  "topic_id": "T07",
+  "name": "patch correctness assessment",
+  "note": "补丁正确性判定，含过拟合补丁",
+  "status": "silver",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3505247",
+      "title": "Context-Aware Code Change Embedding for Better Patch Correctness Assessment",
+      "year": 2022,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "cited_by_count": 89,
+      "paper_id": "doi:10.1145/3505247",
+      "relevance": 12.558
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2023.3255177",
+      "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+      "year": 2023,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 67,
+      "paper_id": "doi:10.1109/tse.2023.3255177",
+      "relevance": 8.543
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2024.3354969",
+      "title": "APPT: Boosting Automated Patch Correctness Prediction via Fine-Tuning Pre-Trained Models",
+      "year": 2024,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 59,
+      "paper_id": "doi:10.1109/tse.2024.3354969",
+      "relevance": 8.454
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3533767.3534368",
+      "title": "Patch correctness assessment in automated program repair based on the impact of patches on production and test code",
+      "year": 2022,
+      "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+      "cited_by_count": 57,
+      "paper_id": "doi:10.1145/3533767.3534368",
+      "relevance": 12.753
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3551349.3556914",
+      "title": "Is this Change the Answer to that Problem? Correlating Descriptions of Bug and Code Changes for Evaluating Patch Correctness",
+      "year": 2022,
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "cited_by_count": 54,
+      "paper_id": "doi:10.1145/3551349.3556914",
+      "relevance": 13.432
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3511096",
+      "title": "Predicting Patch Correctness Based on the Similarity of Failing Test Cases",
+      "year": 2022,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "cited_by_count": 51,
+      "paper_id": "doi:10.1145/3511096",
+      "relevance": 8.829
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2024.3452252",
+      "title": "Leveraging Large Language Model for Automatic Patch Correctness Assessment",
+      "year": 2024,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 46,
+      "paper_id": "doi:10.1109/tse.2024.3452252",
+      "relevance": 10.121
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3611643.3616331",
+      "title": "A Large-Scale Empirical Review of Patch Correctness Checking Approaches",
+      "year": 2023,
+      "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+      "cited_by_count": 41,
+      "paper_id": "doi:10.1145/3611643.3616331",
+      "relevance": 7.311
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3702972",
+      "title": "Patch Correctness Assessment: A Survey",
+      "year": 2025,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "cited_by_count": 26,
+      "paper_id": "doi:10.1145/3702972",
+      "relevance": 10.869
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2303.00202",
+      "title": "PatchZero: Zero-Shot Automatic Patch Correctness Assessment",
+      "year": 2023,
+      "venue": "arXiv",
+      "cited_by_count": 20,
+      "paper_id": "doi:10.48550/arxiv.2303.00202",
+      "relevance": 10.255
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icst60714.2024.00036",
+      "title": "Improving Patch Correctness Analysis via Random Testing and Large Language Models",
+      "year": 2024,
+      "venue": "IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+      "cited_by_count": 17,
+      "paper_id": "doi:10.1109/icst60714.2024.00036",
+      "relevance": 11.224
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2023.3332732",
+      "title": "PatchDiscovery: Patch Presence Test for Identifying Binary Vulnerabilities Based on Key Basic Blocks",
+      "year": 2023,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 17,
+      "paper_id": "doi:10.1109/tse.2023.3332732",
+      "relevance": 4.331
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T07-F0",
+      "route": "主题主干",
+      "query": "patch correctness assessment",
+      "must_cite": [
+        "doi:10.1145/3505247",
+        "doi:10.1109/tse.2023.3255177"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3505247",
+          "title": "Context-Aware Code Change Embedding for Better Patch Correctness Assessment",
+          "year": 2022,
+          "cited_by_count": 89
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2023.3255177",
+          "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+          "year": 2023,
+          "cited_by_count": 67
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2024.3354969",
+          "title": "APPT: Boosting Automated Patch Correctness Prediction via Fine-Tuning Pre-Trained Models",
+          "year": 2024,
+          "cited_by_count": 59
+        },
+        {
+          "paper_id": "doi:10.1145/3533767.3534368",
+          "title": "Patch correctness assessment in automated program repair based on the impact of patches on production and test code",
+          "year": 2022,
+          "cited_by_count": 57
+        },
+        {
+          "paper_id": "doi:10.1145/3551349.3556914",
+          "title": "Is this Change the Answer to that Problem? Correlating Descriptions of Bug and Code Changes for Evaluating Patch Correctness",
+          "year": 2022,
+          "cited_by_count": 54
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3505247",
+        "doi:10.1109/tse.2023.3255177"
+      ]
+    },
+    {
+      "facet_id": "T07-F9",
+      "route": "补丁与修复",
+      "query": "patch correctness assessment patch program repair",
+      "must_cite": [
+        "doi:10.1145/3505247",
+        "doi:10.1109/tse.2023.3255177"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3505247",
+          "title": "Context-Aware Code Change Embedding for Better Patch Correctness Assessment",
+          "year": 2022,
+          "cited_by_count": 89
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2023.3255177",
+          "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+          "year": 2023,
+          "cited_by_count": 67
+        },
+        {
+          "paper_id": "doi:10.1145/3533767.3534368",
+          "title": "Patch correctness assessment in automated program repair based on the impact of patches on production and test code",
+          "year": 2022,
+          "cited_by_count": 57
+        },
+        {
+          "paper_id": "doi:10.1145/3551349.3556914",
+          "title": "Is this Change the Answer to that Problem? Correlating Descriptions of Bug and Code Changes for Evaluating Patch Correctness",
+          "year": 2022,
+          "cited_by_count": 54
+        },
+        {
+          "paper_id": "doi:10.1145/3511096",
+          "title": "Predicting Patch Correctness Based on the Similarity of Failing Test Cases",
+          "year": 2022,
+          "cited_by_count": 51
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3505247",
+        "doi:10.1109/tse.2023.3255177"
+      ]
+    },
+    {
+      "facet_id": "T07-F3",
+      "route": "prompt 与微调",
+      "query": "patch correctness assessment fine-tuning prompt",
+      "must_cite": [
+        "doi:10.1109/tse.2024.3354969",
+        "doi:10.48550/arxiv.2303.00202"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/tse.2024.3354969",
+          "title": "APPT: Boosting Automated Patch Correctness Prediction via Fine-Tuning Pre-Trained Models",
+          "year": 2024,
+          "cited_by_count": 59
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2303.00202",
+          "title": "PatchZero: Zero-Shot Automatic Patch Correctness Assessment",
+          "year": 2023,
+          "cited_by_count": 20
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/tse.2024.3354969",
+        "doi:10.48550/arxiv.2303.00202"
+      ]
+    }
+  ],
+  "note_silver": "must_cite 由 scripts/make_silver.py 从 prefill 复制，未经人工确认，不可对外引用"
+}

@@ -1,0 +1,257 @@
+{
+  "topic_id": "T05",
+  "name": "static analysis false positive suppression",
+  "note": "告警降噪、triage、开发者反馈闭环",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3769082",
+      "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+      "year": 2025,
+      "venue": "ACM Computing Surveys",
+      "cited_by_count": 256,
+      "paper_id": "doi:10.1145/3769082",
+      "relevance": 9.715
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse-seip52600.2021.00020",
+      "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+      "year": 2021,
+      "venue": "IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+      "cited_by_count": 256,
+      "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+      "relevance": 8.102
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/issrew60843.2023.00058",
+      "title": "Software Vulnerability Detection using Large Language Models",
+      "year": 2023,
+      "venue": "IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW)",
+      "cited_by_count": 193,
+      "paper_id": "doi:10.1109/issrew60843.2023.00058",
+      "relevance": 8.093
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3611643.3613078",
+      "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+      "year": 2023,
+      "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+      "cited_by_count": 105,
+      "paper_id": "doi:10.1145/3611643.3613078",
+      "relevance": 8.819
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2023.3329667",
+      "title": "Mitigating False Positive Static Analysis Warnings: Progress, Challenges, and Opportunities",
+      "year": 2023,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 94,
+      "paper_id": "doi:10.1109/tse.2023.3329667",
+      "relevance": 13.748
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3510003.3510153",
+      "title": "Learning to reduce false positives in analytic bug detectors",
+      "year": 2022,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 85,
+      "paper_id": "doi:10.1145/3510003.3510153",
+      "relevance": 11.255
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1007/978-3-031-98208-8_15",
+      "title": "CASTLE: Benchmarking Dataset for Static Code Analyzers and LLMs Towards CWE Detection",
+      "year": 2025,
+      "venue": "Lecture notes in computer science",
+      "cited_by_count": 46,
+      "paper_id": "doi:10.1007/978-3-031-98208-8_15",
+      "relevance": 7.463
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3664646.3664777",
+      "title": "Effectiveness of ChatGPT for Static Analysis: How Far Are We?",
+      "year": 2024,
+      "venue": "ACM International Conference on AI-Powered Software (AIware)",
+      "cited_by_count": 44,
+      "paper_id": "doi:10.1145/3664646.3664777",
+      "relevance": 13.059
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597503.3623321",
+      "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+      "year": 2024,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 42,
+      "paper_id": "doi:10.1145/3597503.3623321",
+      "relevance": 10.307
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3510003.3510166",
+      "title": "Striking a balance: pruning false-positives from static call graphs",
+      "year": 2022,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 36,
+      "paper_id": "doi:10.1145/3510003.3510166",
+      "relevance": 13.728
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3786583.3786910",
+      "title": "Reducing False Positives in Static Bug Detection with LLMs: An Empirical Study in Industry",
+      "year": 2026,
+      "venue": "IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+      "cited_by_count": 36,
+      "paper_id": "doi:10.1145/3786583.3786910",
+      "relevance": 11.04
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse-seet58685.2023.00023",
+      "title": "On the use of static analysis to engage students with software quality improvement: An experience with PMD",
+      "year": 2023,
+      "venue": "IEEE/ACM International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)",
+      "cited_by_count": 30,
+      "paper_id": "doi:10.1109/icse-seet58685.2023.00023",
+      "relevance": 7.153
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T05-F0",
+      "route": "主题主干",
+      "query": "static analysis false positive suppression",
+      "must_cite": [
+        "doi:10.1109/tse.2023.3329667",
+        "doi:10.1145/3611643.3613078"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3769082",
+          "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+          "year": 2025,
+          "cited_by_count": 256
+        },
+        {
+          "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+          "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+          "year": 2021,
+          "cited_by_count": 256
+        },
+        {
+          "paper_id": "doi:10.1109/issrew60843.2023.00058",
+          "title": "Software Vulnerability Detection using Large Language Models",
+          "year": 2023,
+          "cited_by_count": 193
+        },
+        {
+          "paper_id": "doi:10.1145/3611643.3613078",
+          "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+          "year": 2023,
+          "cited_by_count": 105
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2023.3329667",
+          "title": "Mitigating False Positive Static Analysis Warnings: Progress, Challenges, and Opportunities",
+          "year": 2023,
+          "cited_by_count": 94
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3769082",
+        "doi:10.1109/icse-seip52600.2021.00020"
+      ],
+      "status": "frozen",
+      "note": "主题主干：误报抑制综述（TSE 2023）+ 用 LLM 辅助静态分析（ICSE 2023）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T05-F7",
+      "route": "静态分析与告警降噪",
+      "query": "static analysis false positive suppression static analysis false positive",
+      "must_cite": [
+        "doi:10.1145/3510003.3510153",
+        "doi:10.1145/3597503.3623321"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3611643.3613078",
+          "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+          "year": 2023,
+          "cited_by_count": 105
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2023.3329667",
+          "title": "Mitigating False Positive Static Analysis Warnings: Progress, Challenges, and Opportunities",
+          "year": 2023,
+          "cited_by_count": 94
+        },
+        {
+          "paper_id": "doi:10.1145/3510003.3510153",
+          "title": "Learning to reduce false positives in analytic bug detectors",
+          "year": 2022,
+          "cited_by_count": 85
+        },
+        {
+          "paper_id": "doi:10.1145/3664646.3664777",
+          "title": "Effectiveness of ChatGPT for Static Analysis: How Far Are We?",
+          "year": 2024,
+          "cited_by_count": 44
+        },
+        {
+          "paper_id": "doi:10.1145/3597503.3623321",
+          "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+          "year": 2024,
+          "cited_by_count": 42
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3597503.3623321",
+        "doi:10.1145/3611643.3613078"
+      ],
+      "status": "frozen",
+      "note": "告警降噪：Learning to reduce FPs in analytic bug detectors + FuzzSlice（函数级剪枝）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T05-F5",
+      "route": "基准与数据集",
+      "query": "static analysis false positive suppression benchmark dataset",
+      "must_cite": [
+        "doi:10.1109/icse-seip52600.2021.00020",
+        "doi:10.1007/978-3-031-98208-8_15"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+          "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+          "year": 2021,
+          "cited_by_count": 256
+        },
+        {
+          "paper_id": "doi:10.1007/978-3-031-98208-8_15",
+          "title": "CASTLE: Benchmarking Dataset for Static Code Analyzers and LLMs Towards CWE Detection",
+          "year": 2025,
+          "cited_by_count": 46
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/icse-seip52600.2021.00020",
+        "doi:10.1007/978-3-031-98208-8_15"
+      ],
+      "status": "frozen",
+      "note": "基准与数据集：D2A（差分分析造数据集）+ CASTLE（静态分析器/LLM 的 CWE 基准）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

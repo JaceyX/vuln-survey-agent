@@ -1,0 +1,65 @@
+{
+  "topic": "LLM-based vulnerability detection",
+  "cards": {
+    "planner": "vuln-review-planner",
+    "reader": "vuln-review-reader",
+    "synthesizer": "vuln-review-synthesizer",
+    "writer": "vuln-review-writer",
+    "reviewer": "vuln-review-reviewer"
+  },
+  "queries": [
+    "LLM-based vulnerability detection 的检测方法与代表性工作",
+    "LLM-based vulnerability detection 常用数据集与评测口径",
+    "LLM-based vulnerability detection 的修复与缓解策略",
+    "LLM-based vulnerability detection 现有方法的局限与失效场景"
+  ],
+  "readings": 4,
+  "claims": 3,
+  "conflicts": 0,
+  "issues": [
+    {
+      "type": "thin_coverage",
+      "detail": [
+        "全部子问题（总证据 <4 条）"
+      ]
+    }
+  ],
+  "rounds": 1,
+  "draft": "# LLM-based vulnerability detection 研究综述（草稿）\n\n## LLM-based vulnerability detection 的检测方法与代表性工作\n- As discussed in §3.2, we presented three consensuses regarding LLM-based vulnerability detection. [arxiv:2504.13474#results#45]\n- yet, most approaches rely on a single code representation, implicitly as- suming uniform suitability across vulnerability types. [doi:10.48550/arxiv.2610.33756#results#1]\n- As software complexity grows, security vulnerabilities become more frequent and harmful, making automated vulnerability detection essential. [doi:10.1109/tse.2026.3742453#body#0]\n",
+  "cited": 3,
+  "invalid_cited": 0,
+  "status": "completed_with_issues",
+  "trace": [
+    {
+      "stage": "planner",
+      "ms": 2053.8,
+      "ok": true,
+      "note": "2 keys"
+    },
+    {
+      "stage": "reader",
+      "ms": 8767.1,
+      "ok": true,
+      "note": "2 keys"
+    },
+    {
+      "stage": "synthesizer",
+      "ms": 2042.8,
+      "ok": true,
+      "note": "2 keys"
+    },
+    {
+      "stage": "writer",
+      "ms": 2048.3,
+      "ok": true,
+      "note": "3 keys"
+    },
+    {
+      "stage": "reviewer",
+      "ms": 2089.3,
+      "ok": true,
+      "note": "5 keys"
+    }
+  ],
+  "total_ms": 27307.7
+}

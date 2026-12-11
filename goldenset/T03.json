@@ -1,0 +1,227 @@
+{
+  "topic_id": "T03",
+  "name": "graph neural network vulnerability detection code property graph",
+  "note": "CPG/GNN/图表示",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3524842.3527949",
+      "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+      "year": 2022,
+      "venue": "International Conference on Mining Software Repositories (MSR)",
+      "cited_by_count": 379,
+      "paper_id": "doi:10.1145/3524842.3527949",
+      "relevance": 13.323
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tkde.2026.3680353",
+      "title": "Graph Neural Networks for Graphs With Heterophily: A Survey",
+      "year": 2026,
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "cited_by_count": 344,
+      "paper_id": "doi:10.1109/tkde.2026.3680353",
+      "relevance": 14.27
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1016/j.infsof.2021.106576",
+      "title": "BGNN4VD: Constructing Bidirectional Graph Neural-Network for Vulnerability Detection",
+      "year": 2021,
+      "venue": "Information and Software Technology",
+      "cited_by_count": 274,
+      "paper_id": "doi:10.1016/j.infsof.2021.106576",
+      "relevance": 19.53
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3510454.3516865",
+      "title": "ReGVD: Revisiting Graph Neural Networks for Vulnerability Detection",
+      "year": 2022,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 267,
+      "paper_id": "doi:10.1145/3510454.3516865",
+      "relevance": 17.483
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3460120.3484565",
+      "title": "Locally Private Graph Neural Networks",
+      "year": 2021,
+      "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+      "cited_by_count": 178,
+      "paper_id": "doi:10.1145/3460120.3484565",
+      "relevance": 14.629
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3510003.3510219",
+      "title": "MVD: memory-related vulnerability detection based on flow-sensitive graph neural networks",
+      "year": 2022,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 158,
+      "paper_id": "doi:10.1145/3510003.3510219",
+      "relevance": 13.981
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2507.16585",
+      "title": "LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models",
+      "year": 2025,
+      "venue": "USENIX Security Symposium",
+      "cited_by_count": 131,
+      "paper_id": "doi:10.48550/arxiv.2507.16585",
+      "relevance": 13.109
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1016/j.inffus.2024.102748",
+      "title": "Vul-LMGNNs: Fusing language models and online-distilled graph neural networks for code vulnerability detection",
+      "year": 2024,
+      "venue": "Information Fusion",
+      "cited_by_count": 95,
+      "paper_id": "arxiv:2404.14719",
+      "relevance": 17.001
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2024.3427815",
+      "title": "Vulnerability Detection via Multiple-Graph-Based Code Representation",
+      "year": 2024,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 86,
+      "paper_id": "doi:10.1109/tse.2024.3427815",
+      "relevance": 16.22
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/issre52982.2021.00054",
+      "title": "Vu1SPG: Vulnerability detection based on slice property graph representation learning",
+      "year": 2021,
+      "venue": "Proceedings/Proceedings - International Symposium on Software Reliability Engineering",
+      "cited_by_count": 84,
+      "paper_id": "doi:10.1109/issre52982.2021.00054",
+      "relevance": 14.767
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3650212.3652136",
+      "title": "Graph Neural Networks for Vulnerability Detection: A Counterfactual Explanation",
+      "year": 2024,
+      "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+      "cited_by_count": 70,
+      "paper_id": "doi:10.1145/3650212.3652136",
+      "relevance": 15.555
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1016/j.cose.2022.102823",
+      "title": "HyVulDect: A hybrid semantic vulnerability mining system based on graph neural network",
+      "year": 2022,
+      "venue": "Computers & Security",
+      "cited_by_count": 52,
+      "paper_id": "doi:10.1016/j.cose.2022.102823",
+      "relevance": 17.24
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T03-F0",
+      "route": "主题主干",
+      "query": "graph neural network vulnerability detection code property graph",
+      "must_cite": [
+        "doi:10.1145/3524842.3527949",
+        "doi:10.1145/3510454.3516865"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3524842.3527949",
+          "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+          "year": 2022,
+          "cited_by_count": 379
+        },
+        {
+          "paper_id": "doi:10.1109/tkde.2026.3680353",
+          "title": "Graph Neural Networks for Graphs With Heterophily: A Survey",
+          "year": 2026,
+          "cited_by_count": 344
+        },
+        {
+          "paper_id": "doi:10.1016/j.infsof.2021.106576",
+          "title": "BGNN4VD: Constructing Bidirectional Graph Neural-Network for Vulnerability Detection",
+          "year": 2021,
+          "cited_by_count": 274
+        },
+        {
+          "paper_id": "doi:10.1145/3510454.3516865",
+          "title": "ReGVD: Revisiting Graph Neural Networks for Vulnerability Detection",
+          "year": 2022,
+          "cited_by_count": 267
+        },
+        {
+          "paper_id": "doi:10.1145/3460120.3484565",
+          "title": "Locally Private Graph Neural Networks",
+          "year": 2021,
+          "cited_by_count": 178
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3524842.3527949",
+        "doi:10.1145/3510454.3516865"
+      ],
+      "status": "frozen",
+      "note": "GNN 检测主干：LineVD + ReGVD",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T03-F2",
+      "route": "图 / 程序依赖 / 代码表示",
+      "query": "graph neural network vulnerability detection code property graph graph code property graph",
+      "must_cite": [
+        "doi:10.1145/3510454.3516865",
+        "doi:10.1016/j.infsof.2021.106576"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3524842.3527949",
+          "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+          "year": 2022,
+          "cited_by_count": 379
+        },
+        {
+          "paper_id": "doi:10.1109/tkde.2026.3680353",
+          "title": "Graph Neural Networks for Graphs With Heterophily: A Survey",
+          "year": 2026,
+          "cited_by_count": 344
+        },
+        {
+          "paper_id": "doi:10.1016/j.infsof.2021.106576",
+          "title": "BGNN4VD: Constructing Bidirectional Graph Neural-Network for Vulnerability Detection",
+          "year": 2021,
+          "cited_by_count": 274
+        },
+        {
+          "paper_id": "doi:10.1145/3510454.3516865",
+          "title": "ReGVD: Revisiting Graph Neural Networks for Vulnerability Detection",
+          "year": 2022,
+          "cited_by_count": 267
+        },
+        {
+          "paper_id": "doi:10.1145/3460120.3484565",
+          "title": "Locally Private Graph Neural Networks",
+          "year": 2021,
+          "cited_by_count": 178
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3524842.3527949",
+        "doi:10.1145/3510454.3516865"
+      ],
+      "status": "frozen",
+      "note": "图表示分支：ReGVD + BGNN4VD（双向图）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

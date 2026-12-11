@@ -1,0 +1,10 @@
+评测 55 个 facet（来自 20 个主题）
+按 --facets 过滤后 11 个 facet
+{
+  "topics": 11,
+  "recall@10": 0.0909,
+  "recall@20": 0.1818,
+  "mrr": 0.0473,
+  "citation_pass_rate": null
+}
+报告：data\outputs\eval_miss11_rerank.md

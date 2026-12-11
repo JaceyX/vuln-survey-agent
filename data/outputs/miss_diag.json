@@ -1,0 +1,170 @@
+[
+ {
+  "facet": "T02-F5",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "rank": 74,
+  "fulltext": true
+ },
+ {
+  "facet": "T02-F5",
+  "paper_id": "doi:10.1109/icse48619.2023.00022",
+  "rank": 32,
+  "fulltext": false
+ },
+ {
+  "facet": "T05-F0",
+  "paper_id": "doi:10.1109/tse.2023.3329667",
+  "rank": 66,
+  "fulltext": false
+ },
+ {
+  "facet": "T05-F0",
+  "paper_id": "doi:10.1145/3611643.3613078",
+  "rank": 148,
+  "fulltext": false
+ },
+ {
+  "facet": "T06-F0",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "rank": 77,
+  "fulltext": false
+ },
+ {
+  "facet": "T06-F0",
+  "paper_id": "doi:10.1145/3631974",
+  "rank": 28,
+  "fulltext": false
+ },
+ {
+  "facet": "T06-F9",
+  "paper_id": "doi:10.1145/3540250.3549101",
+  "rank": 82,
+  "fulltext": false
+ },
+ {
+  "facet": "T06-F9",
+  "paper_id": "doi:10.1145/3611643.3616271",
+  "rank": 62,
+  "fulltext": false
+ },
+ {
+  "facet": "T08-F0",
+  "paper_id": "arxiv:2612.04546",
+  "rank": 84,
+  "fulltext": true
+ },
+ {
+  "facet": "T08-F0",
+  "paper_id": "arxiv:2612.11350",
+  "rank": 22,
+  "fulltext": true
+ },
+ {
+  "facet": "T08-F4",
+  "paper_id": "arxiv:2510.02389",
+  "rank": 65,
+  "fulltext": true
+ },
+ {
+  "facet": "T08-F4",
+  "paper_id": "arxiv:2610.23109",
+  "rank": 26,
+  "fulltext": true
+ },
+ {
+  "facet": "T11-F6",
+  "paper_id": "doi:10.48550/arxiv.2505.22010",
+  "rank": 47,
+  "fulltext": true
+ },
+ {
+  "facet": "T11-F6",
+  "paper_id": "doi:10.23919/wac50355.2021.9559467",
+  "rank": null,
+  "fulltext": false
+ },
+ {
+  "facet": "T11-F4",
+  "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+  "rank": 50,
+  "fulltext": false
+ },
+ {
+  "facet": "T11-F4",
+  "paper_id": "doi:10.48550/arxiv.2605.05000",
+  "rank": 290,
+  "fulltext": false
+ },
+ {
+  "facet": "T13-F0",
+  "paper_id": "doi:10.48550/arxiv.2502.01821",
+  "rank": 280,
+  "fulltext": false
+ },
+ {
+  "facet": "T13-F0",
+  "paper_id": "arxiv:2607.22076",
+  "rank": 27,
+  "fulltext": true
+ },
+ {
+  "facet": "T13-F4",
+  "paper_id": "doi:10.48550/arxiv.2605.05000",
+  "rank": 70,
+  "fulltext": false
+ },
+ {
+  "facet": "T13-F4",
+  "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+  "rank": 118,
+  "fulltext": false
+ },
+ {
+  "facet": "T14-F0",
+  "paper_id": "doi:10.1145/3468264.3468597",
+  "rank": 55,
+  "fulltext": false
+ },
+ {
+  "facet": "T14-F0",
+  "paper_id": "doi:10.1109/icse55347.2025.00038",
+  "rank": 76,
+  "fulltext": false
+ },
+ {
+  "facet": "T14-F2",
+  "paper_id": "doi:10.1007/s10515-023-00379-9",
+  "rank": null,
+  "fulltext": false
+ },
+ {
+  "facet": "T14-F2",
+  "paper_id": "doi:10.1145/3597503.3623345",
+  "rank": 139,
+  "fulltext": false
+ },
+ {
+  "facet": "T17-F3",
+  "paper_id": "arxiv:2506.05739",
+  "rank": 25,
+  "fulltext": true
+ },
+ {
+  "facet": "T17-F3",
+  "paper_id": "arxiv:2610.09264",
+  "rank": 47,
+  "fulltext": true
+ },
+ {
+  "facet": "T19-F2",
+  "paper_id": "doi:10.1109/icassp49660.2025.10890652",
+  "rank": 234,
+  "fulltext": false
+ },
+ {
+  "facet": "T19-F2",
+  "paper_id": "doi:10.48550/arxiv.2604.22176",
+  "rank": 130,
+  "fulltext": true
+ }
+]

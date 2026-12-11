@@ -1,0 +1,227 @@
+{
+  "topic_id": "T10",
+  "name": "directed fuzzing and distance guided fuzzing",
+  "note": "定向模糊测试、到达目标点",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3650212.3680359",
+      "title": "ThinkRepair: Self-Directed Automated Program Repair",
+      "year": 2024,
+      "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+      "cited_by_count": 205,
+      "paper_id": "doi:10.1145/3650212.3680359",
+      "relevance": 5.889
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icassp48485.2024.10448041",
+      "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+      "year": 2024,
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "cited_by_count": 160,
+      "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+      "relevance": 8.18
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597503.3623321",
+      "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+      "year": 2024,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 42,
+      "paper_id": "doi:10.1145/3597503.3623321",
+      "relevance": 10.286
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597926.3598101",
+      "title": "Automated Program Repair from Fuzzing Perspective",
+      "year": 2023,
+      "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+      "cited_by_count": 12,
+      "paper_id": "doi:10.1145/3597926.3598101",
+      "relevance": 10.737
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Beyond Imprecise Distance Metrics: Trace-Guided Directed Greybox Fuzzing via LLM-Predicted Call Stacks",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2510.23101",
+      "relevance": 30.162
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3548606.3560648",
+      "title": "$MC^2$: Rigorous and Efficient Directed Greybox Fuzzing",
+      "year": 2022,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2208.14530",
+      "relevance": 20.163
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Rust and Go directed fuzzing with LibAFL-DiFuzz",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2601.22772",
+      "relevance": 20.158
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Logic Solver Guided Directed Fuzzing for Hardware Designs",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2509.26509",
+      "relevance": 18.41
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Intelligent Graybox Fuzzing via ATPG-Guided Seed Generation and Submodule Analysis",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2509.20808",
+      "relevance": 18.339
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Hybrid Approach to Directed Fuzzing",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2507.04855",
+      "relevance": 17.896
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Multiple Targets Directed Greybox Fuzzing",
+      "year": 2022,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2206.14977",
+      "relevance": 17.277
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "FOX: Coverage-guided Fuzzing as Online Stochastic Control",
+      "year": 2024,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2406.04517",
+      "relevance": 15.601
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T10-F0",
+      "route": "主题主干",
+      "query": "directed fuzzing and distance guided fuzzing",
+      "must_cite": [
+        "arxiv:2208.14530",
+        "arxiv:2303.14895"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3650212.3680359",
+          "title": "ThinkRepair: Self-Directed Automated Program Repair",
+          "year": 2024,
+          "cited_by_count": 205
+        },
+        {
+          "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+          "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+          "year": 2024,
+          "cited_by_count": 160
+        },
+        {
+          "paper_id": "doi:10.1145/3597503.3623321",
+          "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+          "year": 2024,
+          "cited_by_count": 42
+        },
+        {
+          "paper_id": "doi:10.1145/3597926.3598101",
+          "title": "Automated Program Repair from Fuzzing Perspective",
+          "year": 2023,
+          "cited_by_count": 12
+        },
+        {
+          "paper_id": "arxiv:2510.23101",
+          "title": "Beyond Imprecise Distance Metrics: Trace-Guided Directed Greybox Fuzzing via LLM-Predicted Call Stacks",
+          "year": 2025,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3650212.3680359",
+        "doi:10.1109/icassp48485.2024.10448041"
+      ],
+      "status": "frozen",
+      "note": "去 ThinkRepair/FuzzLLM（都不是定向模糊测试）；换 MC²（名次 8）+ Stepwise Constraint Focusing（14）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T10-F8",
+      "route": "模糊测试",
+      "query": "directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+      "must_cite": [
+        "arxiv:2510.23101",
+        "arxiv:2601.22772"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+          "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+          "year": 2024,
+          "cited_by_count": 160
+        },
+        {
+          "paper_id": "doi:10.1145/3597926.3598101",
+          "title": "Automated Program Repair from Fuzzing Perspective",
+          "year": 2023,
+          "cited_by_count": 12
+        },
+        {
+          "paper_id": "arxiv:2510.23101",
+          "title": "Beyond Imprecise Distance Metrics: Trace-Guided Directed Greybox Fuzzing via LLM-Predicted Call Stacks",
+          "year": 2025,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2208.14530",
+          "title": "$MC^2$: Rigorous and Efficient Directed Greybox Fuzzing",
+          "year": 2022,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2601.22772",
+          "title": "Rust and Go directed fuzzing with LibAFL-DiFuzz",
+          "year": 2026,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/icassp48485.2024.10448041",
+        "arxiv:2510.23101"
+      ],
+      "status": "frozen",
+      "note": "覆盖率引导分支：Trace-Guided 定向灰盒 + LibAFL-DiFuzz",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "topic_id": "T15",
+  "name": "smart contract vulnerability detection",
+  "note": "智能合约侧（可作为跨域对照）",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/sp46215.2023.10179324",
+      "title": "Examining Zero-Shot Vulnerability Repair with Large Language Models",
+      "year": 2023,
+      "venue": "IEEE Symposium on Security and Privacy (S&P)",
+      "cited_by_count": 677,
+      "paper_id": "doi:10.1109/sp46215.2023.10179324",
+      "relevance": 3.928
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse55347.2025.00038",
+      "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+      "year": 2025,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 555,
+      "paper_id": "doi:10.1109/icse55347.2025.00038",
+      "relevance": 3.975
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tkde.2021.3095196",
+      "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+      "year": 2021,
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "cited_by_count": 470,
+      "paper_id": "doi:10.1109/tkde.2021.3095196",
+      "relevance": 14.031
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tps-isa58951.2023.00044",
+      "title": "Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives",
+      "year": 2023,
+      "venue": "IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA)",
+      "cited_by_count": 204,
+      "paper_id": "doi:10.1109/tps-isa58951.2023.00044",
+      "relevance": 12.106
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3639478.3643065",
+      "title": "Prompt-Enhanced Software Vulnerability Detection Using ChatGPT",
+      "year": 2024,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 191,
+      "paper_id": "doi:10.1145/3639478.3643065",
+      "relevance": 3.929
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597503.3623345",
+      "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+      "year": 2024,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 153,
+      "paper_id": "doi:10.1145/3597503.3623345",
+      "relevance": 3.901
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1016/j.comnet.2022.109289",
+      "title": "Smart contract vulnerability detection combined with multi-objective detection",
+      "year": 2022,
+      "venue": "Computer Networks",
+      "cited_by_count": 125,
+      "paper_id": "doi:10.1016/j.comnet.2022.109289",
+      "relevance": 14.17
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2209.05872",
+      "title": "Smart Contract Vulnerability Detection Technique: A Survey",
+      "year": 2022,
+      "venue": "arXiv",
+      "cited_by_count": 114,
+      "paper_id": "doi:10.48550/arxiv.2209.05872",
+      "relevance": 14.662
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1038/s41598-023-47219-0",
+      "title": "Deep learning-based solution for smart contract vulnerabilities detection",
+      "year": 2023,
+      "venue": "Scientific Reports",
+      "cited_by_count": 111,
+      "paper_id": "doi:10.1038/s41598-023-47219-0",
+      "relevance": 12.601
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.3390/s22051829",
+      "title": "Smart Contract Vulnerability Detection Model Based on Multi-Task Learning",
+      "year": 2022,
+      "venue": "Sensors",
+      "cited_by_count": 106,
+      "paper_id": "doi:10.3390/s22051829",
+      "relevance": 14.857
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3551349.3560428",
+      "title": "Reentrancy Vulnerability Detection and Localization: A Deep Learning Based Two-phase Approach",
+      "year": 2022,
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "cited_by_count": 98,
+      "paper_id": "doi:10.1145/3551349.3560428",
+      "relevance": 13.303
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3687251.3687253",
+      "title": "Smart Contract Vulnerability Detection: The Role of Large Language Model (LLM)",
+      "year": 2024,
+      "venue": "ACM SIGAPP Applied Computing Review",
+      "cited_by_count": 72,
+      "paper_id": "doi:10.1145/3687251.3687253",
+      "relevance": 13.956
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T15-F0",
+      "route": "主题主干",
+      "query": "smart contract vulnerability detection",
+      "must_cite": [
+        "doi:10.1109/tkde.2021.3095196",
+        "doi:10.1109/tps-isa58951.2023.00044"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/sp46215.2023.10179324",
+          "title": "Examining Zero-Shot Vulnerability Repair with Large Language Models",
+          "year": 2023,
+          "cited_by_count": 677
+        },
+        {
+          "paper_id": "doi:10.1109/icse55347.2025.00038",
+          "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+          "year": 2025,
+          "cited_by_count": 555
+        },
+        {
+          "paper_id": "doi:10.1109/tkde.2021.3095196",
+          "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+          "year": 2021,
+          "cited_by_count": 470
+        },
+        {
+          "paper_id": "doi:10.1109/tps-isa58951.2023.00044",
+          "title": "Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives",
+          "year": 2023,
+          "cited_by_count": 204
+        },
+        {
+          "paper_id": "doi:10.1145/3639478.3643065",
+          "title": "Prompt-Enhanced Software Vulnerability Detection Using ChatGPT",
+          "year": 2024,
+          "cited_by_count": 191
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/tkde.2021.3095196",
+        "doi:10.1109/sp46215.2023.10179324"
+      ],
+      "status": "frozen",
+      "note": "合约检测主干：GNN+专家知识 + LLM 驱动的合约漏洞检测",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T15-F3",
+      "route": "prompt 与微调",
+      "query": "smart contract vulnerability detection fine-tuning prompt",
+      "must_cite": [
+        "doi:10.1145/3639478.3643065",
+        "doi:10.1109/tps-isa58951.2023.00044"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/sp46215.2023.10179324",
+          "title": "Examining Zero-Shot Vulnerability Repair with Large Language Models",
+          "year": 2023,
+          "cited_by_count": 677
+        },
+        {
+          "paper_id": "doi:10.1145/3639478.3643065",
+          "title": "Prompt-Enhanced Software Vulnerability Detection Using ChatGPT",
+          "year": 2024,
+          "cited_by_count": 191
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/sp46215.2023.10179324",
+        "doi:10.1145/3639478.3643065"
+      ],
+      "status": "frozen",
+      "note": "prompt 分支：Prompt-Enhanced ChatGPT 检测 + LLM 驱动的合约检测",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T15-F2",
+      "route": "图 / 程序依赖 / 代码表示",
+      "query": "smart contract vulnerability detection graph code property graph",
+      "must_cite": [
+        "doi:10.1109/tkde.2021.3095196",
+        "doi:10.1145/3597503.3623345"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/tkde.2021.3095196",
+          "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+          "year": 2021,
+          "cited_by_count": 470
+        },
+        {
+          "paper_id": "doi:10.1145/3597503.3623345",
+          "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+          "year": 2024,
+          "cited_by_count": 153
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/tkde.2021.3095196",
+        "doi:10.1145/3597503.3623345"
+      ],
+      "status": "frozen",
+      "note": "图分支：GNN+专家知识（合约图）+ 数据流启发式 DL（跨域借力，候选池里没有第二篇合约图工作）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

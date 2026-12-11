@@ -1,0 +1,45 @@
+待补全文：150 / 无全文 616
+Ignoring wrong pointing object 6 0 (offset 0)
+Ignoring wrong pointing object 8 0 (offset 0)
+Ignoring wrong pointing object 10 0 (offset 0)
+Ignoring wrong pointing object 14 0 (offset 0)
+Ignoring wrong pointing object 16 0 (offset 0)
+Ignoring wrong pointing object 18 0 (offset 0)
+Ignoring wrong pointing object 21 0 (offset 0)
+Ignoring wrong pointing object 23 0 (offset 0)
+Ignoring wrong pointing object 25 0 (offset 0)
+Ignoring wrong pointing object 27 0 (offset 0)
+Ignoring wrong pointing object 38 0 (offset 0)
+Ignoring wrong pointing object 47 0 (offset 0)
+Ignoring wrong pointing object 53 0 (offset 0)
+Ignoring wrong pointing object 55 0 (offset 0)
+Ignoring wrong pointing object 57 0 (offset 0)
+Ignoring wrong pointing object 76 0 (offset 0)
+Exceeded 5000 form XObject invocations while extracting text; further form content is skipped.
+Exceeded 5000 form XObject invocations while extracting text; further form content is skipped.
+Exceeded 5000 form XObject invocations while extracting text; further form content is skipped.
+Exceeded 5000 form XObject invocations while extracting text; further form content is skipped.
+Skipping broken line b'11cd   11d2   10780': Odd-length string
+Skipping broken line b'11d3   11fc   10787': Odd-length string
+Skipping broken line b'11fd   11ff   107b2': Odd-length string
+Skipping broken line b'1200   1205   107b5': Odd-length string
+Skipping broken line b'1206   1224   1df00': Odd-length string
+Skipping broken line b'1225   122a   1df25': Odd-length string
+Traceback (most recent call last):
+  File "C:\Users\15820\Doubao\chats\2026-12-08\new-chat\review-agent\scripts\fetch_pdfs.py", line 59, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\15820\Doubao\chats\2026-12-08\new-chat\review-agent\scripts\fetch_pdfs.py", line 52, in main
+    (config.CORPUS / "papers.jsonl").write_text(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        "\n".join(json.dumps(p, ensure_ascii=False) for p in papers), encoding="utf-8"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\15820\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 555, in write_text
+    return PathBase.write_text(self, data, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\15820\AppData\Local\Programs\Python\Python313\Lib\pathlib\_abc.py", line 652, in write_text
+    return f.write(data)
+           ~~~~~~~^^^^^^
+UnicodeEncodeError: 'utf-8' codec can't encode character '\ud835' in position 1496868: surrogates not allowed

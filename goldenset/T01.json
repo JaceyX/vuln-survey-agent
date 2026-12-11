@@ -1,0 +1,221 @@
+{
+  "topic_id": "T01",
+  "name": "LLM-based vulnerability detection",
+  "note": "LLM/大模型做漏洞检测，含 prompt、微调、agent 三种路线",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3524842.3527949",
+      "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+      "year": 2022,
+      "venue": "International Conference on Mining Software Repositories (MSR)",
+      "cited_by_count": 379,
+      "paper_id": "doi:10.1145/3524842.3527949",
+      "relevance": 5.248
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3797277",
+      "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+      "year": 2026,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "cited_by_count": 252,
+      "paper_id": "doi:10.1145/3797277",
+      "relevance": 6.241
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/access.2025.3546700",
+      "title": "Finetuning Large Language Models for Vulnerability Detection",
+      "year": 2025,
+      "venue": "IEEE Access",
+      "cited_by_count": 171,
+      "paper_id": "doi:10.1109/access.2025.3546700",
+      "relevance": 5.104
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597503.3623345",
+      "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+      "year": 2024,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 153,
+      "paper_id": "doi:10.1145/3597503.3623345",
+      "relevance": 5.614
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2403.17218",
+      "title": "To Err is Machine: Vulnerability Detection Challenges LLM Reasoning",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 140,
+      "paper_id": "doi:10.48550/arxiv.2403.17218",
+      "relevance": 5.851
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2507.16585",
+      "title": "LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models",
+      "year": 2025,
+      "venue": "USENIX Security Symposium",
+      "cited_by_count": 131,
+      "paper_id": "doi:10.48550/arxiv.2507.16585",
+      "relevance": 6.329
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.3390/s22051829",
+      "title": "Smart Contract Vulnerability Detection Model Based on Multi-Task Learning",
+      "year": 2022,
+      "venue": "Sensors",
+      "cited_by_count": 106,
+      "paper_id": "doi:10.3390/s22051829",
+      "relevance": 5.344
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2506.05692",
+      "title": "SafeGenBench: A Benchmark Framework for Security Vulnerability Detection in LLM-Generated Code",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 44,
+      "paper_id": "doi:10.48550/arxiv.2506.05692",
+      "relevance": 5.843
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597926.3598145",
+      "title": "Interpreters for GNN-Based Vulnerability Detection: Are We There Yet?",
+      "year": 2023,
+      "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+      "cited_by_count": 43,
+      "paper_id": "doi:10.1145/3597926.3598145",
+      "relevance": 5.589
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2411.06493",
+      "title": "LProtector: An LLM-driven Vulnerability Detection System",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 30,
+      "paper_id": "doi:10.48550/arxiv.2411.06493",
+      "relevance": 5.905
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/hccs59561.2023.10452613",
+      "title": "LLM-based Vulnerability Detection",
+      "year": 2023,
+      "venue": "International Conference on Human-Centered Cognitive Systems (HCCS)",
+      "cited_by_count": 22,
+      "paper_id": "doi:10.1109/hccs59561.2023.10452613",
+      "relevance": 6.396
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1016/j.infsof.2023.107371",
+      "title": "Vulnerability detection based on federated learning",
+      "year": 2023,
+      "venue": "Information and Software Technology",
+      "cited_by_count": 18,
+      "paper_id": "doi:10.1016/j.infsof.2023.107371",
+      "relevance": 5.192
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T01-F0",
+      "route": "主题主干",
+      "query": "LLM-based vulnerability detection",
+      "must_cite": [
+        "doi:10.1145/3797277",
+        "doi:10.1109/access.2025.3546700"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3524842.3527949",
+          "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+          "year": 2022,
+          "cited_by_count": 379
+        },
+        {
+          "paper_id": "doi:10.1145/3797277",
+          "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+          "year": 2026,
+          "cited_by_count": 252
+        },
+        {
+          "paper_id": "doi:10.1109/access.2025.3546700",
+          "title": "Finetuning Large Language Models for Vulnerability Detection",
+          "year": 2025,
+          "cited_by_count": 171
+        },
+        {
+          "paper_id": "doi:10.1145/3597503.3623345",
+          "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+          "year": 2024,
+          "cited_by_count": 153
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2403.17218",
+          "title": "To Err is Machine: Vulnerability Detection Challenges LLM Reasoning",
+          "year": 2024,
+          "cited_by_count": 140
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3524842.3527949",
+        "doi:10.1145/3797277"
+      ],
+      "status": "frozen",
+      "note": "主题主干：vul-rag（LLM+知识级 RAG）+ Finetuning LLMs for VD；未选 LineVD/Dataflow（非 LLM）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T01-F2",
+      "route": "图 / 程序依赖 / 代码表示",
+      "query": "LLM-based vulnerability detection graph code property graph",
+      "must_cite": [
+        "doi:10.48550/arxiv.2507.16585",
+        "doi:10.1145/3524842.3527949"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3524842.3527949",
+          "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+          "year": 2022,
+          "cited_by_count": 379
+        },
+        {
+          "paper_id": "doi:10.1145/3597503.3623345",
+          "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+          "year": 2024,
+          "cited_by_count": 153
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2507.16585",
+          "title": "LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models",
+          "year": 2025,
+          "cited_by_count": 131
+        },
+        {
+          "paper_id": "doi:10.1145/3597926.3598145",
+          "title": "Interpreters for GNN-Based Vulnerability Detection: Are We There Yet?",
+          "year": 2023,
+          "cited_by_count": 43
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3524842.3527949",
+        "doi:10.1145/3597503.3623345"
+      ],
+      "status": "frozen",
+      "note": "代码图分支：LLMxCPG（CPG 引导 LLM）+ LineVD（图神经网络代表）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

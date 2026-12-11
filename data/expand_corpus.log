@@ -1,0 +1,56 @@
+[expand-start] 2026-12-08T19:03:54.4877509+08:00
+[append] 已有 1001 篇，本次在其基础上扩充
+[arxiv] 'LLM-based vulnerability detection': 30
+[openalex] 'LLM-based vulnerability detection' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=LLM-based+vulnerability+detection&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'dataset leakage benchmark vulnerability detection': 30
+[openalex] 'dataset leakage benchmark vulnerability detection' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=dataset+leakage+benchmark+vulnerability+detection&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'graph neural network vulnerability detection code property graph': 30
+[openalex] 'graph neural network vulnerability detection code property graph' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=graph+neural+network+vulnerability+detection+code+property+graph&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'binary vulnerability detection': 30
+[openalex] 'binary vulnerability detection' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=binary+vulnerability+detection&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'static analysis false positive suppression': 30
+[openalex] 'static analysis false positive suppression' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=static+analysis+false+positive+suppression&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'automated program repair': 30
+[openalex] 'automated program repair' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=automated+program+repair&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'patch correctness assessment': 30
+[openalex] 'patch correctness assessment' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=patch+correctness+assessment&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'LLM agent repository level issue resolution': 30
+[openalex] 'LLM agent repository level issue resolution' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=LLM+agent+repository+level+issue+resolution&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'coverage guided fuzzing': 30
+[openalex] 'coverage guided fuzzing' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=coverage+guided+fuzzing&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'directed fuzzing distance guidance': 30
+[openalex] 'directed fuzzing distance guidance' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=directed+fuzzing+distance+guidance&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'memory safety sanitizer detection': 30
+[openalex] 'memory safety sanitizer detection' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=memory+safety+sanitizer+detection&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'CWE classification weakness prediction': 30
+[openalex] 'CWE classification weakness prediction' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=CWE+classification+weakness+prediction&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'vulnerability reproduction proof of concept': 30
+[openalex] 'vulnerability reproduction proof of concept' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=vulnerability+reproduction+proof+of+concept&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'vulnerability localization': 30
+[openalex] 'vulnerability localization' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=vulnerability+localization&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'smart contract vulnerability detection': 30
+[openalex] 'smart contract vulnerability detection' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=smart+contract+vulnerability+detection&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'vulnerability dataset benchmark construction': 30
+[openalex] 'vulnerability dataset benchmark construction' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=vulnerability+dataset+benchmark+construction&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'security of LLM code agents': 30
+[openalex] 'security of LLM code agents' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=security+of+LLM+code+agents&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'automated exploit generation': 30
+[openalex] 'automated exploit generation' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=automated+exploit+generation&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'vulnerability prioritization risk scoring': 30
+[openalex] 'vulnerability prioritization risk scoring' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=vulnerability+prioritization+risk+scoring&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+[arxiv] 'security patch identification silent fix': 30
+[openalex] 'security patch identification silent fix' 失败：HTTPError: 429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=security+patch+identification+silent+fix&filter=from_publication_date%3A2020-01-01&per-page=30&cursor=%2A&mailto=xjc202603%40outlook.com
+{
+  "input": 1522,
+  "output": 1117,
+  "merged": 405,
+  "dedupe_rate": 0.2661,
+  "filtered_by_year": 79,
+  "chunks": 36784,
+  "papers_without_fulltext": 527,
+  "fulltext_reused_from_cache": 0,
+  "target": 300,
+  "shortfall": 0
+}
+提示：没有全文的论文只切出摘要块。跑 scripts/fetch_pdfs.py 补全文后再切一次。
+[done] exit=0 2026-12-08T19:05:48.1200542+08:00

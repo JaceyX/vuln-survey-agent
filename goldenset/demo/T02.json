@@ -1,0 +1,6 @@
+{
+  "topic_id": "T02",
+  "name": "patch correctness and automated repair",
+  "must_cite": ["arxiv:2401.00004", "arxiv:2401.00005", "arxiv:2401.00007"],
+  "note": "冒烟样例：指向合成语料，仅验证评测脚本可跑"
+}

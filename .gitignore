@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# 语料、PDF、向量索引体量各上百 MB，不进仓库；按 README 的脚本可完整重建
+data/raw/
+data/index/
+data/corpus/
+data/_smoke/
+
+# 评测报告与运行 trace 是证据，要进仓库（data/outputs、data/runs）
+a2a_cards/
+*.npy
+*.egg-info/
+.DS_Store

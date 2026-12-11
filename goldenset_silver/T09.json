@@ -1,0 +1,249 @@
+{
+  "topic_id": "T09",
+  "name": "coverage guided fuzzing",
+  "note": "AFL 系与后续改进",
+  "status": "silver",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icassp48485.2024.10448041",
+      "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+      "year": 2024,
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "cited_by_count": 160,
+      "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+      "relevance": 4.027
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597503.3623321",
+      "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+      "year": 2024,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 42,
+      "paper_id": "doi:10.1145/3597503.3623321",
+      "relevance": 8.054
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3597926.3598101",
+      "title": "Automated Program Repair from Fuzzing Perspective",
+      "year": 2023,
+      "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+      "cited_by_count": 12,
+      "paper_id": "doi:10.1145/3597926.3598101",
+      "relevance": 5.32
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2605.24171",
+      "title": "PromptAudit: Auditing Prompt Sensitivity in LLM-Based Vulnerability Detection",
+      "year": 2026,
+      "venue": "arXiv",
+      "cited_by_count": 3,
+      "paper_id": "doi:10.48550/arxiv.2605.24171",
+      "relevance": 3.125
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2607.12605",
+      "title": "Multi-Perspective Agentic Program Repair via Code Property Graphs and Temporal Execution Graphs",
+      "year": 2026,
+      "venue": "arXiv",
+      "cited_by_count": 2,
+      "paper_id": "doi:10.48550/arxiv.2607.12605",
+      "relevance": 4.235
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3460120.3484787",
+      "title": "Same Coverage, Less Bloat: Accelerating Binary-only Fuzzing with Coverage-preserving Coverage-guided Tracing",
+      "year": 2022,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2209.03441",
+      "relevance": 16.207
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "FOX: Coverage-guided Fuzzing as Online Stochastic Control",
+      "year": 2024,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2406.04517",
+      "relevance": 15.909
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "CovRL: Fuzzing JavaScript Engines with Coverage-Guided Reinforcement Learning for LLM-based Mutation",
+      "year": 2024,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2402.12222",
+      "relevance": 15.48
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Prompt Fuzzing for Fuzz Driver Generation",
+      "year": 2023,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2312.17677",
+      "relevance": 14.634
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3786155.3788582",
+      "title": "Coverage-Guided Multi-Agent Harness Generation for Java Library Fuzzing",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2603.08616",
+      "relevance": 13.749
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Intelligent Graybox Fuzzing via ATPG-Guided Seed Generation and Submodule Analysis",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2509.20808",
+      "relevance": 13.517
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Coverage-Guided Pre-Silicon Fuzzing of Open-Source Processors based on Leakage Contracts",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2511.08443",
+      "relevance": 13.456
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T09-F0",
+      "route": "主题主干",
+      "query": "coverage guided fuzzing",
+      "must_cite": [
+        "doi:10.1109/icassp48485.2024.10448041",
+        "doi:10.1145/3597503.3623321"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+          "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+          "year": 2024,
+          "cited_by_count": 160
+        },
+        {
+          "paper_id": "doi:10.1145/3597503.3623321",
+          "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+          "year": 2024,
+          "cited_by_count": 42
+        },
+        {
+          "paper_id": "doi:10.1145/3597926.3598101",
+          "title": "Automated Program Repair from Fuzzing Perspective",
+          "year": 2023,
+          "cited_by_count": 12
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2605.24171",
+          "title": "PromptAudit: Auditing Prompt Sensitivity in LLM-Based Vulnerability Detection",
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2607.12605",
+          "title": "Multi-Perspective Agentic Program Repair via Code Property Graphs and Temporal Execution Graphs",
+          "year": 2026,
+          "cited_by_count": 2
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/icassp48485.2024.10448041",
+        "doi:10.1145/3597503.3623321"
+      ]
+    },
+    {
+      "facet_id": "T09-F8",
+      "route": "模糊测试",
+      "query": "coverage guided fuzzing coverage guided fuzzing",
+      "must_cite": [
+        "doi:10.1109/icassp48485.2024.10448041",
+        "arxiv:2406.04517"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+          "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+          "year": 2024,
+          "cited_by_count": 160
+        },
+        {
+          "paper_id": "doi:10.1145/3597926.3598101",
+          "title": "Automated Program Repair from Fuzzing Perspective",
+          "year": 2023,
+          "cited_by_count": 12
+        },
+        {
+          "paper_id": "arxiv:2406.04517",
+          "title": "FOX: Coverage-guided Fuzzing as Online Stochastic Control",
+          "year": 2024,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2402.12222",
+          "title": "CovRL: Fuzzing JavaScript Engines with Coverage-Guided Reinforcement Learning for LLM-based Mutation",
+          "year": 2024,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2509.20808",
+          "title": "Intelligent Graybox Fuzzing via ATPG-Guided Seed Generation and Submodule Analysis",
+          "year": 2025,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/icassp48485.2024.10448041",
+        "arxiv:2406.04517"
+      ]
+    },
+    {
+      "facet_id": "T09-F3",
+      "route": "prompt 与微调",
+      "query": "coverage guided fuzzing fine-tuning prompt",
+      "must_cite": [
+        "arxiv:2312.17677",
+        "doi:10.48550/arxiv.2605.24171"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2605.24171",
+          "title": "PromptAudit: Auditing Prompt Sensitivity in LLM-Based Vulnerability Detection",
+          "year": 2026,
+          "cited_by_count": 3
+        },
+        {
+          "paper_id": "arxiv:2312.17677",
+          "title": "Prompt Fuzzing for Fuzz Driver Generation",
+          "year": 2023,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "arxiv:2312.17677",
+        "doi:10.48550/arxiv.2605.24171"
+      ]
+    }
+  ],
+  "note_silver": "must_cite 由 scripts/make_silver.py 从 prefill 复制，未经人工确认，不可对外引用"
+}

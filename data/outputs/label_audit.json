@@ -1,0 +1,1327 @@
+[
+ {
+  "topic": "T01",
+  "facet": "T01-F0",
+  "query": "LLM-based vulnerability detection",
+  "paper_id": "doi:10.1145/3524842.3527949",
+  "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+  "topic_overlap": [
+   "graph"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T01",
+  "facet": "T01-F0",
+  "query": "LLM-based vulnerability detection",
+  "paper_id": "doi:10.1145/3797277",
+  "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+  "topic_overlap": [
+   "llm-based"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T01",
+  "facet": "T01-F2",
+  "query": "LLM-based vulnerability detection graph code property graph",
+  "paper_id": "doi:10.1145/3524842.3527949",
+  "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+  "topic_overlap": [
+   "graph"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T01",
+  "facet": "T01-F2",
+  "query": "LLM-based vulnerability detection graph code property graph",
+  "paper_id": "doi:10.1145/3597503.3623345",
+  "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+  "topic_overlap": [
+   "graph"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T02",
+  "facet": "T02-F0",
+  "query": "dataset leakage and benchmark validity in vulnerability detection",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T02",
+  "facet": "T02-F0",
+  "query": "dataset leakage and benchmark validity in vulnerability detection",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T02",
+  "facet": "T02-F5",
+  "query": "dataset leakage and benchmark validity in vulnerability detection benchmark dataset",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T02",
+  "facet": "T02-F5",
+  "query": "dataset leakage and benchmark validity in vulnerability detection benchmark dataset",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T03",
+  "facet": "T03-F0",
+  "query": "graph neural network vulnerability detection code property graph",
+  "paper_id": "doi:10.1145/3524842.3527949",
+  "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+  "topic_overlap": [
+   "graph",
+   "neural"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T03",
+  "facet": "T03-F0",
+  "query": "graph neural network vulnerability detection code property graph",
+  "paper_id": "doi:10.1145/3510454.3516865",
+  "title": "ReGVD: Revisiting Graph Neural Networks for Vulnerability Detection",
+  "topic_overlap": [
+   "graph",
+   "neural"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T03",
+  "facet": "T03-F2",
+  "query": "graph neural network vulnerability detection code property graph graph code property graph",
+  "paper_id": "doi:10.1145/3524842.3527949",
+  "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+  "topic_overlap": [
+   "graph",
+   "neural"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T03",
+  "facet": "T03-F2",
+  "query": "graph neural network vulnerability detection code property graph graph code property graph",
+  "paper_id": "doi:10.1145/3510454.3516865",
+  "title": "ReGVD: Revisiting Graph Neural Networks for Vulnerability Detection",
+  "topic_overlap": [
+   "graph",
+   "neural"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T04",
+  "facet": "T04-F0",
+  "query": "binary vulnerability detection",
+  "paper_id": "doi:10.1109/ijcnn55064.2022.9892280",
+  "title": "VulBERTa: Simplified Source Code Pre-Training for Vulnerability Detection",
+  "topic_overlap": [
+   "binary"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T04",
+  "facet": "T04-F0",
+  "query": "binary vulnerability detection",
+  "paper_id": "doi:10.48550/arxiv.2304.07232",
+  "title": "Evaluation of ChatGPT Model for Vulnerability Detection",
+  "topic_overlap": [
+   "binary"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T04",
+  "facet": "T04-F6",
+  "query": "binary vulnerability detection binary firmware assembly",
+  "paper_id": "doi:10.14722/ndss.2023.24415",
+  "title": "VulHawk: Cross-architecture Vulnerability Detection with Entropy-based Binary Code Search",
+  "topic_overlap": [
+   "binary",
+   "firmware"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T04",
+  "facet": "T04-F6",
+  "query": "binary vulnerability detection binary firmware assembly",
+  "paper_id": "doi:10.1007/978-3-031-30122-3_28",
+  "title": "Deep-Learning-Based Vulnerability Detection in Binary Executables",
+  "topic_overlap": [
+   "binary"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T05",
+  "facet": "T05-F0",
+  "query": "static analysis false positive suppression",
+  "paper_id": "doi:10.1145/3769082",
+  "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+  "topic_overlap": [
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T05",
+  "facet": "T05-F0",
+  "query": "static analysis false positive suppression",
+  "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+  "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+  "topic_overlap": [
+   "false",
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T05",
+  "facet": "T05-F7",
+  "query": "static analysis false positive suppression static analysis false positive",
+  "paper_id": "doi:10.1145/3597503.3623321",
+  "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+  "topic_overlap": [
+   "false",
+   "positive",
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T05",
+  "facet": "T05-F7",
+  "query": "static analysis false positive suppression static analysis false positive",
+  "paper_id": "doi:10.1145/3611643.3613078",
+  "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+  "topic_overlap": [
+   "false",
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T05",
+  "facet": "T05-F5",
+  "query": "static analysis false positive suppression benchmark dataset",
+  "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+  "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+  "topic_overlap": [
+   "false",
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T05",
+  "facet": "T05-F5",
+  "query": "static analysis false positive suppression benchmark dataset",
+  "paper_id": "doi:10.1007/978-3-031-98208-8_15",
+  "title": "CASTLE: Benchmarking Dataset for Static Code Analyzers and LLMs Towards CWE Detection",
+  "topic_overlap": [
+   "false",
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T06",
+  "facet": "T06-F0",
+  "query": "automated program repair",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+  "topic_overlap": [
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T06",
+  "facet": "T06-F0",
+  "query": "automated program repair",
+  "paper_id": "doi:10.1145/3540250.3549101",
+  "title": "Less training, more repairing please: revisiting automated program repair via zero-shot learning",
+  "topic_overlap": [
+   "fine-tuning",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T06",
+  "facet": "T06-F9",
+  "query": "automated program repair patch program repair",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+  "topic_overlap": [
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T06",
+  "facet": "T06-F9",
+  "query": "automated program repair patch program repair",
+  "paper_id": "doi:10.1145/3631974",
+  "title": "A Survey of Learning-based Automated Program Repair",
+  "topic_overlap": [
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T06",
+  "facet": "T06-F3",
+  "query": "automated program repair fine-tuning prompt",
+  "paper_id": "doi:10.1145/3540250.3549101",
+  "title": "Less training, more repairing please: revisiting automated program repair via zero-shot learning",
+  "topic_overlap": [
+   "fine-tuning",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T06",
+  "facet": "T06-F3",
+  "query": "automated program repair fine-tuning prompt",
+  "paper_id": "doi:10.1109/ase56229.2023.00181",
+  "title": "An Empirical Study on Fine-Tuning Large Language Models of Code for Automated Program Repair",
+  "topic_overlap": [
+   "fine-tuning",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T07",
+  "facet": "T07-F0",
+  "query": "patch correctness assessment",
+  "paper_id": "doi:10.1145/3505247",
+  "title": "Context-Aware Code Change Embedding for Better Patch Correctness Assessment",
+  "topic_overlap": [
+   "assessment",
+   "correctness",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T07",
+  "facet": "T07-F0",
+  "query": "patch correctness assessment",
+  "paper_id": "doi:10.1109/tse.2023.3255177",
+  "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+  "topic_overlap": [
+   "assessment",
+   "correctness",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T07",
+  "facet": "T07-F9",
+  "query": "patch correctness assessment patch program repair",
+  "paper_id": "doi:10.1145/3505247",
+  "title": "Context-Aware Code Change Embedding for Better Patch Correctness Assessment",
+  "topic_overlap": [
+   "assessment",
+   "correctness",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T07",
+  "facet": "T07-F9",
+  "query": "patch correctness assessment patch program repair",
+  "paper_id": "doi:10.1109/tse.2023.3255177",
+  "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+  "topic_overlap": [
+   "assessment",
+   "correctness",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T07",
+  "facet": "T07-F3",
+  "query": "patch correctness assessment fine-tuning prompt",
+  "paper_id": "doi:10.1109/tse.2024.3354969",
+  "title": "APPT: Boosting Automated Patch Correctness Prediction via Fine-Tuning Pre-Trained Models",
+  "topic_overlap": [
+   "assessment",
+   "correctness",
+   "fine-tuning",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T07",
+  "facet": "T07-F3",
+  "query": "patch correctness assessment fine-tuning prompt",
+  "paper_id": "doi:10.48550/arxiv.2303.00202",
+  "title": "PatchZero: Zero-Shot Automatic Patch Correctness Assessment",
+  "topic_overlap": [
+   "assessment",
+   "correctness",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T08",
+  "facet": "T08-F0",
+  "query": "LLM agent repository level issue resolution",
+  "paper_id": "doi:10.1145/3769082",
+  "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+  "topic_overlap": [
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T08",
+  "facet": "T08-F0",
+  "query": "LLM agent repository level issue resolution",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+  "topic_overlap": [
+   "tool"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T08",
+  "facet": "T08-F4",
+  "query": "LLM agent repository level issue resolution agent tool use",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+  "topic_overlap": [
+   "tool"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T08",
+  "facet": "T08-F4",
+  "query": "LLM agent repository level issue resolution agent tool use",
+  "paper_id": "arxiv:2610.23109",
+  "title": "Trojan Horse: Automated Repository Poisoning against Coding Agents",
+  "topic_overlap": [
+   "agent",
+   "repository"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T08",
+  "facet": "T08-F9",
+  "query": "LLM agent repository level issue resolution patch program repair",
+  "paper_id": "doi:10.1145/3691620.3695537",
+  "title": "Enhancing Automated Program Repair with Solution Design",
+  "topic_overlap": [
+   "issue",
+   "repair",
+   "resolution"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T08",
+  "facet": "T08-F9",
+  "query": "LLM agent repository level issue resolution patch program repair",
+  "paper_id": "doi:10.1109/icst69053.2026.00041",
+  "title": "Improving Automated Patch Correctness Assessment by Designing LLM-Based Oracles",
+  "topic_overlap": [
+   "issue",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T08",
+  "facet": "T08-F2",
+  "query": "LLM agent repository level issue resolution graph code property graph",
+  "paper_id": "doi:10.48550/arxiv.2509.20491",
+  "title": "SpecDetect4ML: Detecting Non-Local ML Code Smells with Code Property Graphs",
+  "topic_overlap": [
+   "property",
+   "resolution"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T08",
+  "facet": "T08-F2",
+  "query": "LLM agent repository level issue resolution graph code property graph",
+  "paper_id": "openalex:W7197134613",
+  "title": "LLM Agents for Bug Localization in Cloud-Native Network Functions via Code Property Graphs",
+  "topic_overlap": [
+   "agent",
+   "graph",
+   "property"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T09",
+  "facet": "T09-F0",
+  "query": "coverage guided fuzzing",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language",
+  "topic_overlap": [
+   "fuzzing",
+   "prompt"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T09",
+  "facet": "T09-F0",
+  "query": "coverage guided fuzzing",
+  "paper_id": "doi:10.1145/3597503.3623321",
+  "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+  "topic_overlap": [
+   "coverage",
+   "fuzzing"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T09",
+  "facet": "T09-F8",
+  "query": "coverage guided fuzzing coverage guided fuzzing",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language",
+  "topic_overlap": [
+   "fuzzing",
+   "prompt"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T09",
+  "facet": "T09-F8",
+  "query": "coverage guided fuzzing coverage guided fuzzing",
+  "paper_id": "arxiv:2406.04517",
+  "title": "FOX: Coverage-guided Fuzzing as Online Stochastic Control",
+  "topic_overlap": [
+   "coverage",
+   "fuzzing"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T09",
+  "facet": "T09-F3",
+  "query": "coverage guided fuzzing fine-tuning prompt",
+  "paper_id": "arxiv:2312.17677",
+  "title": "Prompt Fuzzing for Fuzz Driver Generation",
+  "topic_overlap": [
+   "coverage",
+   "fuzzing",
+   "prompt"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T09",
+  "facet": "T09-F3",
+  "query": "coverage guided fuzzing fine-tuning prompt",
+  "paper_id": "doi:10.48550/arxiv.2605.24171",
+  "title": "PromptAudit: Auditing Prompt Sensitivity in LLM-Based Vulnerability Detection",
+  "topic_overlap": [
+   "coverage",
+   "prompt"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T10",
+  "facet": "T10-F0",
+  "query": "directed fuzzing and distance guided fuzzing",
+  "paper_id": "doi:10.1145/3650212.3680359",
+  "title": "ThinkRepair: Self-Directed Automated Program Repair",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T10",
+  "facet": "T10-F0",
+  "query": "directed fuzzing and distance guided fuzzing",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language",
+  "topic_overlap": [
+   "and",
+   "fuzzing"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T10",
+  "facet": "T10-F8",
+  "query": "directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language",
+  "topic_overlap": [
+   "and",
+   "fuzzing"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T10",
+  "facet": "T10-F8",
+  "query": "directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+  "paper_id": "arxiv:2510.23101",
+  "title": "Beyond Imprecise Distance Metrics: Trace-Guided Directed Greybox Fuzzing via LLM-Predicted Call Stacks",
+  "topic_overlap": [
+   "and",
+   "directed",
+   "distance",
+   "fuzzing"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T11",
+  "facet": "T11-F0",
+  "query": "memory safety sanitizer and detection",
+  "paper_id": "doi:10.1145/3510003.3510219",
+  "title": "MVD: memory-related vulnerability detection based on flow-sensitive graph neural networks",
+  "topic_overlap": [
+   "and",
+   "false",
+   "memory",
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T11",
+  "facet": "T11-F0",
+  "query": "memory safety sanitizer and detection",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+  "topic_overlap": [
+   "and",
+   "memory",
+   "tool"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T11",
+  "facet": "T11-F6",
+  "query": "memory safety sanitizer and detection binary firmware assembly",
+  "paper_id": "doi:10.48550/arxiv.2505.22010",
+  "title": "VulBinLLM: LLM-powered Vulnerability Detection for Stripped Binaries",
+  "topic_overlap": [
+   "agent",
+   "and",
+   "binary",
+   "memory"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T11",
+  "facet": "T11-F6",
+  "query": "memory safety sanitizer and detection binary firmware assembly",
+  "paper_id": "doi:10.23919/wac50355.2021.9559467",
+  "title": "Binary Vulnerability Mining Based on Long Short-Term Memory Network",
+  "topic_overlap": [
+   "and",
+   "binary",
+   "memory"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T11",
+  "facet": "T11-F4",
+  "query": "memory safety sanitizer and detection agent tool use",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+  "topic_overlap": [
+   "and",
+   "memory",
+   "tool"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T11",
+  "facet": "T11-F4",
+  "query": "memory safety sanitizer and detection agent tool use",
+  "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+  "title": "VulnAgent: A Multi-Agent Agentic System for Automated Vulnerability Detection, CWE Classification and Patch Generation i",
+  "topic_overlap": [
+   "and",
+   "false",
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T11",
+  "facet": "T11-F7",
+  "query": "memory safety sanitizer and detection static analysis false positive",
+  "paper_id": "arxiv:2506.05022",
+  "title": "Tech-ASan: Two-stage check for Address Sanitizer",
+  "topic_overlap": [
+   "and",
+   "false",
+   "memory",
+   "safety",
+   "sanitizer",
+   "tool"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T11",
+  "facet": "T11-F7",
+  "query": "memory safety sanitizer and detection static analysis false positive",
+  "paper_id": "doi:10.48550/arxiv.2605.04000",
+  "title": "Mitigating False Positives in Static Memory Safety Analysis of Rust Programs via Reinforcement Learning",
+  "topic_overlap": [
+   "agent",
+   "and",
+   "false",
+   "memory",
+   "positive",
+   "safety",
+   "static"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T12",
+  "facet": "T12-F0",
+  "query": "CWE classification and weakness prediction",
+  "paper_id": "doi:10.48550/arxiv.2304.07232",
+  "title": "Evaluation of ChatGPT Model for Vulnerability Detection",
+  "topic_overlap": [
+   "and",
+   "classification",
+   "cwe"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T12",
+  "facet": "T12-F0",
+  "query": "CWE classification and weakness prediction",
+  "paper_id": "doi:10.1145/3508352.3549369",
+  "title": "Don't CWEAT It: Toward CWE Analysis Techniques in Early Stages of Hardware Design",
+  "topic_overlap": [
+   "and",
+   "cwe",
+   "weakness"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T13",
+  "facet": "T13-F0",
+  "query": "vulnerability reproduction and proof of concept generation",
+  "paper_id": "doi:10.1145/3769082",
+  "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+  "topic_overlap": [
+   "and",
+   "generation"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T13",
+  "facet": "T13-F0",
+  "query": "vulnerability reproduction and proof of concept generation",
+  "paper_id": "doi:10.1145/3797277",
+  "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+  "topic_overlap": [
+   "and",
+   "generation"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T13",
+  "facet": "T13-F4",
+  "query": "vulnerability reproduction and proof of concept generation agent tool use",
+  "paper_id": "doi:10.48550/arxiv.2502.01821",
+  "title": "Agentic Bug Reproduction for Effective Automated Program Repair at Google",
+  "topic_overlap": [
+   "agent",
+   "and",
+   "generation",
+   "reproduction",
+   "use"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T13",
+  "facet": "T13-F4",
+  "query": "vulnerability reproduction and proof of concept generation agent tool use",
+  "paper_id": "doi:10.48550/arxiv.2605.05000",
+  "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+  "topic_overlap": [
+   "and",
+   "tool"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T13",
+  "facet": "T13-F1",
+  "query": "vulnerability reproduction and proof of concept generation retrieval augmented generation",
+  "paper_id": "doi:10.1145/3797277",
+  "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+  "topic_overlap": [
+   "and",
+   "generation"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T13",
+  "facet": "T13-F1",
+  "query": "vulnerability reproduction and proof of concept generation retrieval augmented generation",
+  "paper_id": "doi:10.1109/access.2026.3676577",
+  "title": "Evaluating Retrieval-Augmented Generation for LLM-Based Vulnerability Detection: An Empirical Study on Real-World Java V",
+  "topic_overlap": [
+   "and",
+   "generation",
+   "retrieval",
+   "use"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T14",
+  "facet": "T14-F0",
+  "query": "vulnerability localization",
+  "paper_id": "doi:10.1109/icse55347.2025.00038",
+  "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+  "topic_overlap": [],
+  "suspect": true
+ },
+ {
+  "topic": "T14",
+  "facet": "T14-F0",
+  "query": "vulnerability localization",
+  "paper_id": "doi:10.1145/3468264.3468597",
+  "title": "Vulnerability detection with fine-grained interpretations",
+  "topic_overlap": [
+   "graph"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T14",
+  "facet": "T14-F9",
+  "query": "vulnerability localization patch program repair",
+  "paper_id": "doi:10.1145/3510003.3510177",
+  "title": "DEAR: a novel deep learning-based approach for automated program repair",
+  "topic_overlap": [
+   "localization",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T14",
+  "facet": "T14-F9",
+  "query": "vulnerability localization patch program repair",
+  "paper_id": "doi:10.1145/3715004",
+  "title": "Hybrid Automated Program Repair by Combining Large Language Models and Program Analysis",
+  "topic_overlap": [
+   "localization",
+   "repair"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T14",
+  "facet": "T14-F2",
+  "query": "vulnerability localization graph code property graph",
+  "paper_id": "doi:10.1145/3597503.3623345",
+  "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+  "topic_overlap": [
+   "graph"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T14",
+  "facet": "T14-F2",
+  "query": "vulnerability localization graph code property graph",
+  "paper_id": "doi:10.1007/s10515-023-00379-9",
+  "title": "bjXnet: an improved bug localization model based on code property graph and attention mechanism",
+  "topic_overlap": [
+   "graph",
+   "localization",
+   "property"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T14",
+  "facet": "T14-F10",
+  "query": "vulnerability localization vulnerability localization slicing",
+  "paper_id": "doi:10.1109/tse.2025.3649250",
+  "title": "Evaluating Large Language Models for Line-Level Vulnerability Localization",
+  "topic_overlap": [
+   "localization"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T14",
+  "facet": "T14-F10",
+  "query": "vulnerability localization vulnerability localization slicing",
+  "paper_id": "doi:10.1145/3551349.3560428",
+  "title": "Reentrancy Vulnerability Detection and Localization: A Deep Learning Based Two-phase Approach",
+  "topic_overlap": [
+   "localization"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T15",
+  "facet": "T15-F0",
+  "query": "smart contract vulnerability detection",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+  "topic_overlap": [
+   "contract",
+   "graph",
+   "smart"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T15",
+  "facet": "T15-F0",
+  "query": "smart contract vulnerability detection",
+  "paper_id": "doi:10.1109/sp46215.2023.10179324",
+  "title": "Examining Zero-Shot Vulnerability Repair with Large Language Models",
+  "topic_overlap": [
+   "smart"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T15",
+  "facet": "T15-F3",
+  "query": "smart contract vulnerability detection fine-tuning prompt",
+  "paper_id": "doi:10.1109/sp46215.2023.10179324",
+  "title": "Examining Zero-Shot Vulnerability Repair with Large Language Models",
+  "topic_overlap": [
+   "smart"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T15",
+  "facet": "T15-F3",
+  "query": "smart contract vulnerability detection fine-tuning prompt",
+  "paper_id": "doi:10.1145/3639478.3643065",
+  "title": "Prompt-Enhanced Software Vulnerability Detection Using ChatGPT",
+  "topic_overlap": [
+   "prompt"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T15",
+  "facet": "T15-F2",
+  "query": "smart contract vulnerability detection graph code property graph",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+  "topic_overlap": [
+   "contract",
+   "graph",
+   "smart"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T15",
+  "facet": "T15-F2",
+  "query": "smart contract vulnerability detection graph code property graph",
+  "paper_id": "doi:10.1145/3597503.3623345",
+  "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+  "topic_overlap": [
+   "graph"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T16",
+  "facet": "T16-F0",
+  "query": "vulnerability datasets and benchmark construction",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T16",
+  "facet": "T16-F0",
+  "query": "vulnerability datasets and benchmark construction",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T16",
+  "facet": "T16-F5",
+  "query": "vulnerability datasets and benchmark construction 基准与数据集",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T16",
+  "facet": "T16-F5",
+  "query": "vulnerability datasets and benchmark construction 基准与数据集",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T17",
+  "facet": "T17-F0",
+  "query": "security of LLM code agents",
+  "paper_id": "doi:10.48550/arxiv.2506.05692",
+  "title": "SafeGenBench: A Benchmark Framework for Security Vulnerability Detection in LLM-Generated Code",
+  "topic_overlap": [],
+  "suspect": true
+ },
+ {
+  "topic": "T17",
+  "facet": "T17-F0",
+  "query": "security of LLM code agents",
+  "paper_id": "arxiv:2402.11208",
+  "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+  "topic_overlap": [
+   "agent",
+   "agents"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T17",
+  "facet": "T17-F4",
+  "query": "security of LLM code agents agent",
+  "paper_id": "arxiv:2402.11208",
+  "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+  "topic_overlap": [
+   "agent",
+   "agents"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T17",
+  "facet": "T17-F4",
+  "query": "security of LLM code agents agent",
+  "paper_id": "arxiv:2510.14700",
+  "title": "LLM Agents for Automated Web Vulnerability Reproduction: Are We There Yet?",
+  "topic_overlap": [
+   "agent",
+   "agents"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T17",
+  "facet": "T17-F3",
+  "query": "security of LLM code agents prompt 与微调",
+  "paper_id": "arxiv:2506.05739",
+  "title": "To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt",
+  "topic_overlap": [
+   "agent",
+   "agents",
+   "prompt"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T17",
+  "facet": "T17-F3",
+  "query": "security of LLM code agents prompt 与微调",
+  "paper_id": "arxiv:2610.09264",
+  "title": "Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files",
+  "topic_overlap": [
+   "agent",
+   "agents",
+   "prompt"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T18",
+  "facet": "T18-F0",
+  "query": "automated exploit generation",
+  "paper_id": "doi:10.48550/arxiv.2301.13246",
+  "title": "Conversational Automated Program Repair",
+  "topic_overlap": [
+   "generation"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T18",
+  "facet": "T18-F0",
+  "query": "automated exploit generation",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language",
+  "topic_overlap": [
+   "exploit"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T18",
+  "facet": "T18-F9",
+  "query": "automated exploit generation 补丁与修复",
+  "paper_id": "doi:10.48550/arxiv.2301.13246",
+  "title": "Conversational Automated Program Repair",
+  "topic_overlap": [
+   "generation"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T18",
+  "facet": "T18-F9",
+  "query": "automated exploit generation 补丁与修复",
+  "paper_id": "doi:10.1109/ase56229.2023.00063",
+  "title": "Gamma: Revisiting Template-Based Automated Program Repair Via Mask Prediction",
+  "topic_overlap": [
+   "generation"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T19",
+  "facet": "T19-F0",
+  "query": "vulnerability prioritization and risk scoring",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+  "topic_overlap": [
+   "and",
+   "risk"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T19",
+  "facet": "T19-F0",
+  "query": "vulnerability prioritization and risk scoring",
+  "paper_id": "doi:10.1080/09503153.2021.1932787",
+  "title": "Risk, Vulnerability and Complexity: Transitional Safeguarding as a Reframing of Binary Perspectives",
+  "topic_overlap": [
+   "and",
+   "risk"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T19",
+  "facet": "T19-F12",
+  "query": "vulnerability prioritization and risk scoring 优先级与风险评分",
+  "paper_id": "arxiv:2610.13071",
+  "title": "CAPE - Context-Aware Prioritization Engine for Vulnerability Scoring and Management",
+  "topic_overlap": [
+   "and",
+   "prioritization",
+   "risk",
+   "scoring"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T19",
+  "facet": "T19-F12",
+  "query": "vulnerability prioritization and risk scoring 优先级与风险评分",
+  "paper_id": "arxiv:2506.01220",
+  "title": "Vulnerability Management Chaining: An Integrated Framework for Efficient Cybersecurity Risk Prioritization",
+  "topic_overlap": [
+   "and",
+   "prioritization",
+   "risk",
+   "scoring"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T19",
+  "facet": "T19-F2",
+  "query": "vulnerability prioritization and risk scoring 图",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+  "topic_overlap": [
+   "and",
+   "risk"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T19",
+  "facet": "T19-F2",
+  "query": "vulnerability prioritization and risk scoring 图",
+  "paper_id": "doi:10.1109/icassp49660.2025.10890652",
+  "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Models",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T19",
+  "facet": "T19-F5",
+  "query": "vulnerability prioritization and risk scoring 基准与数据集",
+  "paper_id": "arxiv:2302.14172",
+  "title": "Enhancing Vulnerability Prioritization: Data-Driven Exploit Predictions with Community-Driven Insights",
+  "topic_overlap": [
+   "and",
+   "prioritization",
+   "risk",
+   "scoring"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T19",
+  "facet": "T19-F5",
+  "query": "vulnerability prioritization and risk scoring 基准与数据集",
+  "paper_id": "doi:10.48550/arxiv.2507.17066",
+  "title": "Risk In Context: Benchmarking Privacy Leakage of Foundation Models in Synthetic Tabular Data Generation",
+  "topic_overlap": [
+   "and",
+   "risk"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T20",
+  "facet": "T20-F0",
+  "query": "security patch identification and silent fix detection",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+  "topic_overlap": [
+   "and",
+   "fix"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T20",
+  "facet": "T20-F0",
+  "query": "security patch identification and silent fix detection",
+  "paper_id": "doi:10.1145/3650212.3680323",
+  "title": "Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT",
+  "topic_overlap": [
+   "and",
+   "fix"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T20",
+  "facet": "T20-F9",
+  "query": "security patch identification and silent fix detection 补丁与修复",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+  "topic_overlap": [
+   "and",
+   "fix"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T20",
+  "facet": "T20-F9",
+  "query": "security patch identification and silent fix detection 补丁与修复",
+  "paper_id": "doi:10.1145/3650212.3680323",
+  "title": "Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT",
+  "topic_overlap": [
+   "and",
+   "fix"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T20",
+  "facet": "T20-F6",
+  "query": "security patch identification and silent fix detection 二进制与跨架构",
+  "paper_id": "doi:10.1007/978-3-031-30122-3_28",
+  "title": "Deep-Learning-Based Vulnerability Detection in Binary Executables",
+  "topic_overlap": [
+   "and",
+   "identification"
+  ],
+  "suspect": false
+ },
+ {
+  "topic": "T20",
+  "facet": "T20-F6",
+  "query": "security patch identification and silent fix detection 二进制与跨架构",
+  "paper_id": "doi:10.1109/tse.2023.3332732",
+  "title": "PatchDiscovery: Patch Presence Test for Identifying Binary Vulnerabilities Based on Key Basic Blocks",
+  "topic_overlap": [
+   "and"
+  ],
+  "suspect": false
+ }
+]

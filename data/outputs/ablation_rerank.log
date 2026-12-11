@@ -1,0 +1,9 @@
+rerank: 6 facet(s)
+{
+  "facets": 6,
+  "base": 0.5833,
+  "rerank": 0.3333,
+  "gain": -0.25,
+  "sec_per_facet": 218.0
+}
+report -> data\outputs\ablation_rerank.md

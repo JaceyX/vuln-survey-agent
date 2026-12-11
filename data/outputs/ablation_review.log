@@ -1,0 +1,18 @@
+review: 10 facet(s)
+[1/10] T01-F0: cites=21 invalid=0 conflict=2 miss=False
+[2/10] T03-F2: cites=14 invalid=0 conflict=1 miss=False
+[3/10] T06-F0: cites=23 invalid=0 conflict=4 miss=False
+[4/10] T07-F3: cites=26 invalid=0 conflict=3 miss=False
+[5/10] T09-F8: cites=21 invalid=0 conflict=2 miss=False
+[6/10] T11-F6: cites=24 invalid=0 conflict=2 miss=False
+[7/10] T13-F1: cites=25 invalid=0 conflict=4 miss=False
+[8/10] T15-F0: cites=32 invalid=0 conflict=4 miss=False
+[9/10] T17-F4: cites=25 invalid=0 conflict=3 miss=False
+[10/10] T19-F12: cites=24 invalid=0 conflict=3 miss=False
+{
+  "facets": 10,
+  "no_citations": 0,
+  "with_invalid": 0,
+  "missing_conflict": 0
+}
+report -> data\outputs\ablation_review.md

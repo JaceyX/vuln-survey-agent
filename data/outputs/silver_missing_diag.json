@@ -1,0 +1,146 @@
+[
+ {
+  "facet": "T02-F0",
+  "query": "dataset leakage and benchmark validity in vulnerability detection",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 963
+ },
+ {
+  "facet": "T02-F5",
+  "query": "dataset leakage and benchmark validity in vulnerability detection benchmark dataset",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 869
+ },
+ {
+  "facet": "T08-F2",
+  "query": "LLM agent repository level issue resolution graph code property graph",
+  "paper_id": "doi:10.48550/arxiv.2509.20491",
+  "title": "SpecDetect4ML: Detecting Non-Local ML Code Smells with Code Property Graphs",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 383
+ },
+ {
+  "facet": "T10-F0",
+  "query": "directed fuzzing and distance guided fuzzing",
+  "paper_id": "doi:10.1145/3650212.3680359",
+  "title": "ThinkRepair: Self-Directed Automated Program Repair",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 571
+ },
+ {
+  "facet": "T11-F0",
+  "query": "memory safety sanitizer and detection",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 566
+ },
+ {
+  "facet": "T11-F6",
+  "query": "memory safety sanitizer and detection binary firmware assembly",
+  "paper_id": "doi:10.23919/wac50355.2021.9559467",
+  "title": "Binary Vulnerability Mining Based on Long Short-Term Memory Network",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 460
+ },
+ {
+  "facet": "T14-F2",
+  "query": "vulnerability localization graph code property graph",
+  "paper_id": "doi:10.1007/s10515-023-00379-9",
+  "title": "bjXnet: an improved bug localization model based on code property graph and attention mechanism",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": null
+ },
+ {
+  "facet": "T15-F0",
+  "query": "smart contract vulnerability detection",
+  "paper_id": "doi:10.1109/sp46215.2023.10179324",
+  "title": "Examining Zero-Shot Vulnerability Repair with Large Language Models",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 329
+ },
+ {
+  "facet": "T16-F0",
+  "query": "vulnerability datasets and benchmark construction",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 419
+ },
+ {
+  "facet": "T16-F5",
+  "query": "vulnerability datasets and benchmark construction 基准与数据集",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "title": "LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 413
+ },
+ {
+  "facet": "T18-F9",
+  "query": "automated exploit generation 补丁与修复",
+  "paper_id": "doi:10.48550/arxiv.2301.13246",
+  "title": "Conversational Automated Program Repair",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 312
+ },
+ {
+  "facet": "T19-F0",
+  "query": "vulnerability prioritization and risk scoring",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+  "in_corpus": true,
+  "has_fulltext": true,
+  "rank_full": 337
+ },
+ {
+  "facet": "T19-F2",
+  "query": "vulnerability prioritization and risk scoring 图",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+  "in_corpus": true,
+  "has_fulltext": true,
+  "rank_full": 301
+ },
+ {
+  "facet": "T19-F5",
+  "query": "vulnerability prioritization and risk scoring 基准与数据集",
+  "paper_id": "doi:10.48550/arxiv.2507.17066",
+  "title": "Risk In Context: Benchmarking Privacy Leakage of Foundation Models in Synthetic Tabular Data Generation",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 573
+ },
+ {
+  "facet": "T20-F0",
+  "query": "security patch identification and silent fix detection",
+  "paper_id": "doi:10.1145/3650212.3680323",
+  "title": "Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 468
+ },
+ {
+  "facet": "T20-F9",
+  "query": "security patch identification and silent fix detection 补丁与修复",
+  "paper_id": "doi:10.1145/3650212.3680323",
+  "title": "Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT",
+  "in_corpus": true,
+  "has_fulltext": false,
+  "rank_full": 497
+ }
+]

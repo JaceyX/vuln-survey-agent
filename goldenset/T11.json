@@ -1,0 +1,275 @@
+{
+  "topic_id": "T11",
+  "name": "memory safety sanitizer and detection",
+  "note": "sanitizer、UAF/溢出检测",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3510003.3510219",
+      "title": "MVD: memory-related vulnerability detection based on flow-sensitive graph neural networks",
+      "year": 2022,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 158,
+      "paper_id": "doi:10.1145/3510003.3510219",
+      "relevance": 7.726
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/access.2026.3704541",
+      "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+      "year": 2026,
+      "venue": "IEEE Access",
+      "cited_by_count": 121,
+      "paper_id": "doi:10.1109/access.2026.3704541",
+      "relevance": 4.144
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2505.22010",
+      "title": "VulBinLLM: LLM-powered Vulnerability Detection for Stripped Binaries",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 25,
+      "paper_id": "doi:10.48550/arxiv.2505.22010",
+      "relevance": 4.148
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.18653/v1/2024.acl-tutorials.5",
+      "title": "Vulnerabilities of Large Language Models to Adversarial Attacks",
+      "year": 2024,
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "cited_by_count": 11,
+      "paper_id": "doi:10.18653/v1/2024.acl-tutorials.5",
+      "relevance": 4.079
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.65025/icaic25164a",
+      "title": "A Scalable Framework for Interpretable Binary Vulnerability Analysis Using Data Dependency Modeling",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 8,
+      "paper_id": "doi:10.65025/icaic25164a",
+      "relevance": 4.217
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/csr54599.2022.9850330",
+      "title": "Semantic-Aware Vulnerability Detection",
+      "year": 2022,
+      "venue": "IEEE International Conference on Cyber Security and Resilience (CSR)",
+      "cited_by_count": 5,
+      "paper_id": "doi:10.1109/csr54599.2022.9850330",
+      "relevance": 6.434
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/ibcast71075.2026.11762223",
+      "title": "VulnAgent: A Multi-Agent Agentic System for Automated Vulnerability Detection, CWE Classification and Patch Generation in C/C++ Code",
+      "year": 2026,
+      "venue": "International Bhurban Conference on Applied Sciences and Technology (IBCAST)",
+      "cited_by_count": 2,
+      "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+      "relevance": 7.297
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.23919/wac50355.2021.9559467",
+      "title": "Binary Vulnerability Mining Based on Long Short-Term Memory Network",
+      "year": 2021,
+      "venue": "World Automation Congress (WAC)",
+      "cited_by_count": 2,
+      "paper_id": "doi:10.23919/wac50355.2021.9559467",
+      "relevance": 4.75
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2605.04000",
+      "title": "Mitigating False Positives in Static Memory Safety Analysis of Rust Programs via Reinforcement Learning",
+      "year": 2026,
+      "venue": "arXiv",
+      "cited_by_count": 1,
+      "paper_id": "doi:10.48550/arxiv.2605.04000",
+      "relevance": 9.852
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.26689/jera.v9i5.12398",
+      "title": "A Binary Vulnerability Similarity Detection Model Based on Deep Graph Matching",
+      "year": 2025,
+      "venue": "Journal of Electronic Research and Application",
+      "cited_by_count": 1,
+      "paper_id": "doi:10.26689/jera.v9i5.12398",
+      "relevance": 4.887
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3755881.3755918",
+      "title": "Tech-ASan: Two-stage check for Address Sanitizer",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2506.05022",
+      "relevance": 17.129
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "PACSan: Enforcing Memory Safety Based on ARM PA",
+      "year": 2022,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2202.03950",
+      "relevance": 15.648
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T11-F0",
+      "route": "主题主干",
+      "query": "memory safety sanitizer and detection",
+      "must_cite": [
+        "doi:10.1145/3510003.3510219",
+        "arxiv:2506.05022"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3510003.3510219",
+          "title": "MVD: memory-related vulnerability detection based on flow-sensitive graph neural networks",
+          "year": 2022,
+          "cited_by_count": 158
+        },
+        {
+          "paper_id": "doi:10.1109/access.2026.3704541",
+          "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+          "year": 2026,
+          "cited_by_count": 121
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2505.22010",
+          "title": "VulBinLLM: LLM-powered Vulnerability Detection for Stripped Binaries",
+          "year": 2025,
+          "cited_by_count": 25
+        },
+        {
+          "paper_id": "doi:10.18653/v1/2024.acl-tutorials.5",
+          "title": "Vulnerabilities of Large Language Models to Adversarial Attacks",
+          "year": 2024,
+          "cited_by_count": 11
+        },
+        {
+          "paper_id": "doi:10.65025/icaic25164a",
+          "title": "A Scalable Framework for Interpretable Binary Vulnerability Analysis Using Data Dependency Modeling",
+          "year": 2025,
+          "cited_by_count": 8
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3510003.3510219",
+        "doi:10.1109/access.2026.3704541"
+      ],
+      "status": "frozen",
+      "note": "去 AgentLeak（隐私泄漏）；留 MVD，换 Tech-ASan（内存安全 sanitizer，名次 3）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T11-F6",
+      "route": "二进制与跨架构",
+      "query": "memory safety sanitizer and detection binary firmware assembly",
+      "must_cite": [
+        "doi:10.48550/arxiv.2505.22010",
+        "doi:10.23919/wac50355.2021.9559467"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2505.22010",
+          "title": "VulBinLLM: LLM-powered Vulnerability Detection for Stripped Binaries",
+          "year": 2025,
+          "cited_by_count": 25
+        },
+        {
+          "paper_id": "doi:10.23919/wac50355.2021.9559467",
+          "title": "Binary Vulnerability Mining Based on Long Short-Term Memory Network",
+          "year": 2021,
+          "cited_by_count": 2
+        },
+        {
+          "paper_id": "doi:10.26689/jera.v9i5.12398",
+          "title": "A Binary Vulnerability Similarity Detection Model Based on Deep Graph Matching",
+          "year": 2025,
+          "cited_by_count": 1
+        }
+      ],
+      "prefill": [
+        "doi:10.48550/arxiv.2505.22010",
+        "doi:10.23919/wac50355.2021.9559467"
+      ],
+      "status": "frozen",
+      "note": "二进制分支：VulBinLLM + LSTM 二进制漏洞挖掘",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T11-F4",
+      "route": "agent / 工具调用",
+      "query": "memory safety sanitizer and detection agent tool use",
+      "must_cite": [
+        "doi:10.1109/ibcast71075.2026.11762223",
+        "doi:10.48550/arxiv.2605.05000"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/access.2026.3704541",
+          "title": "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems",
+          "year": 2026,
+          "cited_by_count": 121
+        },
+        {
+          "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+          "title": "VulnAgent: A Multi-Agent Agentic System for Automated Vulnerability Detection, CWE Classification and Patch Generation in C/C++ Code",
+          "year": 2026,
+          "cited_by_count": 2
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/access.2026.3704541",
+        "doi:10.1109/ibcast71075.2026.11762223"
+      ],
+      "status": "frozen",
+      "note": "agent 分支：VulnAgent + Agentic Vulnerability Reasoning on COTS",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T11-F7",
+      "route": "静态分析与告警降噪",
+      "query": "memory safety sanitizer and detection static analysis false positive",
+      "must_cite": [
+        "doi:10.48550/arxiv.2605.04000",
+        "arxiv:2506.05022"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2605.04000",
+          "title": "Mitigating False Positives in Static Memory Safety Analysis of Rust Programs via Reinforcement Learning",
+          "year": 2026,
+          "cited_by_count": 1
+        },
+        {
+          "paper_id": "arxiv:2506.05022",
+          "title": "Tech-ASan: Two-stage check for Address Sanitizer",
+          "year": 2025,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "arxiv:2506.05022",
+        "doi:10.48550/arxiv.2605.04000"
+      ],
+      "status": "frozen",
+      "note": "静态分析分支：Rust 内存安全误报抑制 + Tech-ASan",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

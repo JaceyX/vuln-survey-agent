@@ -1,0 +1,14 @@
+评测 55 个 facet（来自 20 个主题）
+按 --facets 过滤后 5 个 facet
+{
+  "topics": 5,
+  "recall@10": 0.1,
+  "recall@20": 0.3,
+  "mrr": 0.0973,
+  "citation_pass_rate": 1.0,
+  "topics_with_citations": 5,
+  "citation_grounded_rate": 0.5349,
+  "topics_no_citations": 0,
+  "topics_degraded": 0
+}
+报告：data\outputs\eval_conf5_deepseek.md

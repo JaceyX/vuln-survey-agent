@@ -1,0 +1,257 @@
+{
+  "topic_id": "T17",
+  "name": "security of LLM code agents",
+  "note": "代码 agent 的注入、后门、越权",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2506.05692",
+      "title": "SafeGenBench: A Benchmark Framework for Security Vulnerability Detection in LLM-Generated Code",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 44,
+      "paper_id": "doi:10.48550/arxiv.2506.05692",
+      "relevance": 6.788
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2605.09461",
+      "title": "VulTriage: Triple-Path Context Augmentation for LLM-Based Vulnerability Detection",
+      "year": 2026,
+      "venue": "arXiv",
+      "cited_by_count": 6,
+      "paper_id": "doi:10.48550/arxiv.2605.09461",
+      "relevance": 5.068
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2605.05000",
+      "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+      "year": 2026,
+      "venue": "arXiv",
+      "cited_by_count": 4,
+      "paper_id": "doi:10.48550/arxiv.2605.05000",
+      "relevance": 9.175
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+      "year": 2024,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2402.11208",
+      "relevance": 8.703
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "LLM Agents for Bug Localization in Cloud-Native Network Functions via Code Property Graphs",
+      "year": 2026,
+      "venue": "Helda - University of Helsinki Institutional Repository",
+      "cited_by_count": 0,
+      "paper_id": "openalex:W7197134613",
+      "relevance": 8.641
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "LLM Agents for Automated Web Vulnerability Reproduction: Are We There Yet?",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2510.14700",
+      "relevance": 8.616
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Self-Activating LLM Backdoors",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2612.10049",
+      "relevance": 8.23
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Unbounded Losses, Unchecked Inputs: Measuring the Safeguards of LLM Options-Trading Agents",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2610.24289",
+      "relevance": 8.023
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2506.05739",
+      "relevance": 7.655
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2610.09264",
+      "relevance": 7.493
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "AgenticVulHunter: Bringing Local Agentic Vulnerability Hunting to Your Terminal",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2610.27383",
+      "relevance": 7.484
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2612.02980",
+      "relevance": 7.42
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T17-F0",
+      "route": "主题主干",
+      "query": "security of LLM code agents",
+      "must_cite": [
+        "doi:10.48550/arxiv.2506.05692",
+        "arxiv:2402.11208"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2506.05692",
+          "title": "SafeGenBench: A Benchmark Framework for Security Vulnerability Detection in LLM-Generated Code",
+          "year": 2025,
+          "cited_by_count": 44
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2605.09461",
+          "title": "VulTriage: Triple-Path Context Augmentation for LLM-Based Vulnerability Detection",
+          "year": 2026,
+          "cited_by_count": 6
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2605.05000",
+          "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "paper_id": "arxiv:2402.11208",
+          "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+          "year": 2024,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "openalex:W7197134613",
+          "title": "LLM Agents for Bug Localization in Cloud-Native Network Functions via Code Property Graphs",
+          "year": 2026,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "arxiv:2402.11208",
+        "doi:10.48550/arxiv.2605.05000"
+      ],
+      "status": "frozen",
+      "note": "主干：SafeGenBench + agent 后门威胁",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T17-F4",
+      "route": "agent / 工具调用",
+      "query": "security of LLM code agents agent",
+      "must_cite": [
+        "arxiv:2510.14700",
+        "arxiv:2610.27383"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2605.05000",
+          "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "paper_id": "arxiv:2402.11208",
+          "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+          "year": 2024,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2510.14700",
+          "title": "LLM Agents for Automated Web Vulnerability Reproduction: Are We There Yet?",
+          "year": 2025,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2610.24289",
+          "title": "Unbounded Losses, Unchecked Inputs: Measuring the Safeguards of LLM Options-Trading Agents",
+          "year": 2026,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2610.27383",
+          "title": "AgenticVulHunter: Bringing Local Agentic Vulnerability Hunting to Your Terminal",
+          "year": 2026,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "arxiv:2402.11208",
+        "arxiv:2510.14700"
+      ],
+      "status": "frozen",
+      "note": "agent 分支：Web 漏洞复现 agent 评估 + AgenticVulHunter",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T17-F3",
+      "route": "prompt 与微调",
+      "query": "security of LLM code agents prompt 与微调",
+      "must_cite": [
+        "arxiv:2506.05739",
+        "arxiv:2610.09264"
+      ],
+      "suggested": [
+        {
+          "paper_id": "arxiv:2506.05739",
+          "title": "To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt",
+          "year": 2025,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2610.09264",
+          "title": "Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files",
+          "year": 2026,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "arxiv:2506.05739",
+        "arxiv:2610.09264"
+      ],
+      "status": "frozen",
+      "note": "prompt 分支：提示注入防御 + 编码 agent 包幻觉攻击",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

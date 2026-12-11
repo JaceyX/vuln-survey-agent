@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\15820\Doubao\chats\2026-12-08\new-chat\review-agent\scripts\fetch_pdfs.py", line 100, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\15820\Doubao\chats\2026-12-08\new-chat\review-agent\scripts\fetch_pdfs.py", line 51, in main
+    papers = [json.loads(l) for l in papers_path.read_text(encoding="utf-8").splitlines() if l.strip()]
+              ~~~~~~~~~~^^^
+  File "C:\Users\15820\AppData\Local\Programs\Python\Python313\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\15820\AppData\Local\Programs\Python\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\15820\AppData\Local\Programs\Python\Python313\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Unterminated string starting at: line 1 column 2084 (char 2083)

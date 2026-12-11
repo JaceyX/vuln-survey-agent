@@ -1,0 +1,227 @@
+{
+  "topic_id": "T18",
+  "name": "automated exploit generation",
+  "note": "利用自动生成（AEG 系）",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2301.13246",
+      "title": "Conversational Automated Program Repair",
+      "year": 2023,
+      "venue": "arXiv",
+      "cited_by_count": 203,
+      "paper_id": "doi:10.48550/arxiv.2301.13246",
+      "relevance": 4.28
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icassp48485.2024.10448041",
+      "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+      "year": 2024,
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "cited_by_count": 160,
+      "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+      "relevance": 4.318
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/ase56229.2023.00063",
+      "title": "Gamma: Revisiting Template-Based Automated Program Repair Via Mask Prediction",
+      "year": 2023,
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "cited_by_count": 128,
+      "paper_id": "doi:10.1109/ase56229.2023.00063",
+      "relevance": 5.097
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse48619.2023.00111",
+      "title": "KNOD: Domain Knowledge Distilled Tree Decoder for Automated Program Repair",
+      "year": 2023,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 104,
+      "paper_id": "doi:10.1109/icse48619.2023.00111",
+      "relevance": 4.121
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2023.3255177",
+      "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+      "year": 2023,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 67,
+      "paper_id": "doi:10.1109/tse.2023.3255177",
+      "relevance": 4.146
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2502.01821",
+      "title": "Agentic Bug Reproduction for Effective Automated Program Repair at Google",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 46,
+      "paper_id": "doi:10.48550/arxiv.2502.01821",
+      "relevance": 5.057
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2411.06493",
+      "title": "LProtector: An LLM-driven Vulnerability Detection System",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 30,
+      "paper_id": "doi:10.48550/arxiv.2411.06493",
+      "relevance": 4.949
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2509.03331",
+      "title": "VulnRepairEval: An Exploit-Based Evaluation Framework for Assessing Large Language Model Vulnerability Repair Capabilities",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 27,
+      "paper_id": "doi:10.48550/arxiv.2509.03331",
+      "relevance": 6.502
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.18653/v1/2021.findings-acl.111",
+      "title": "Grammar-Based Patches Generation for Automated Program Repair",
+      "year": 2021,
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "cited_by_count": 26,
+      "paper_id": "doi:10.18653/v1/2021.findings-acl.111",
+      "relevance": 5.15
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1007/s11219-025-09709-4",
+      "title": "Adversarial patch generation for automated program repair",
+      "year": 2025,
+      "venue": "Software Quality Journal",
+      "cited_by_count": 8,
+      "paper_id": "doi:10.1007/s11219-025-09709-4",
+      "relevance": 6.398
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icsme58944.2024.00039",
+      "title": "The Impact of Program Reduction on Automated Program Repair",
+      "year": 2024,
+      "venue": "IEEE International Conference on Software Maintenance (ICSM)",
+      "cited_by_count": 7,
+      "paper_id": "doi:10.1109/icsme58944.2024.00039",
+      "relevance": 4.121
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.2139/ssrn.7254143",
+      "title": "Patchproof: Exploit-grounded Evidence for Security Patch Correctness June 2026",
+      "year": 2026,
+      "venue": "SSRN Electronic Journal",
+      "cited_by_count": 2,
+      "paper_id": "doi:10.2139/ssrn.7254143",
+      "relevance": 5.039
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T18-F0",
+      "route": "主题主干",
+      "query": "automated exploit generation",
+      "must_cite": [
+        "arxiv:2505.01065",
+        "arxiv:2011.07862"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2301.13246",
+          "title": "Conversational Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 203
+        },
+        {
+          "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+          "title": "FuzzLLM: A Novel and Universal Fuzzing Framework for Proactively Discovering Jailbreak Vulnerabilities in Large Language Models",
+          "year": 2024,
+          "cited_by_count": 160
+        },
+        {
+          "paper_id": "doi:10.1109/ase56229.2023.00063",
+          "title": "Gamma: Revisiting Template-Based Automated Program Repair Via Mask Prediction",
+          "year": 2023,
+          "cited_by_count": 128
+        },
+        {
+          "paper_id": "doi:10.1109/icse48619.2023.00111",
+          "title": "KNOD: Domain Knowledge Distilled Tree Decoder for Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 104
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2023.3255177",
+          "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+          "year": 2023,
+          "cited_by_count": 67
+        }
+      ],
+      "prefill": [
+        "doi:10.48550/arxiv.2301.13246",
+        "doi:10.1109/icassp48485.2024.10448041"
+      ],
+      "status": "frozen",
+      "note": "AEG 主干：LLM 自动利用生成评估 + 代码复用利用综述；原 suggested 全是 APR 论文",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    },
+    {
+      "facet_id": "T18-F9",
+      "route": "补丁与修复",
+      "query": "automated exploit generation 补丁与修复",
+      "must_cite": [
+        "arxiv:2508.01371",
+        "arxiv:2505.01065"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2301.13246",
+          "title": "Conversational Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 203
+        },
+        {
+          "paper_id": "doi:10.1109/ase56229.2023.00063",
+          "title": "Gamma: Revisiting Template-Based Automated Program Repair Via Mask Prediction",
+          "year": 2023,
+          "cited_by_count": 128
+        },
+        {
+          "paper_id": "doi:10.1109/icse48619.2023.00111",
+          "title": "KNOD: Domain Knowledge Distilled Tree Decoder for Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 104
+        },
+        {
+          "paper_id": "doi:10.1109/tse.2023.3255177",
+          "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+          "year": 2023,
+          "cited_by_count": 67
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2509.03331",
+          "title": "VulnRepairEval: An Exploit-Based Evaluation Framework for Assessing Large Language Model Vulnerability Repair Capabilities",
+          "year": 2025,
+          "cited_by_count": 27
+        }
+      ],
+      "prefill": [
+        "doi:10.48550/arxiv.2301.13246",
+        "doi:10.1109/ase56229.2023.00063"
+      ],
+      "status": "frozen",
+      "note": "原 must 全是 APR，与 automated exploit generation 不符；换 Prompt to Pwn（名次 4）+ Evaluating LLMs for AEG（1）",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

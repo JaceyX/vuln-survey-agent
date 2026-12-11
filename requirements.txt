@@ -1,0 +1,9 @@
+# 用法：python -m venv .venv && .venv\Scripts\activate && pip install -r requirements.txt
+requests>=2.31
+numpy>=1.26
+pypdf>=4.0
+
+# 可选（按需装，代码里是懒加载，不装不影响离线链路）
+# pymilvus>=2.4          # RA_STORE=milvus
+# sentence-transformers  # RA_EMBED_MODEL=bge-m3 / RA_RERANK_MODEL=bge-reranker-v2-m3
+# fastapi uvicorn        # 换成生产版服务时

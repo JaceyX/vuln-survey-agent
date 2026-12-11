@@ -1,0 +1,222 @@
+{
+  "topic_id": "T04",
+  "name": "binary vulnerability detection",
+  "note": "二进制侧：函数相似性、补丁差分、跨架构",
+  "status": "silver",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/ijcnn55064.2022.9892280",
+      "title": "VulBERTa: Simplified Source Code Pre-Training for Vulnerability Detection",
+      "year": 2022,
+      "venue": "International Joint Conference on Neural Networks (IJCNN)",
+      "cited_by_count": 352,
+      "paper_id": "doi:10.1109/ijcnn55064.2022.9892280",
+      "relevance": 5.661
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.14722/ndss.2023.24415",
+      "title": "VulHawk: Cross-architecture Vulnerability Detection with Entropy-based Binary Code Search",
+      "year": 2023,
+      "venue": "Network and Distributed System Security Symposium",
+      "cited_by_count": 161,
+      "paper_id": "doi:10.14722/ndss.2023.24415",
+      "relevance": 6.473
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2304.07232",
+      "title": "Evaluation of ChatGPT Model for Vulnerability Detection",
+      "year": 2023,
+      "venue": "arXiv",
+      "cited_by_count": 129,
+      "paper_id": "doi:10.48550/arxiv.2304.07232",
+      "relevance": 7.022
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3585386",
+      "title": "VulANalyzeR: Explainable Binary Vulnerability Detection with Multi-task Learning and Attentional Graph Convolution",
+      "year": 2023,
+      "venue": "ACM Transactions on Privacy and Security",
+      "cited_by_count": 54,
+      "paper_id": "doi:10.1145/3585386",
+      "relevance": 7.073
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3488932.3497764",
+      "title": "The Convergence of Source Code and Binary Vulnerability Discovery -- A Case Study",
+      "year": 2022,
+      "venue": "ACM Asia Conference on Computer and Communications Security (ASIA CCS)",
+      "cited_by_count": 44,
+      "paper_id": "doi:10.1145/3488932.3497764",
+      "relevance": 4.86
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2411.06493",
+      "title": "LProtector: An LLM-driven Vulnerability Detection System",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 30,
+      "paper_id": "doi:10.48550/arxiv.2411.06493",
+      "relevance": 6.097
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1007/978-3-031-30122-3_28",
+      "title": "Deep-Learning-Based Vulnerability Detection in Binary Executables",
+      "year": 2023,
+      "venue": "Lecture notes in computer science",
+      "cited_by_count": 26,
+      "paper_id": "doi:10.1007/978-3-031-30122-3_28",
+      "relevance": 6.674
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2408.02329",
+      "title": "From Generalist to Specialist: Exploring CWE-Specific Vulnerability Detection",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 26,
+      "paper_id": "doi:10.48550/arxiv.2408.02329",
+      "relevance": 6.552
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2505.22010",
+      "title": "VulBinLLM: LLM-powered Vulnerability Detection for Stripped Binaries",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 25,
+      "paper_id": "doi:10.48550/arxiv.2505.22010",
+      "relevance": 6.965
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3529836.3529926",
+      "title": "Learning-based Vulnerability Detection in Binary Code",
+      "year": 2022,
+      "venue": "International Conference on Machine Learning and Computing (ICMLC)",
+      "cited_by_count": 22,
+      "paper_id": "doi:10.1145/3529836.3529926",
+      "relevance": 7.398
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tnse.2022.3199990",
+      "title": "Recurrent Semantic Learning-Driven Fast Binary Vulnerability Detection in Healthcare Cyber Physical Systems",
+      "year": 2022,
+      "venue": "IEEE Transactions on Network Science and Engineering",
+      "cited_by_count": 22,
+      "paper_id": "doi:10.1109/tnse.2022.3199990",
+      "relevance": 6.627
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tse.2023.3332732",
+      "title": "PatchDiscovery: Patch Presence Test for Identifying Binary Vulnerabilities Based on Key Basic Blocks",
+      "year": 2023,
+      "venue": "IEEE Transactions on Software Engineering",
+      "cited_by_count": 17,
+      "paper_id": "doi:10.1109/tse.2023.3332732",
+      "relevance": 4.732
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T04-F0",
+      "route": "主题主干",
+      "query": "binary vulnerability detection",
+      "must_cite": [
+        "doi:10.1109/ijcnn55064.2022.9892280",
+        "doi:10.48550/arxiv.2304.07232"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/ijcnn55064.2022.9892280",
+          "title": "VulBERTa: Simplified Source Code Pre-Training for Vulnerability Detection",
+          "year": 2022,
+          "cited_by_count": 352
+        },
+        {
+          "paper_id": "doi:10.14722/ndss.2023.24415",
+          "title": "VulHawk: Cross-architecture Vulnerability Detection with Entropy-based Binary Code Search",
+          "year": 2023,
+          "cited_by_count": 161
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2304.07232",
+          "title": "Evaluation of ChatGPT Model for Vulnerability Detection",
+          "year": 2023,
+          "cited_by_count": 129
+        },
+        {
+          "paper_id": "doi:10.1145/3585386",
+          "title": "VulANalyzeR: Explainable Binary Vulnerability Detection with Multi-task Learning and Attentional Graph Convolution",
+          "year": 2023,
+          "cited_by_count": 54
+        },
+        {
+          "paper_id": "doi:10.1145/3488932.3497764",
+          "title": "The Convergence of Source Code and Binary Vulnerability Discovery -- A Case Study",
+          "year": 2022,
+          "cited_by_count": 44
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/ijcnn55064.2022.9892280",
+        "doi:10.48550/arxiv.2304.07232"
+      ]
+    },
+    {
+      "facet_id": "T04-F6",
+      "route": "二进制与跨架构",
+      "query": "binary vulnerability detection binary firmware assembly",
+      "must_cite": [
+        "doi:10.14722/ndss.2023.24415",
+        "doi:10.1007/978-3-031-30122-3_28"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.14722/ndss.2023.24415",
+          "title": "VulHawk: Cross-architecture Vulnerability Detection with Entropy-based Binary Code Search",
+          "year": 2023,
+          "cited_by_count": 161
+        },
+        {
+          "paper_id": "doi:10.1145/3585386",
+          "title": "VulANalyzeR: Explainable Binary Vulnerability Detection with Multi-task Learning and Attentional Graph Convolution",
+          "year": 2023,
+          "cited_by_count": 54
+        },
+        {
+          "paper_id": "doi:10.1145/3488932.3497764",
+          "title": "The Convergence of Source Code and Binary Vulnerability Discovery -- A Case Study",
+          "year": 2022,
+          "cited_by_count": 44
+        },
+        {
+          "paper_id": "doi:10.1007/978-3-031-30122-3_28",
+          "title": "Deep-Learning-Based Vulnerability Detection in Binary Executables",
+          "year": 2023,
+          "cited_by_count": 26
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2505.22010",
+          "title": "VulBinLLM: LLM-powered Vulnerability Detection for Stripped Binaries",
+          "year": 2025,
+          "cited_by_count": 25
+        }
+      ],
+      "prefill": [
+        "doi:10.14722/ndss.2023.24415",
+        "doi:10.1007/978-3-031-30122-3_28"
+      ]
+    }
+  ],
+  "note_silver": "must_cite 由 scripts/make_silver.py 从 prefill 复制，未经人工确认，不可对外引用"
+}

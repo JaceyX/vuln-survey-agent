@@ -1,0 +1,270 @@
+{
+  "topic_id": "T19",
+  "name": "vulnerability prioritization and risk scoring",
+  "note": "CVSS/EPSS/可达性驱动的优先级",
+  "status": "silver",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/tkde.2021.3095196",
+      "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+      "year": 2021,
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "cited_by_count": 470,
+      "paper_id": "doi:10.1109/tkde.2021.3095196",
+      "relevance": 4.299
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1080/09503153.2021.1932787",
+      "title": "Risk, Vulnerability and Complexity: Transitional Safeguarding as a Reframing of Binary Perspectives",
+      "year": 2021,
+      "venue": "Practice",
+      "cited_by_count": 72,
+      "paper_id": "doi:10.1080/09503153.2021.1932787",
+      "relevance": 5.454
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2507.17066",
+      "title": "Risk In Context: Benchmarking Privacy Leakage of Foundation Models in Synthetic Tabular Data Generation",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 9,
+      "paper_id": "doi:10.48550/arxiv.2507.17066",
+      "relevance": 4.727
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icassp49660.2025.10890652",
+      "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Models",
+      "year": 2025,
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "cited_by_count": 5,
+      "paper_id": "doi:10.1109/icassp49660.2025.10890652",
+      "relevance": 4.191
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2604.22176",
+      "title": "FixV2W: Correcting Invalid CVE-CWE Mappings with Knowledge Graph Embeddings",
+      "year": 2026,
+      "venue": "arXiv",
+      "cited_by_count": 2,
+      "paper_id": "doi:10.48550/arxiv.2604.22176",
+      "relevance": 4.356
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/ibcast71075.2026.11762223",
+      "title": "VulnAgent: A Multi-Agent Agentic System for Automated Vulnerability Detection, CWE Classification and Patch Generation in C/C++ Code",
+      "year": 2026,
+      "venue": "International Bhurban Conference on Applied Sciences and Technology (IBCAST)",
+      "cited_by_count": 2,
+      "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+      "relevance": 4.031
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Agentic AI for Autonomous Risk Triage and False Positive Reduction in Static Security Analysis",
+      "year": 2025,
+      "venue": "UTUPub (University of Turku)",
+      "cited_by_count": 1,
+      "paper_id": "openalex:W7112618467",
+      "relevance": 7.965
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "CAPE - Context-Aware Prioritization Engine for Vulnerability Scoring and Management",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2610.13071",
+      "relevance": 18.168
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/ACCESS.2026.3665768",
+      "title": "Vulnerability Management Chaining: An Integrated Framework for Efficient Cybersecurity Risk Prioritization",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2506.01220",
+      "relevance": 18.04
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Enhancing Vulnerability Prioritization: Data-Driven Exploit Predictions with Community-Driven Insights",
+      "year": 2023,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2302.14172",
+      "relevance": 15.444
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Bridging the Gap Between Security Metrics and Key Risk Indicators: An Empirical Framework for Vulnerability Prioritization",
+      "year": 2026,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2603.12450",
+      "relevance": 14.441
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": null,
+      "title": "Can LLMs Classify CVEs? Investigating LLMs Capabilities in Computing CVSS Vectors",
+      "year": 2025,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2504.10713",
+      "relevance": 13.498
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T19-F0",
+      "route": "主题主干",
+      "query": "vulnerability prioritization and risk scoring",
+      "must_cite": [
+        "doi:10.1109/tkde.2021.3095196",
+        "doi:10.1080/09503153.2021.1932787"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/tkde.2021.3095196",
+          "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+          "year": 2021,
+          "cited_by_count": 470
+        },
+        {
+          "paper_id": "doi:10.1080/09503153.2021.1932787",
+          "title": "Risk, Vulnerability and Complexity: Transitional Safeguarding as a Reframing of Binary Perspectives",
+          "year": 2021,
+          "cited_by_count": 72
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2507.17066",
+          "title": "Risk In Context: Benchmarking Privacy Leakage of Foundation Models in Synthetic Tabular Data Generation",
+          "year": 2025,
+          "cited_by_count": 9
+        },
+        {
+          "paper_id": "doi:10.1109/icassp49660.2025.10890652",
+          "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Models",
+          "year": 2025,
+          "cited_by_count": 5
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2604.22176",
+          "title": "FixV2W: Correcting Invalid CVE-CWE Mappings with Knowledge Graph Embeddings",
+          "year": 2026,
+          "cited_by_count": 2
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/tkde.2021.3095196",
+        "doi:10.1080/09503153.2021.1932787"
+      ]
+    },
+    {
+      "facet_id": "T19-F12",
+      "route": "优先级与风险评分",
+      "query": "vulnerability prioritization and risk scoring 优先级与风险评分",
+      "must_cite": [
+        "arxiv:2610.13071",
+        "arxiv:2506.01220"
+      ],
+      "suggested": [
+        {
+          "paper_id": "arxiv:2610.13071",
+          "title": "CAPE - Context-Aware Prioritization Engine for Vulnerability Scoring and Management",
+          "year": 2026,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2506.01220",
+          "title": "Vulnerability Management Chaining: An Integrated Framework for Efficient Cybersecurity Risk Prioritization",
+          "year": 2025,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2603.12450",
+          "title": "Bridging the Gap Between Security Metrics and Key Risk Indicators: An Empirical Framework for Vulnerability Prioritization",
+          "year": 2026,
+          "cited_by_count": 0
+        },
+        {
+          "paper_id": "arxiv:2504.10713",
+          "title": "Can LLMs Classify CVEs? Investigating LLMs Capabilities in Computing CVSS Vectors",
+          "year": 2025,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "arxiv:2610.13071",
+        "arxiv:2506.01220"
+      ]
+    },
+    {
+      "facet_id": "T19-F2",
+      "route": "图 / 程序依赖 / 代码表示",
+      "query": "vulnerability prioritization and risk scoring 图",
+      "must_cite": [
+        "doi:10.1109/tkde.2021.3095196",
+        "doi:10.1109/icassp49660.2025.10890652"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/tkde.2021.3095196",
+          "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+          "year": 2021,
+          "cited_by_count": 470
+        },
+        {
+          "paper_id": "doi:10.1109/icassp49660.2025.10890652",
+          "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Models",
+          "year": 2025,
+          "cited_by_count": 5
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/tkde.2021.3095196",
+        "doi:10.1109/icassp49660.2025.10890652"
+      ]
+    },
+    {
+      "facet_id": "T19-F5",
+      "route": "基准与数据集",
+      "query": "vulnerability prioritization and risk scoring 基准与数据集",
+      "must_cite": [
+        "arxiv:2302.14172",
+        "doi:10.48550/arxiv.2507.17066"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2507.17066",
+          "title": "Risk In Context: Benchmarking Privacy Leakage of Foundation Models in Synthetic Tabular Data Generation",
+          "year": 2025,
+          "cited_by_count": 9
+        },
+        {
+          "paper_id": "arxiv:2302.14172",
+          "title": "Enhancing Vulnerability Prioritization: Data-Driven Exploit Predictions with Community-Driven Insights",
+          "year": 2023,
+          "cited_by_count": 0
+        }
+      ],
+      "prefill": [
+        "arxiv:2302.14172",
+        "doi:10.48550/arxiv.2507.17066"
+      ]
+    }
+  ],
+  "note_silver": "must_cite 由 scripts/make_silver.py 从 prefill 复制，未经人工确认，不可对外引用"
+}

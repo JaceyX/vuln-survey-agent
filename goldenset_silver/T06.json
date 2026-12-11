@@ -1,0 +1,249 @@
+{
+  "topic_id": "T06",
+  "name": "automated program repair",
+  "note": "自动修复主干方法（模板/搜索/学习）",
+  "status": "silver",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse48619.2023.00129",
+      "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+      "year": 2023,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 921,
+      "paper_id": "doi:10.1109/icse48619.2023.00129",
+      "relevance": 7.045
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3540250.3549101",
+      "title": "Less training, more repairing please: revisiting automated program repair via zero-shot learning",
+      "year": 2022,
+      "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+      "cited_by_count": 447,
+      "paper_id": "doi:10.1145/3540250.3549101",
+      "relevance": 7.617
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3631974",
+      "title": "A Survey of Learning-based Automated Program Repair",
+      "year": 2023,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "cited_by_count": 306,
+      "paper_id": "doi:10.1145/3631974",
+      "relevance": 7.212
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3611643.3616271",
+      "title": "Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair",
+      "year": 2023,
+      "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+      "cited_by_count": 258,
+      "paper_id": "doi:10.1145/3611643.3616271",
+      "relevance": 7.563
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/msr52588.2021.00063",
+      "title": "Applying CodeBERT for Automated Program Repair of Java Simple Bugs",
+      "year": 2021,
+      "venue": "International Conference on Mining Software Repositories (MSR)",
+      "cited_by_count": 218,
+      "paper_id": "doi:10.1109/msr52588.2021.00063",
+      "relevance": 7.79
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3650212.3680359",
+      "title": "ThinkRepair: Self-Directed Automated Program Repair",
+      "year": 2024,
+      "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+      "cited_by_count": 205,
+      "paper_id": "doi:10.1145/3650212.3680359",
+      "relevance": 8.747
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2301.13246",
+      "title": "Conversational Automated Program Repair",
+      "year": 2023,
+      "venue": "arXiv",
+      "cited_by_count": 203,
+      "paper_id": "doi:10.48550/arxiv.2301.13246",
+      "relevance": 8.19
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3799693",
+      "title": "A Systematic Literature Review on Large Language Models for Automated Program Repair",
+      "year": 2026,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "cited_by_count": 201,
+      "paper_id": "doi:10.1145/3799693",
+      "relevance": 7.25
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/ase56229.2023.00181",
+      "title": "An Empirical Study on Fine-Tuning Large Language Models of Code for Automated Program Repair",
+      "year": 2023,
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "cited_by_count": 197,
+      "paper_id": "doi:10.1109/ase56229.2023.00181",
+      "relevance": 8.769
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/ase56229.2023.00063",
+      "title": "Gamma: Revisiting Template-Based Automated Program Repair Via Mask Prediction",
+      "year": 2023,
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "cited_by_count": 128,
+      "paper_id": "doi:10.1109/ase56229.2023.00063",
+      "relevance": 7.909
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3696450",
+      "title": "Evolving Paradigms in Automated Program Repair: Taxonomy, Challenges, and Opportunities",
+      "year": 2024,
+      "venue": "ACM Computing Surveys",
+      "cited_by_count": 115,
+      "paper_id": "doi:10.1145/3696450",
+      "relevance": 7.603
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse48619.2023.00111",
+      "title": "KNOD: Domain Knowledge Distilled Tree Decoder for Automated Program Repair",
+      "year": 2023,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 104,
+      "paper_id": "doi:10.1109/icse48619.2023.00111",
+      "relevance": 7.494
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T06-F0",
+      "route": "主题主干",
+      "query": "automated program repair",
+      "must_cite": [
+        "doi:10.1109/icse48619.2023.00129",
+        "doi:10.1145/3540250.3549101"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/icse48619.2023.00129",
+          "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+          "year": 2023,
+          "cited_by_count": 921
+        },
+        {
+          "paper_id": "doi:10.1145/3540250.3549101",
+          "title": "Less training, more repairing please: revisiting automated program repair via zero-shot learning",
+          "year": 2022,
+          "cited_by_count": 447
+        },
+        {
+          "paper_id": "doi:10.1145/3631974",
+          "title": "A Survey of Learning-based Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 306
+        },
+        {
+          "paper_id": "doi:10.1145/3611643.3616271",
+          "title": "Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 258
+        },
+        {
+          "paper_id": "doi:10.1109/msr52588.2021.00063",
+          "title": "Applying CodeBERT for Automated Program Repair of Java Simple Bugs",
+          "year": 2021,
+          "cited_by_count": 218
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/icse48619.2023.00129",
+        "doi:10.1145/3540250.3549101"
+      ]
+    },
+    {
+      "facet_id": "T06-F9",
+      "route": "补丁与修复",
+      "query": "automated program repair patch program repair",
+      "must_cite": [
+        "doi:10.1109/icse48619.2023.00129",
+        "doi:10.1145/3631974"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1109/icse48619.2023.00129",
+          "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+          "year": 2023,
+          "cited_by_count": 921
+        },
+        {
+          "paper_id": "doi:10.1145/3631974",
+          "title": "A Survey of Learning-based Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 306
+        },
+        {
+          "paper_id": "doi:10.1145/3611643.3616271",
+          "title": "Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 258
+        },
+        {
+          "paper_id": "doi:10.1109/msr52588.2021.00063",
+          "title": "Applying CodeBERT for Automated Program Repair of Java Simple Bugs",
+          "year": 2021,
+          "cited_by_count": 218
+        },
+        {
+          "paper_id": "doi:10.1145/3650212.3680359",
+          "title": "ThinkRepair: Self-Directed Automated Program Repair",
+          "year": 2024,
+          "cited_by_count": 205
+        }
+      ],
+      "prefill": [
+        "doi:10.1109/icse48619.2023.00129",
+        "doi:10.1145/3631974"
+      ]
+    },
+    {
+      "facet_id": "T06-F3",
+      "route": "prompt 与微调",
+      "query": "automated program repair fine-tuning prompt",
+      "must_cite": [
+        "doi:10.1145/3540250.3549101",
+        "doi:10.1109/ase56229.2023.00181"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3540250.3549101",
+          "title": "Less training, more repairing please: revisiting automated program repair via zero-shot learning",
+          "year": 2022,
+          "cited_by_count": 447
+        },
+        {
+          "paper_id": "doi:10.1109/ase56229.2023.00181",
+          "title": "An Empirical Study on Fine-Tuning Large Language Models of Code for Automated Program Repair",
+          "year": 2023,
+          "cited_by_count": 197
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3540250.3549101",
+        "doi:10.1109/ase56229.2023.00181"
+      ]
+    }
+  ],
+  "note_silver": "must_cite 由 scripts/make_silver.py 从 prefill 复制，未经人工确认，不可对外引用"
+}

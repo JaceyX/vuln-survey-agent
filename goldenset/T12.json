@@ -1,0 +1,179 @@
+{
+  "topic_id": "T12",
+  "name": "CWE classification and weakness prediction",
+  "note": "弱点类型预测、CWE 映射",
+  "status": "draft",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2304.07232",
+      "title": "Evaluation of ChatGPT Model for Vulnerability Detection",
+      "year": 2023,
+      "venue": "arXiv",
+      "cited_by_count": 129,
+      "paper_id": "doi:10.48550/arxiv.2304.07232",
+      "relevance": 6.341
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1016/j.cose.2022.102938",
+      "title": "Attack Dynamics: An Automatic Attack Graph Generation Framework Based on System Topology, CAPEC, CWE, and CVE Databases",
+      "year": 2022,
+      "venue": "Computers & Security",
+      "cited_by_count": 85,
+      "paper_id": "doi:10.1016/j.cose.2022.102938",
+      "relevance": 8.645
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icse48619.2023.00088",
+      "title": "Fine-grained Commit-level Vulnerability Type Prediction by CWE Tree Structure",
+      "year": 2023,
+      "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+      "cited_by_count": 77,
+      "paper_id": "doi:10.1109/icse48619.2023.00088",
+      "relevance": 14.64
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3585386",
+      "title": "VulANalyzeR: Explainable Binary Vulnerability Detection with Multi-task Learning and Attentional Graph Convolution",
+      "year": 2023,
+      "venue": "ACM Transactions on Privacy and Security",
+      "cited_by_count": 54,
+      "paper_id": "doi:10.1145/3585386",
+      "relevance": 5.49
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3508352.3549369",
+      "title": "Don't CWEAT It: Toward CWE Analysis Techniques in Early Stages of Hardware Design",
+      "year": 2022,
+      "venue": "International Conference on Computer Aided Design",
+      "cited_by_count": 52,
+      "paper_id": "doi:10.1145/3508352.3549369",
+      "relevance": 6.349
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3641819",
+      "title": "Uncovering CWE-CVE-CPE Relations with Threat Knowledge Graphs",
+      "year": 2024,
+      "venue": "ACM Transactions on Privacy and Security",
+      "cited_by_count": 49,
+      "paper_id": "doi:10.1145/3641819",
+      "relevance": 7.139
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3643787.3648036",
+      "title": "Software Vulnerability and Functionality Assessment using Large Language Models",
+      "year": 2024,
+      "venue": null,
+      "cited_by_count": 38,
+      "paper_id": "doi:10.1145/3643787.3648036",
+      "relevance": 5.536
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.23919/fruct52173.2021.9435453",
+      "title": "Towards Practical Cybersecurity Mapping of STRIDE and CWE — a Multi-perspective Approach",
+      "year": 2021,
+      "venue": "Conference of Open Innovations Association (FRUCT)",
+      "cited_by_count": 35,
+      "paper_id": "doi:10.23919/fruct52173.2021.9435453",
+      "relevance": 6.58
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2408.02329",
+      "title": "From Generalist to Specialist: Exploring CWE-Specific Vulnerability Detection",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 26,
+      "paper_id": "doi:10.48550/arxiv.2408.02329",
+      "relevance": 9.639
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/eurospw61312.2024.00075",
+      "title": "VulnBERTa: On Automating CWE Weakness Assignment and Improving the Quality of Cybersecurity CVE Vulnerabilities Through ML/NLP",
+      "year": 2024,
+      "venue": "IEEE European Symposium on Security and Privacy Workshops (EuroS&PW)",
+      "cited_by_count": 9,
+      "paper_id": "doi:10.1109/eurospw61312.2024.00075",
+      "relevance": 5.645
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3691621.3694938",
+      "title": "Formally Modeled Common Weakness Enumerations (CWEs)",
+      "year": 2024,
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering Workshops (ASEW)",
+      "cited_by_count": 7,
+      "paper_id": "doi:10.1145/3691621.3694938",
+      "relevance": 6.952
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2603.14911",
+      "title": "Fine-tuning RoBERTa for CVE-to-CWE Classification: A 125M Parameter Model Competitive with LLMs",
+      "year": 2026,
+      "venue": "arXiv",
+      "cited_by_count": 5,
+      "paper_id": "doi:10.48550/arxiv.2603.14911",
+      "relevance": 10.724
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T12-F0",
+      "route": "主题主干",
+      "query": "CWE classification and weakness prediction",
+      "must_cite": [
+        "doi:10.1109/icse48619.2023.00088",
+        "doi:10.1145/3508352.3549369"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2304.07232",
+          "title": "Evaluation of ChatGPT Model for Vulnerability Detection",
+          "year": 2023,
+          "cited_by_count": 129
+        },
+        {
+          "paper_id": "doi:10.1016/j.cose.2022.102938",
+          "title": "Attack Dynamics: An Automatic Attack Graph Generation Framework Based on System Topology, CAPEC, CWE, and CVE Databases",
+          "year": 2022,
+          "cited_by_count": 85
+        },
+        {
+          "paper_id": "doi:10.1109/icse48619.2023.00088",
+          "title": "Fine-grained Commit-level Vulnerability Type Prediction by CWE Tree Structure",
+          "year": 2023,
+          "cited_by_count": 77
+        },
+        {
+          "paper_id": "doi:10.1145/3585386",
+          "title": "VulANalyzeR: Explainable Binary Vulnerability Detection with Multi-task Learning and Attentional Graph Convolution",
+          "year": 2023,
+          "cited_by_count": 54
+        },
+        {
+          "paper_id": "doi:10.1145/3508352.3549369",
+          "title": "Don't CWEAT It: Toward CWE Analysis Techniques in Early Stages of Hardware Design",
+          "year": 2022,
+          "cited_by_count": 52
+        }
+      ],
+      "prefill": [
+        "doi:10.48550/arxiv.2304.07232",
+        "doi:10.1145/3508352.3549369"
+      ],
+      "status": "frozen",
+      "note": "CWE 分类主干：CWE 树细粒度类型预测 + Don't CWEAT It",
+      "confirmed_by": "用户 2026-12-09 授权按 LABEL_AUDIT 建议替换"
+    }
+  ]
+}

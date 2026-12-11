@@ -1,0 +1,6 @@
+{
+  "topic_id": "T01",
+  "name": "LLM-based vulnerability detection",
+  "must_cite": ["arxiv:2401.00001", "arxiv:2401.00002"],
+  "note": "冒烟样例：指向合成语料，仅验证评测脚本可跑，不代表真实指标"
+}

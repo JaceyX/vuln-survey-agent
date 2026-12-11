@@ -1,0 +1,662 @@
+[
+ {
+  "facet": "T01-F0",
+  "query": "LLM-based vulnerability detection",
+  "paper_id": "doi:10.1145/3524842.3527949",
+  "rank": 240
+ },
+ {
+  "facet": "T01-F0",
+  "query": "LLM-based vulnerability detection",
+  "paper_id": "doi:10.1145/3797277",
+  "rank": 8
+ },
+ {
+  "facet": "T01-F2",
+  "query": "LLM-based vulnerability detection graph code property graph",
+  "paper_id": "doi:10.1145/3524842.3527949",
+  "rank": 82
+ },
+ {
+  "facet": "T01-F2",
+  "query": "LLM-based vulnerability detection graph code property graph",
+  "paper_id": "doi:10.1145/3597503.3623345",
+  "rank": 91
+ },
+ {
+  "facet": "T02-F0",
+  "query": "dataset leakage and benchmark validity in vulnerability detection",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "rank": null
+ },
+ {
+  "facet": "T02-F0",
+  "query": "dataset leakage and benchmark validity in vulnerability detection",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "rank": 64
+ },
+ {
+  "facet": "T02-F5",
+  "query": "dataset leakage and benchmark validity in vulnerability detection benchmark dataset",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "rank": null
+ },
+ {
+  "facet": "T02-F5",
+  "query": "dataset leakage and benchmark validity in vulnerability detection benchmark dataset",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "rank": 74
+ },
+ {
+  "facet": "T03-F0",
+  "query": "graph neural network vulnerability detection code property graph",
+  "paper_id": "doi:10.1145/3524842.3527949",
+  "rank": 44
+ },
+ {
+  "facet": "T03-F0",
+  "query": "graph neural network vulnerability detection code property graph",
+  "paper_id": "doi:10.1145/3510454.3516865",
+  "rank": 16
+ },
+ {
+  "facet": "T03-F2",
+  "query": "graph neural network vulnerability detection code property graph graph code property graph",
+  "paper_id": "doi:10.1145/3524842.3527949",
+  "rank": 42
+ },
+ {
+  "facet": "T03-F2",
+  "query": "graph neural network vulnerability detection code property graph graph code property graph",
+  "paper_id": "doi:10.1145/3510454.3516865",
+  "rank": 16
+ },
+ {
+  "facet": "T04-F0",
+  "query": "binary vulnerability detection",
+  "paper_id": "doi:10.1109/ijcnn55064.2022.9892280",
+  "rank": 142
+ },
+ {
+  "facet": "T04-F0",
+  "query": "binary vulnerability detection",
+  "paper_id": "doi:10.48550/arxiv.2304.07232",
+  "rank": 207
+ },
+ {
+  "facet": "T04-F6",
+  "query": "binary vulnerability detection binary firmware assembly",
+  "paper_id": "doi:10.14722/ndss.2023.24415",
+  "rank": 18
+ },
+ {
+  "facet": "T04-F6",
+  "query": "binary vulnerability detection binary firmware assembly",
+  "paper_id": "doi:10.1007/978-3-031-30122-3_28",
+  "rank": 35
+ },
+ {
+  "facet": "T05-F0",
+  "query": "static analysis false positive suppression",
+  "paper_id": "doi:10.1145/3769082",
+  "rank": 173
+ },
+ {
+  "facet": "T05-F0",
+  "query": "static analysis false positive suppression",
+  "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+  "rank": 117
+ },
+ {
+  "facet": "T05-F7",
+  "query": "static analysis false positive suppression static analysis false positive",
+  "paper_id": "doi:10.1145/3597503.3623321",
+  "rank": 1
+ },
+ {
+  "facet": "T05-F7",
+  "query": "static analysis false positive suppression static analysis false positive",
+  "paper_id": "doi:10.1145/3611643.3613078",
+  "rank": 110
+ },
+ {
+  "facet": "T05-F5",
+  "query": "static analysis false positive suppression benchmark dataset",
+  "paper_id": "doi:10.1109/icse-seip52600.2021.00020",
+  "rank": 58
+ },
+ {
+  "facet": "T05-F5",
+  "query": "static analysis false positive suppression benchmark dataset",
+  "paper_id": "doi:10.1007/978-3-031-98208-8_15",
+  "rank": 6
+ },
+ {
+  "facet": "T06-F0",
+  "query": "automated program repair",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "rank": 77
+ },
+ {
+  "facet": "T06-F0",
+  "query": "automated program repair",
+  "paper_id": "doi:10.1145/3540250.3549101",
+  "rank": 32
+ },
+ {
+  "facet": "T06-F9",
+  "query": "automated program repair patch program repair",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "rank": 115
+ },
+ {
+  "facet": "T06-F9",
+  "query": "automated program repair patch program repair",
+  "paper_id": "doi:10.1145/3631974",
+  "rank": 67
+ },
+ {
+  "facet": "T06-F3",
+  "query": "automated program repair fine-tuning prompt",
+  "paper_id": "doi:10.1145/3540250.3549101",
+  "rank": 25
+ },
+ {
+  "facet": "T06-F3",
+  "query": "automated program repair fine-tuning prompt",
+  "paper_id": "doi:10.1109/ase56229.2023.00181",
+  "rank": 1
+ },
+ {
+  "facet": "T07-F0",
+  "query": "patch correctness assessment",
+  "paper_id": "doi:10.1145/3505247",
+  "rank": 13
+ },
+ {
+  "facet": "T07-F0",
+  "query": "patch correctness assessment",
+  "paper_id": "doi:10.1109/tse.2023.3255177",
+  "rank": 45
+ },
+ {
+  "facet": "T07-F9",
+  "query": "patch correctness assessment patch program repair",
+  "paper_id": "doi:10.1145/3505247",
+  "rank": 11
+ },
+ {
+  "facet": "T07-F9",
+  "query": "patch correctness assessment patch program repair",
+  "paper_id": "doi:10.1109/tse.2023.3255177",
+  "rank": 48
+ },
+ {
+  "facet": "T07-F3",
+  "query": "patch correctness assessment fine-tuning prompt",
+  "paper_id": "doi:10.1109/tse.2024.3354969",
+  "rank": 10
+ },
+ {
+  "facet": "T07-F3",
+  "query": "patch correctness assessment fine-tuning prompt",
+  "paper_id": "doi:10.48550/arxiv.2303.00202",
+  "rank": 74
+ },
+ {
+  "facet": "T08-F0",
+  "query": "LLM agent repository level issue resolution",
+  "paper_id": "doi:10.1145/3769082",
+  "rank": 77
+ },
+ {
+  "facet": "T08-F0",
+  "query": "LLM agent repository level issue resolution",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "rank": 135
+ },
+ {
+  "facet": "T08-F4",
+  "query": "LLM agent repository level issue resolution agent tool use",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "rank": 91
+ },
+ {
+  "facet": "T08-F4",
+  "query": "LLM agent repository level issue resolution agent tool use",
+  "paper_id": "arxiv:2610.23109",
+  "rank": 27
+ },
+ {
+  "facet": "T08-F9",
+  "query": "LLM agent repository level issue resolution patch program repair",
+  "paper_id": "doi:10.1145/3691620.3695537",
+  "rank": 43
+ },
+ {
+  "facet": "T08-F9",
+  "query": "LLM agent repository level issue resolution patch program repair",
+  "paper_id": "doi:10.1109/icst69053.2026.00041",
+  "rank": 16
+ },
+ {
+  "facet": "T08-F2",
+  "query": "LLM agent repository level issue resolution graph code property graph",
+  "paper_id": "doi:10.48550/arxiv.2509.20491",
+  "rank": null
+ },
+ {
+  "facet": "T08-F2",
+  "query": "LLM agent repository level issue resolution graph code property graph",
+  "paper_id": "openalex:W7197134613",
+  "rank": 1
+ },
+ {
+  "facet": "T09-F0",
+  "query": "coverage guided fuzzing",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "rank": 144
+ },
+ {
+  "facet": "T09-F0",
+  "query": "coverage guided fuzzing",
+  "paper_id": "doi:10.1145/3597503.3623321",
+  "rank": 76
+ },
+ {
+  "facet": "T09-F8",
+  "query": "coverage guided fuzzing coverage guided fuzzing",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "rank": 158
+ },
+ {
+  "facet": "T09-F8",
+  "query": "coverage guided fuzzing coverage guided fuzzing",
+  "paper_id": "arxiv:2406.04517",
+  "rank": 3
+ },
+ {
+  "facet": "T09-F3",
+  "query": "coverage guided fuzzing fine-tuning prompt",
+  "paper_id": "arxiv:2312.17677",
+  "rank": 2
+ },
+ {
+  "facet": "T09-F3",
+  "query": "coverage guided fuzzing fine-tuning prompt",
+  "paper_id": "doi:10.48550/arxiv.2605.24171",
+  "rank": 106
+ },
+ {
+  "facet": "T10-F0",
+  "query": "directed fuzzing and distance guided fuzzing",
+  "paper_id": "doi:10.1145/3650212.3680359",
+  "rank": null
+ },
+ {
+  "facet": "T10-F0",
+  "query": "directed fuzzing and distance guided fuzzing",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "rank": 125
+ },
+ {
+  "facet": "T10-F8",
+  "query": "directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "rank": 144
+ },
+ {
+  "facet": "T10-F8",
+  "query": "directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+  "paper_id": "arxiv:2510.23101",
+  "rank": 8
+ },
+ {
+  "facet": "T11-F0",
+  "query": "memory safety sanitizer and detection",
+  "paper_id": "doi:10.1145/3510003.3510219",
+  "rank": 13
+ },
+ {
+  "facet": "T11-F0",
+  "query": "memory safety sanitizer and detection",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "rank": null
+ },
+ {
+  "facet": "T11-F6",
+  "query": "memory safety sanitizer and detection binary firmware assembly",
+  "paper_id": "doi:10.48550/arxiv.2505.22010",
+  "rank": 46
+ },
+ {
+  "facet": "T11-F6",
+  "query": "memory safety sanitizer and detection binary firmware assembly",
+  "paper_id": "doi:10.23919/wac50355.2021.9559467",
+  "rank": null
+ },
+ {
+  "facet": "T11-F4",
+  "query": "memory safety sanitizer and detection agent tool use",
+  "paper_id": "doi:10.1109/access.2026.3704541",
+  "rank": 113
+ },
+ {
+  "facet": "T11-F4",
+  "query": "memory safety sanitizer and detection agent tool use",
+  "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+  "rank": 50
+ },
+ {
+  "facet": "T11-F7",
+  "query": "memory safety sanitizer and detection static analysis false positive",
+  "paper_id": "arxiv:2506.05022",
+  "rank": 4
+ },
+ {
+  "facet": "T11-F7",
+  "query": "memory safety sanitizer and detection static analysis false positive",
+  "paper_id": "doi:10.48550/arxiv.2605.04000",
+  "rank": 6
+ },
+ {
+  "facet": "T12-F0",
+  "query": "CWE classification and weakness prediction",
+  "paper_id": "doi:10.48550/arxiv.2304.07232",
+  "rank": 79
+ },
+ {
+  "facet": "T12-F0",
+  "query": "CWE classification and weakness prediction",
+  "paper_id": "doi:10.1145/3508352.3549369",
+  "rank": 20
+ },
+ {
+  "facet": "T13-F0",
+  "query": "vulnerability reproduction and proof of concept generation",
+  "paper_id": "doi:10.1145/3769082",
+  "rank": 20
+ },
+ {
+  "facet": "T13-F0",
+  "query": "vulnerability reproduction and proof of concept generation",
+  "paper_id": "doi:10.1145/3797277",
+  "rank": 24
+ },
+ {
+  "facet": "T13-F4",
+  "query": "vulnerability reproduction and proof of concept generation agent tool use",
+  "paper_id": "doi:10.48550/arxiv.2502.01821",
+  "rank": 127
+ },
+ {
+  "facet": "T13-F4",
+  "query": "vulnerability reproduction and proof of concept generation agent tool use",
+  "paper_id": "doi:10.48550/arxiv.2605.05000",
+  "rank": 68
+ },
+ {
+  "facet": "T13-F1",
+  "query": "vulnerability reproduction and proof of concept generation retrieval augmented generation",
+  "paper_id": "doi:10.1145/3797277",
+  "rank": 3
+ },
+ {
+  "facet": "T13-F1",
+  "query": "vulnerability reproduction and proof of concept generation retrieval augmented generation",
+  "paper_id": "doi:10.1109/access.2026.3676577",
+  "rank": 8
+ },
+ {
+  "facet": "T14-F0",
+  "query": "vulnerability localization",
+  "paper_id": "doi:10.1109/icse55347.2025.00038",
+  "rank": 75
+ },
+ {
+  "facet": "T14-F0",
+  "query": "vulnerability localization",
+  "paper_id": "doi:10.1145/3468264.3468597",
+  "rank": 55
+ },
+ {
+  "facet": "T14-F9",
+  "query": "vulnerability localization patch program repair",
+  "paper_id": "doi:10.1145/3510003.3510177",
+  "rank": 51
+ },
+ {
+  "facet": "T14-F9",
+  "query": "vulnerability localization patch program repair",
+  "paper_id": "doi:10.1145/3715004",
+  "rank": 3
+ },
+ {
+  "facet": "T14-F2",
+  "query": "vulnerability localization graph code property graph",
+  "paper_id": "doi:10.1145/3597503.3623345",
+  "rank": 138
+ },
+ {
+  "facet": "T14-F2",
+  "query": "vulnerability localization graph code property graph",
+  "paper_id": "doi:10.1007/s10515-023-00379-9",
+  "rank": null
+ },
+ {
+  "facet": "T14-F10",
+  "query": "vulnerability localization vulnerability localization slicing",
+  "paper_id": "doi:10.1109/tse.2025.3649250",
+  "rank": 11
+ },
+ {
+  "facet": "T14-F10",
+  "query": "vulnerability localization vulnerability localization slicing",
+  "paper_id": "doi:10.1145/3551349.3560428",
+  "rank": 36
+ },
+ {
+  "facet": "T15-F0",
+  "query": "smart contract vulnerability detection",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "rank": 7
+ },
+ {
+  "facet": "T15-F0",
+  "query": "smart contract vulnerability detection",
+  "paper_id": "doi:10.1109/sp46215.2023.10179324",
+  "rank": null
+ },
+ {
+  "facet": "T15-F3",
+  "query": "smart contract vulnerability detection fine-tuning prompt",
+  "paper_id": "doi:10.1109/sp46215.2023.10179324",
+  "rank": 161
+ },
+ {
+  "facet": "T15-F3",
+  "query": "smart contract vulnerability detection fine-tuning prompt",
+  "paper_id": "doi:10.1145/3639478.3643065",
+  "rank": 46
+ },
+ {
+  "facet": "T15-F2",
+  "query": "smart contract vulnerability detection graph code property graph",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "rank": 3
+ },
+ {
+  "facet": "T15-F2",
+  "query": "smart contract vulnerability detection graph code property graph",
+  "paper_id": "doi:10.1145/3597503.3623345",
+  "rank": 122
+ },
+ {
+  "facet": "T16-F0",
+  "query": "vulnerability datasets and benchmark construction",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "rank": null
+ },
+ {
+  "facet": "T16-F0",
+  "query": "vulnerability datasets and benchmark construction",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "rank": 42
+ },
+ {
+  "facet": "T16-F5",
+  "query": "vulnerability datasets and benchmark construction 基准与数据集",
+  "paper_id": "doi:10.18653/v1/2022.acl-long.297",
+  "rank": null
+ },
+ {
+  "facet": "T16-F5",
+  "query": "vulnerability datasets and benchmark construction 基准与数据集",
+  "paper_id": "doi:10.1145/3607199.3607242",
+  "rank": 43
+ },
+ {
+  "facet": "T17-F0",
+  "query": "security of LLM code agents",
+  "paper_id": "doi:10.48550/arxiv.2506.05692",
+  "rank": 73
+ },
+ {
+  "facet": "T17-F0",
+  "query": "security of LLM code agents",
+  "paper_id": "arxiv:2402.11208",
+  "rank": 14
+ },
+ {
+  "facet": "T17-F4",
+  "query": "security of LLM code agents agent",
+  "paper_id": "arxiv:2402.11208",
+  "rank": 3
+ },
+ {
+  "facet": "T17-F4",
+  "query": "security of LLM code agents agent",
+  "paper_id": "arxiv:2510.14700",
+  "rank": 5
+ },
+ {
+  "facet": "T17-F3",
+  "query": "security of LLM code agents prompt 与微调",
+  "paper_id": "arxiv:2506.05739",
+  "rank": 25
+ },
+ {
+  "facet": "T17-F3",
+  "query": "security of LLM code agents prompt 与微调",
+  "paper_id": "arxiv:2610.09264",
+  "rank": 47
+ },
+ {
+  "facet": "T18-F0",
+  "query": "automated exploit generation",
+  "paper_id": "doi:10.48550/arxiv.2301.13246",
+  "rank": 211
+ },
+ {
+  "facet": "T18-F0",
+  "query": "automated exploit generation",
+  "paper_id": "doi:10.1109/icassp48485.2024.10448041",
+  "rank": 83
+ },
+ {
+  "facet": "T18-F9",
+  "query": "automated exploit generation 补丁与修复",
+  "paper_id": "doi:10.48550/arxiv.2301.13246",
+  "rank": null
+ },
+ {
+  "facet": "T18-F9",
+  "query": "automated exploit generation 补丁与修复",
+  "paper_id": "doi:10.1109/ase56229.2023.00063",
+  "rank": 217
+ },
+ {
+  "facet": "T19-F0",
+  "query": "vulnerability prioritization and risk scoring",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "rank": null
+ },
+ {
+  "facet": "T19-F0",
+  "query": "vulnerability prioritization and risk scoring",
+  "paper_id": "doi:10.1080/09503153.2021.1932787",
+  "rank": 293
+ },
+ {
+  "facet": "T19-F12",
+  "query": "vulnerability prioritization and risk scoring 优先级与风险评分",
+  "paper_id": "arxiv:2610.13071",
+  "rank": 5
+ },
+ {
+  "facet": "T19-F12",
+  "query": "vulnerability prioritization and risk scoring 优先级与风险评分",
+  "paper_id": "arxiv:2506.01220",
+  "rank": 1
+ },
+ {
+  "facet": "T19-F2",
+  "query": "vulnerability prioritization and risk scoring 图",
+  "paper_id": "doi:10.1109/tkde.2021.3095196",
+  "rank": null
+ },
+ {
+  "facet": "T19-F2",
+  "query": "vulnerability prioritization and risk scoring 图",
+  "paper_id": "doi:10.1109/icassp49660.2025.10890652",
+  "rank": 229
+ },
+ {
+  "facet": "T19-F5",
+  "query": "vulnerability prioritization and risk scoring 基准与数据集",
+  "paper_id": "arxiv:2302.14172",
+  "rank": 9
+ },
+ {
+  "facet": "T19-F5",
+  "query": "vulnerability prioritization and risk scoring 基准与数据集",
+  "paper_id": "doi:10.48550/arxiv.2507.17066",
+  "rank": null
+ },
+ {
+  "facet": "T20-F0",
+  "query": "security patch identification and silent fix detection",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "rank": 180
+ },
+ {
+  "facet": "T20-F0",
+  "query": "security patch identification and silent fix detection",
+  "paper_id": "doi:10.1145/3650212.3680323",
+  "rank": null
+ },
+ {
+  "facet": "T20-F9",
+  "query": "security patch identification and silent fix detection 补丁与修复",
+  "paper_id": "doi:10.1109/icse48619.2023.00129",
+  "rank": 192
+ },
+ {
+  "facet": "T20-F9",
+  "query": "security patch identification and silent fix detection 补丁与修复",
+  "paper_id": "doi:10.1145/3650212.3680323",
+  "rank": null
+ },
+ {
+  "facet": "T20-F6",
+  "query": "security patch identification and silent fix detection 二进制与跨架构",
+  "paper_id": "doi:10.1007/978-3-031-30122-3_28",
+  "rank": 89
+ },
+ {
+  "facet": "T20-F6",
+  "query": "security patch identification and silent fix detection 二进制与跨架构",
+  "paper_id": "doi:10.1109/tse.2023.3332732",
+  "rank": 12
+ }
+]

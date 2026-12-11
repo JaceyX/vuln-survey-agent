@@ -1,0 +1,237 @@
+{
+  "topic_id": "T13",
+  "name": "vulnerability reproduction and proof of concept generation",
+  "note": "PoC 自动生成、复现",
+  "status": "silver",
+  "must_cite": [],
+  "candidates": [
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3769082",
+      "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+      "year": 2025,
+      "venue": "ACM Computing Surveys",
+      "cited_by_count": 256,
+      "paper_id": "doi:10.1145/3769082",
+      "relevance": 4.306
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3797277",
+      "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+      "year": 2026,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "cited_by_count": 252,
+      "paper_id": "doi:10.1145/3797277",
+      "relevance": 4.256
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2406.07595",
+      "title": "VulDetectBench: Evaluating the Deep Capability of Vulnerability Detection with Large Language Models",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 75,
+      "paper_id": "doi:10.48550/arxiv.2406.07595",
+      "relevance": 4.158
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1080/09503153.2021.1932787",
+      "title": "Risk, Vulnerability and Complexity: Transitional Safeguarding as a Reframing of Binary Perspectives",
+      "year": 2021,
+      "venue": "Practice",
+      "cited_by_count": 72,
+      "paper_id": "doi:10.1080/09503153.2021.1932787",
+      "relevance": 5.314
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2502.01821",
+      "title": "Agentic Bug Reproduction for Effective Automated Program Repair at Google",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 46,
+      "paper_id": "doi:10.48550/arxiv.2502.01821",
+      "relevance": 9.137
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2411.06493",
+      "title": "LProtector: An LLM-driven Vulnerability Detection System",
+      "year": 2024,
+      "venue": "arXiv",
+      "cited_by_count": 30,
+      "paper_id": "doi:10.48550/arxiv.2411.06493",
+      "relevance": 5.336
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2509.03331",
+      "title": "VulnRepairEval: An Exploit-Based Evaluation Framework for Assessing Large Language Model Vulnerability Repair Capabilities",
+      "year": 2025,
+      "venue": "arXiv",
+      "cited_by_count": 27,
+      "paper_id": "doi:10.48550/arxiv.2509.03331",
+      "relevance": 8.976
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/access.2026.3676577",
+      "title": "Evaluating Retrieval-Augmented Generation for LLM-Based Vulnerability Detection: An Empirical Study on Real-World Java Vulnerabilities",
+      "year": 2026,
+      "venue": "IEEE Access",
+      "cited_by_count": 7,
+      "paper_id": "doi:10.1109/access.2026.3676577",
+      "relevance": 4.96
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/icassp49660.2025.10890652",
+      "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Models",
+      "year": 2025,
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "cited_by_count": 5,
+      "paper_id": "doi:10.1109/icassp49660.2025.10890652",
+      "relevance": 5.107
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.48550/arxiv.2605.05000",
+      "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+      "year": 2026,
+      "venue": "arXiv",
+      "cited_by_count": 4,
+      "paper_id": "doi:10.48550/arxiv.2605.05000",
+      "relevance": 8.912
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1109/ibcast71075.2026.11762223",
+      "title": "VulnAgent: A Multi-Agent Agentic System for Automated Vulnerability Detection, CWE Classification and Patch Generation in C/C++ Code",
+      "year": 2026,
+      "venue": "International Bhurban Conference on Applied Sciences and Technology (IBCAST)",
+      "cited_by_count": 2,
+      "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+      "relevance": 4.542
+    },
+    {
+      "openalex_paper_id": null,
+      "doi": "10.1145/3678890.3678891",
+      "title": "KernJC: Automated Vulnerable Environment Generation for Linux Kernel Vulnerabilities",
+      "year": 2024,
+      "venue": null,
+      "cited_by_count": 0,
+      "paper_id": "arxiv:2404.11107",
+      "relevance": 18.264
+    }
+  ],
+  "facets": [
+    {
+      "facet_id": "T13-F0",
+      "route": "主题主干",
+      "query": "vulnerability reproduction and proof of concept generation",
+      "must_cite": [
+        "doi:10.1145/3769082",
+        "doi:10.1145/3797277"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3769082",
+          "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+          "year": 2025,
+          "cited_by_count": 256
+        },
+        {
+          "paper_id": "doi:10.1145/3797277",
+          "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+          "year": 2026,
+          "cited_by_count": 252
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2406.07595",
+          "title": "VulDetectBench: Evaluating the Deep Capability of Vulnerability Detection with Large Language Models",
+          "year": 2024,
+          "cited_by_count": 75
+        },
+        {
+          "paper_id": "doi:10.1080/09503153.2021.1932787",
+          "title": "Risk, Vulnerability and Complexity: Transitional Safeguarding as a Reframing of Binary Perspectives",
+          "year": 2021,
+          "cited_by_count": 72
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2502.01821",
+          "title": "Agentic Bug Reproduction for Effective Automated Program Repair at Google",
+          "year": 2025,
+          "cited_by_count": 46
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3769082",
+        "doi:10.1145/3797277"
+      ]
+    },
+    {
+      "facet_id": "T13-F4",
+      "route": "agent / 工具调用",
+      "query": "vulnerability reproduction and proof of concept generation agent tool use",
+      "must_cite": [
+        "doi:10.48550/arxiv.2502.01821",
+        "doi:10.48550/arxiv.2605.05000"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.48550/arxiv.2502.01821",
+          "title": "Agentic Bug Reproduction for Effective Automated Program Repair at Google",
+          "year": 2025,
+          "cited_by_count": 46
+        },
+        {
+          "paper_id": "doi:10.48550/arxiv.2605.05000",
+          "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "paper_id": "doi:10.1109/ibcast71075.2026.11762223",
+          "title": "VulnAgent: A Multi-Agent Agentic System for Automated Vulnerability Detection, CWE Classification and Patch Generation in C/C++ Code",
+          "year": 2026,
+          "cited_by_count": 2
+        }
+      ],
+      "prefill": [
+        "doi:10.48550/arxiv.2502.01821",
+        "doi:10.48550/arxiv.2605.05000"
+      ]
+    },
+    {
+      "facet_id": "T13-F1",
+      "route": "检索增强 RAG / 知识注入",
+      "query": "vulnerability reproduction and proof of concept generation retrieval augmented generation",
+      "must_cite": [
+        "doi:10.1145/3797277",
+        "doi:10.1109/access.2026.3676577"
+      ],
+      "suggested": [
+        {
+          "paper_id": "doi:10.1145/3797277",
+          "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+          "year": 2026,
+          "cited_by_count": 252
+        },
+        {
+          "paper_id": "doi:10.1109/access.2026.3676577",
+          "title": "Evaluating Retrieval-Augmented Generation for LLM-Based Vulnerability Detection: An Empirical Study on Real-World Java Vulnerabilities",
+          "year": 2026,
+          "cited_by_count": 7
+        }
+      ],
+      "prefill": [
+        "doi:10.1145/3797277",
+        "doi:10.1109/access.2026.3676577"
+      ]
+    }
+  ],
+  "note_silver": "must_cite 由 scripts/make_silver.py 从 prefill 复制，未经人工确认，不可对外引用"
+}
