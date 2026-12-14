@@ -166,6 +166,55 @@ class TestMetrics(unittest.TestCase):
         self.assertEqual(stat["invalid"], 1)
         self.assertEqual(stat["pass_rate"], 0.5)
 
+    def test_grounded_rate_ignores_missing_citations(self):
+        from review_agent.metrics import grounded_rate
+
+        self.assertIsNone(grounded_rate("没有引用的一段话", {"a#body#0"}))
+        draft = "[a#body#0] [b#body#1]"
+        self.assertEqual(grounded_rate(draft, {"a#body#0"}), 0.5)
+
+
+class TestReviewScope(unittest.TestCase):
+    """审稿器判"引用不对"必须分清两种错，否则和评测报告说的不是一件事。"""
+
+    def _synthesis(self, evidence=("a#body#0",)):
+        claims = [{"claim": "某个结论", "evidence": e, "query": "q1", "polarity": "positive"} for e in evidence]
+        return {"claims": claims, "by_topic": {"q1": claims}, "conflicts": []}
+
+    def test_missing_chunk_is_invalid(self):
+        from review_agent.pipeline import Trace, review
+
+        draft = "结论 [fake:9999#body#9]"
+        out = review(draft, self._synthesis(), Trace(), {"a#body#0"})
+        types = [i["type"] for i in out["issues"]]
+        self.assertIn("invalid_citation", types)
+        self.assertNotIn("ungrounded_citation", types)
+
+    def test_existing_but_unfed_chunk_is_ungrounded(self):
+        from review_agent.pipeline import Trace, review
+
+        # b#body#1 在库里存在，但本轮只把 a#body#0 给了 writer
+        draft = "结论 [b#body#1]"
+        out = review(draft, self._synthesis(), Trace(), {"a#body#0", "b#body#1"})
+        self.assertEqual(out["invalid"], [])
+        self.assertEqual(out["ungrounded"], ["b#body#1"])
+        self.assertIn("ungrounded_citation", [i["type"] for i in out["issues"]])
+
+    def test_no_library_means_no_existence_check(self):
+        from review_agent.pipeline import Trace, review
+
+        draft = "结论 [a#body#0]"
+        out = review(draft, self._synthesis(), Trace(), None)
+        self.assertFalse(out["existence_checked"])
+        self.assertEqual(out["invalid"], [])          # 没检查就别说有错
+        self.assertEqual(out["ungrounded"], [])       # 证据里有，grounded
+
+    def test_single_citation_regex(self):
+        from review_agent import metrics, pipeline
+
+        self.assertIs(pipeline.metrics.CITE_RE, metrics.CITE_RE)
+        self.assertFalse(hasattr(pipeline, "CITE_RE"), "不许在 pipeline 里再定义一份引用正则")
+
 
 class TestMcp(unittest.TestCase):
     def test_tools_list(self):

@@ -70,7 +70,13 @@ def _writer(payload: dict) -> dict:
 
 def _reviewer(payload: dict) -> dict:
     trace = pipeline.Trace()
-    out = pipeline.review(payload.get("draft", ""), payload.get("synthesis") or {}, trace)
+    # 五个服务里只有 reviewer 也要判"这条引用在库里真的存在"，所以同样持有检索器；
+    # 拿不到时退回只判 grounded（写进 existence_checked=False，不假装检查过）
+    try:
+        valid = _get_retriever().all_chunk_ids
+    except Exception:  # noqa: BLE001 — 无索引的部署仍要能起 reviewer
+        valid = None
+    out = pipeline.review(payload.get("draft", ""), payload.get("synthesis") or {}, trace, valid)
     return {**out, "trace": trace.dump()}
 
 

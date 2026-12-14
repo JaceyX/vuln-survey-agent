@@ -92,11 +92,10 @@ def main() -> None:
             issues = [i["type"] for i in (res.get("review") or {}).get("issues", [])]
         # 存在性按整库判（见 Retriever.all_chunk_ids）；top20 只用来算"引用落没落在本次检索里"
         row = metrics.evaluate_topic(unit, retrieved, draft, retriever.all_chunk_ids)
-        cited = metrics.CITE_RE.findall(draft)
-        if cited:
-            grounded = sum(1 for c in cited if c in topk_chunks) / len(cited)
-            row["grounded_rate"] = round(grounded, 4)
-            row["cited"] = len(cited)
+        grounded = metrics.grounded_rate(draft, topk_chunks)
+        if grounded is not None:
+            row["grounded_rate"] = grounded
+            row["cited"] = len(metrics.CITE_RE.findall(draft))
         row["issues"] = issues
         rows.append(row)
 

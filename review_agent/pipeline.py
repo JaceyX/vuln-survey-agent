@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
 import config
-from review_agent import llm
+from review_agent import llm, metrics
 from review_agent.retrieval import Retriever
 
 PLAN_TEMPLATE = [
@@ -203,22 +203,33 @@ def write_review(topic: str, synthesis: dict, trace: Trace) -> dict:
     return {"draft": text, "tokens": tokens}
 
 
-CITE_RE = re.compile(r"\[([A-Za-z0-9_.:\-/]+#[a-z]+#\d+)\]")  # 与 metrics 保持同一口径
+def review(draft: str, synthesis: dict, trace: Trace, valid_chunk_ids: set[str] | None = None) -> dict:
+    """审稿：引用是否真实、是否有出处的、覆盖是否够、是否漏了冲突。返回问题清单。
 
+    两种"引用不对"必须分开，早先它们共用一个名字 invalid_citation，于是审稿器和
+    评测报告说的不是同一件事：
 
-def review(draft: str, synthesis: dict, trace: Trace) -> dict:
-    """审稿：引用是否指向真实 chunk、覆盖是否够、是否漏了冲突。返回问题清单。"""
+    - invalid_citation：chunk_id 在库里根本不存在（编造）。判据是整库（`all_chunk_ids`），
+      与 `metrics.citation_stats` 完全同一口径——这是评测报告里 pass_rate 1.000 那个指标。
+    - ungrounded_citation：chunk_id 存在，但不是本轮喂给 writer 的证据。它不算编造，
+      却说明这条结论没有本次检索的支撑。只能在这里判，评测侧看不到"给过什么"。
+
+    valid_chunk_ids 传 None 时（远程 reviewer 服务拿不到整库）只判 grounded，不报 invalid——
+    宁可不判，也不能把"没检查"说成"检查通过"。
+    """
     t0 = time.time()
-    cited = CITE_RE.findall(draft)
-    known = {c["evidence"] for c in synthesis["claims"]}
-    invalid = [c for c in cited if c not in known]
-    coverage = {sub: len(group) for sub, group in synthesis["by_topic"].items()}
+    cited = metrics.CITE_RE.findall(draft)
+    evidence = {c["evidence"] for c in synthesis.get("claims", [])}
+    exists = (lambda c: c in valid_chunk_ids) if valid_chunk_ids is not None else (lambda c: True)
+    invalid = [c for c in cited if not exists(c)]
+    ungrounded = [c for c in cited if exists(c) and c not in evidence]
+    coverage = {sub: len(group) for sub, group in synthesis.get("by_topic", {}).items()}
     # 门槛定在"有证据"而不是"证据多"：mock/首轮常见 1 条，硬要 2 条会让降级变成常态，
     # 降级一多就没人看降级标记了。真要加严，改这里并在报告里写清口径。
     thin = [sub for sub, n in coverage.items() if n == 0]
-    if len(synthesis["claims"]) < 4:
+    if len(synthesis.get("claims", [])) < 4:
         thin.append("全部子问题（总证据 <4 条）")
-    missing_conflict = bool(synthesis["conflicts"]) and "冲突" not in draft
+    missing_conflict = bool(synthesis.get("conflicts")) and "冲突" not in draft
 
     issues = []
     if not cited:
@@ -227,13 +238,22 @@ def review(draft: str, synthesis: dict, trace: Trace) -> dict:
         issues.append({"type": "no_citations", "detail": f"{len(draft)} chars, 0 citations"})
     if invalid:
         issues.append({"type": "invalid_citation", "detail": invalid[:5]})
+    if ungrounded:
+        issues.append({"type": "ungrounded_citation", "detail": ungrounded[:5]})
     if thin:
         issues.append({"type": "thin_coverage", "detail": thin})
     if missing_conflict:
         issues.append({"type": "missing_conflict", "detail": "存在冲突结论但正文未呈现"})
 
     trace.add("review", (time.time() - t0) * 1000, 0, f"{len(issues)} issues")
-    return {"issues": issues, "cited": cited, "invalid": invalid, "coverage": coverage}
+    return {
+        "issues": issues,
+        "cited": cited,
+        "invalid": invalid,
+        "ungrounded": ungrounded,
+        "existence_checked": valid_chunk_ids is not None,
+        "coverage": coverage,
+    }
 
 
 def run(topic: str, retriever: Retriever, k_per_query: int = 6) -> dict:
@@ -246,7 +266,7 @@ def run(topic: str, retriever: Retriever, k_per_query: int = 6) -> dict:
         readings = read_parallel(queries, retriever, trace)
         synthesis = synthesize(readings, trace)
         draft = write_review(topic, synthesis, trace)["draft"]
-        review_result = review(draft, synthesis, trace)
+        review_result = review(draft, synthesis, trace, retriever.all_chunk_ids)
         if not review_result["issues"]:
             break
         # 有缺口：把"覆盖不足"的子问题补进检索，再来一轮

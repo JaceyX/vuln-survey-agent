@@ -105,8 +105,8 @@ def main() -> None:
         result["issues"] = rev["issues"]
         result["rounds"] = 1
 
-        # 2) 回炉：只对"引用无效"回炉一次，覆盖不足不属于改稿能修的
-        bad = [i for i in rev["issues"] if i["type"] == "invalid_citation"]
+        # 2) 回炉：只对"引用不对"回炉一次（编造 / 不在本轮证据里），覆盖不足不属于改稿能修的
+        bad = [i for i in rev["issues"] if i["type"] in ("invalid_citation", "ungrounded_citation")]
         if bad:
             draft = stage("writer", {"topic": topic, "synthesis": synthesis,
                                      "fix": {"invalid": bad[0]["detail"]}})["draft"]
@@ -117,6 +117,7 @@ def main() -> None:
         result["draft"] = draft
         result["cited"] = len(rev["cited"])
         result["invalid_cited"] = len(rev["invalid"])
+        result["ungrounded_cited"] = len(rev.get("ungrounded", []))
         result["status"] = "completed" if not rev["issues"] else "completed_with_issues"
     except Exception as exc:
         result["status"] = "degraded"

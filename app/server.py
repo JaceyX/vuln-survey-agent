@@ -116,16 +116,16 @@ class Handler(BaseHTTPRequestHandler):
             send("draft", {"text": draft})
             send("stage", trace.steps[-1])
 
-            result = pipeline.review(draft, synthesis, trace)
+            result = pipeline.review(draft, synthesis, trace, retriever.all_chunk_ids)
             send("stage", trace.steps[-1])
 
-            valid = {c["chunk_id"] for c in retriever.records}
+            # 存在性按整库判（含 #abstract），与评测同口径
             send("done", {
                 "topic": topic,
                 "rounds": 1,
                 "degraded": bool(result["issues"]),
                 "issues": result["issues"],
-                "citations": metrics.citation_stats(draft, valid),
+                "citations": metrics.citation_stats(draft, retriever.all_chunk_ids),
                 "trace": trace.dump(),
             })
         except Exception as exc:

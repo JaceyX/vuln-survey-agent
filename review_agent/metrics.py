@@ -3,8 +3,14 @@
 指标：
 - recall_at_k      关键论文召回率（按主题平均）
 - mrr              平均倒数排名，衡量"关键论文排多前"
-- citation_stats   引用核验通过率 + 引用准确率（后者需人工标注，这里只算前者）
+- citation_stats   引用存在性通过率（只判 chunk_id 在不在库里）
+- grounded_rate    引用落没落在本次提供给模型的那批 chunk 里
 - coverage         覆盖度：每个子问题的 claim 数
+
+引用有两个不同的错，别混：
+- 不存在（编造）：`citation_stats` 判，判据是整库 `all_chunk_ids`
+- 存在但没给出处：`grounded_rate` / `pipeline.review` 判，判据是本轮证据
+CITE_RE 是全项目唯一的引用正则在定义处，pipeline 直接引用它。
 """
 from __future__ import annotations
 
@@ -57,6 +63,19 @@ def citation_stats(draft: str, valid_chunk_ids: set[str]) -> dict:
         "pass_rate": round(1 - len(invalid) / total, 4),
         "invalid_ids": invalid[:10],
     }
+
+
+def grounded_rate(draft: str, provided_chunk_ids: set[str]) -> float | None:
+    """引用里有多大比例落在"本轮给模型看过的那批 chunk"内。
+
+    与 citation_stats 互补：那里判"是不是编的"，这里判"是不是凭空挂的"。
+    一条引用都没写时返回 None——没写不等于全错，跟 citation_stats 保持一致。
+    """
+    cited = CITE_RE.findall(draft)
+    if not cited:
+        return None
+    hits = sum(1 for c in cited if c in provided_chunk_ids)
+    return round(hits / len(cited), 4)
 
 
 def evaluate_topic(topic: dict, retrieved_ids: list[str], draft: str, valid_chunk_ids: set[str]) -> dict:

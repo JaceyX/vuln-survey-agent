@@ -161,6 +161,8 @@ data/outputs/                  全部评测报告 + 逐 facet 明细 + snapshot_
 
 **MockLLM 是一等公民。** 没有 key 时自动降级，输出仍带引用标记，所以引用核验、评测、CI 全都能离线跑。
 
+**"引用不对"是两种错，不是一个。** 编造（chunk_id 库里不存在，判据是整库）和没出处（chunk 存在、但不在本轮喂给 writer 的证据里，判据是那批证据）——早先共用一个 `invalid_citation` 名字，审稿器判后者、评测报告报前者，同一个词两个含义。现在 `CITE_RE` 全项目只有一份定义，`citation_stats` 只判存在性，`grounded_rate` 只判出处，`review()` 分别报 `invalid_citation` 与 `ungrounded_citation`；远程 reviewer 拿不到整库时返回 `existence_checked=false`，不把"没检查"说成"检查通过"。
+
 **模型只走 OpenAI 兼容一种协议。** DeepSeek / Qwen / 本地 vLLM 换 `base_url` 即可，不写四套 SDK。
 
 ## 实验记录
