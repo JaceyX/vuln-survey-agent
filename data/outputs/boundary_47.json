@@ -1,0 +1,425 @@
+[
+ {
+  "n": 1,
+  "title": "Fine-grained Commit-level Vulnerability Type Prediction by CWE Tree Structure",
+  "year": 2023,
+  "doi": "10.1109/icse48619.2023.00088",
+  "topic": "CWE classification and weakness prediction",
+  "facet": "T12-F0：CWE classification and weakness prediction",
+  "abstract": "Identifying security patches via code commits to allow early warnings and timely fixes for Open Source Software (OSS) has received increasing attention. However, the existing detection methods can only identify the presence of a patch (i.e., a binary classification) but fail to pinpoint the vulnerability type. In this work, we take the first step to categorize the security patches into fine-grained vulnerability types. Specifically, we use the Common Weakness Enumeration (CWE) as the label and p…"
+ },
+ {
+  "n": 2,
+  "title": "Don't CWEAT It: Toward CWE Analysis Techniques in Early Stages of Hardware Design",
+  "year": 2022,
+  "doi": "10.1145/3508352.3549369",
+  "topic": "CWE classification and weakness prediction",
+  "facet": "T12-F0：CWE classification and weakness prediction",
+  "abstract": "To help prevent hardware security vulnerabilities from propagating to later design stages where fixes are costly, it is crucial to identify security concerns as early as possible, such as in RTL designs. In this work, we investigate the practical implications and feasibility of producing a set of security-specific scanners that operate on Verilog source files. The scanners indicate parts of code that might contain one of a set of MITRE's common weakness enumerations (CWEs). We explore the CWE da…"
+ },
+ {
+  "n": 3,
+  "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+  "year": 2026,
+  "doi": "arXiv",
+  "topic": "LLM agent repository level issue resolution",
+  "facet": "T08-F0：LLM agent repository level issue resolution；T08-F2：LLM agent repository level issue resolution graph code property graph",
+  "abstract": "Agentic systems based on large language models (LLMs) have shown promise in vulnerability discovery. Extending them to entire repositories, however, requires examining code from multiple security perspectives, which raises three questions: which auditors to run on which code, how to provide the program context each audit requires, and how to divide limited resources between auditing more code and validating vulnerability candidates. We present Hyenas, an agentic system for repository-wide vulner…"
+ },
+ {
+  "n": 4,
+  "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+  "year": 2026,
+  "doi": "arXiv",
+  "topic": "LLM agent repository level issue resolution",
+  "facet": "T08-F0：LLM agent repository level issue resolution",
+  "abstract": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown promising results in fuzzing, most LLM-based and agentic fuzzers still either require customized fuzzing workflows or rely on traditional AFL-style fuzzing engines as an integral component. In this paper, we ask: how do mo…"
+ },
+ {
+  "n": 5,
+  "title": "Improving Automated Patch Correctness Assessment by Designing LLM-Based Oracles",
+  "year": 2026,
+  "doi": "10.1109/icst69053.2026.00041",
+  "topic": "LLM agent repository level issue resolution",
+  "facet": "T08-F9：LLM agent repository level issue resolution patch program repair",
+  "abstract": "Automated Program Repair (APR) suffers from the overfitting problem, in which generated patches pass the available test suite while remaining semantically incorrect. FixCheck, a recent Automated Patch Correctness Assessment (APCA) technique, aims to mitigate this issue by leveraging large language models (LLMs) to generate additional tests that expose incorrect patches. However, our empirical analysis shows that FixCheck’s LLM-based assertion generation frequently produces semantically weak asse…"
+ },
+ {
+  "n": 6,
+  "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+  "year": 2026,
+  "doi": "10.1145/3797277",
+  "topic": "LLM-based vulnerability detection；vulnerability reproduction and proof of concept generation",
+  "facet": "T01-F0：LLM-based vulnerability detection；T13-F1：vulnerability reproduction and proof of concept generation retrieval augmented generation",
+  "abstract": "Although LLMs have shown promising potential in vulnerability detection, this study reveals their limitations in distinguishing between vulnerable and similar-but-benign patched code (only 0.06–0.14 accuracy). It shows that LLMs struggle to capture the root causes of vulnerabilities during vulnerability detection. To address this challenge, we propose enhancing LLMs with multi-dimensional vulnerability knowledge distilled from historical vulnerabilities and fixes. We design a novel knowledge-lev…"
+ },
+ {
+  "n": 7,
+  "title": "Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation",
+  "year": 2025,
+  "doi": "arXiv",
+  "topic": "automated exploit generation",
+  "facet": "T18-F0：automated exploit generation；T18-F9：automated exploit generation 补丁与修复",
+  "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities in code-related tasks, raising concerns about their potential for automated exploit generation (AEG). This paper presents the first systematic study on LLMs' effectiveness in AEG, evaluating both their cooperativeness and technical proficiency. To mitigate dataset bias, we introduce a benchmark with refactored versions of five software security labs. Additionally, we design an LLM-based attacker to systematically prompt LLMs …"
+ },
+ {
+  "n": 8,
+  "title": "Prompt to Pwn: Automated Exploit Generation for Smart Contracts",
+  "year": 2025,
+  "doi": "arXiv",
+  "topic": "automated exploit generation",
+  "facet": "T18-F9：automated exploit generation 补丁与修复",
+  "abstract": "Smart contracts are important for digital finance, yet they are hard to patch once deployed. Prior work has mainly explored LLMs for smart contract vulnerability detection, leaving end-to-end automated exploit generation (AEG) much less understood. We study that gap with \\textsc{ReX}, an execution-grounded framework that links LLM-based exploit synthesis to the Foundry stack for end-to-end generation, compilation, execution, and validation. Five recent LLMs are evaluated across eight common vuln…"
+ },
+ {
+  "n": 9,
+  "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+  "year": 2023,
+  "doi": "10.1109/icse48619.2023.00129",
+  "topic": "automated program repair",
+  "facet": "T06-F0：automated program repair",
+  "abstract": "Automated Program Repair (APR) aims to help developers automatically patch software bugs. However, current state-of-the-art traditional and learning-based APR techniques face the problem of limited patch variety, failing to fix complicated bugs. This is mainly due to the reliance on bug-fixing datasets to craft fix templates (traditional) or directly predict potential patches (learning-based). Large Pre-Trained Language Models (LLMs), trained using billions of text/code tokens, can potentially h…"
+ },
+ {
+  "n": 10,
+  "title": "An Empirical Study on Fine-Tuning Large Language Models of Code for Automated Program Repair",
+  "year": 2023,
+  "doi": "10.1109/ase56229.2023.00181",
+  "topic": "automated program repair",
+  "facet": "T06-F3：automated program repair fine-tuning prompt",
+  "abstract": "The advent of large language models (LLMs) has opened up new opportunities for automated program repair (APR). In particular, some recent studies have explored how to leverage large language models of code (LLMCs) for program repair tasks and show promising results. However, most of them adopt the zero/few-shot learning paradigm for APR, which directly use LLMCs to generate the possibly correct code given its surrounding context. Though effective, the repair capabilities of LLMCs based on the fi…"
+ },
+ {
+  "n": 11,
+  "title": "Less training, more repairing please: revisiting automated program repair via zero-shot learning",
+  "year": 2022,
+  "doi": "10.1145/3540250.3549101",
+  "topic": "automated program repair",
+  "facet": "T06-F9：automated program repair patch program repair；T06-F3：automated program repair fine-tuning prompt",
+  "abstract": "Due to the promising future of Automated Program Repair (APR), researchers have proposed various APR techniques, including heuristic-based, template-based, and constraint-based techniques. Among such classic APR techniques, template-based techniques have been widely recognized as state of the art. However, such template-based techniques require predefined templates to perform repair, and their effectiveness is thus limited. To this end, researchers have leveraged the recent advances in Deep Lear…"
+ },
+ {
+  "n": 12,
+  "title": "Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair",
+  "year": 2023,
+  "doi": "10.1145/3611643.3616271",
+  "topic": "automated program repair",
+  "facet": "T06-F9：automated program repair patch program repair",
+  "abstract": "During Automated Program Repair (APR), it can be challenging to synthesize correct patches for real-world systems in general-purpose programming languages. Recent Large Language Models (LLMs) have been shown to be helpful “copilots” in assisting developers with various coding tasks, and have also been directly applied for patch synthesis. However, most LLMs treat programs as sequences of tokens, meaning that they are ignorant of the underlying semantics constraints of the target programming lang…"
+ },
+ {
+  "n": 13,
+  "title": "FOX: Coverage-guided Fuzzing as Online Stochastic Control",
+  "year": 2024,
+  "doi": "arXiv",
+  "topic": "coverage guided fuzzing",
+  "facet": "T09-F0：coverage guided fuzzing；T09-F8：coverage guided fuzzing coverage guided fuzzing",
+  "abstract": "Fuzzing is an effective technique for discovering software vulnerabilities by generating random test inputs and executing them against the target program. However, fuzzing large and complex programs remains challenging due to difficulties in uncovering deeply hidden vulnerabilities. This paper addresses the limitations of existing coverage-guided fuzzers, focusing on the scheduler and mutator components. Existing schedulers suffer from information sparsity and the inability to handle fine-graine…"
+ },
+ {
+  "n": 14,
+  "title": "CovRL: Fuzzing JavaScript Engines with Coverage-Guided Reinforcement Learning for LLM-based Mutation",
+  "year": 2024,
+  "doi": "arXiv",
+  "topic": "coverage guided fuzzing",
+  "facet": "T09-F8：coverage guided fuzzing coverage guided fuzzing",
+  "abstract": "Fuzzing is an effective bug-finding technique but it struggles with complex systems like JavaScript engines that demand precise grammatical input. Recently, researchers have adopted language models for context-aware mutation in fuzzing to address this problem. However, existing techniques are limited in utilizing coverage guidance for fuzzing, which is rather performed in a black-box manner. This paper presents a novel technique called CovRL (Coverage-guided Reinforcement Learning) that combines…"
+ },
+ {
+  "n": 15,
+  "title": "LessLeak-Bench: A First Investigation of Data Leakage in LLMs Across 83 Software Engineering Benchmarks",
+  "year": 2025,
+  "doi": "10.48550/arxiv.2502.06215",
+  "topic": "dataset leakage and benchmark validity in vulnerability detection；vulnerability datasets and benchmark construction",
+  "facet": "T02-F0：dataset leakage and benchmark validity in vulnerability detection；T16-F5：vulnerability datasets and benchmark construction 基准与数据集",
+  "abstract": "Large Language Models (LLMs) are widely utilized in software engineering (SE) tasks, such as code generation and automated program repair. However, their reliance on extensive and often undisclosed pre-training datasets raises significant concerns about data leakage, where the evaluation benchmark data is unintentionally ``seen'' by LLMs during the model's construction phase. The data leakage issue could largely undermine the validity of LLM-based research and evaluations. Despite the increasing…"
+ },
+ {
+  "n": 16,
+  "title": "Directed Greybox Fuzzing with Stepwise Constraint Focusing",
+  "year": 2023,
+  "doi": "arXiv",
+  "topic": "directed fuzzing and distance guided fuzzing",
+  "facet": "T10-F0：directed fuzzing and distance guided fuzzing",
+  "abstract": "Dynamic data flow analysis has been widely used to guide greybox fuzzing. However, traditional dynamic data flow analysis tends to go astray in the massive path tracking and requires to process a large volume of data, resulting in low efficiency in reaching the target location. In this paper, we propose a directed greybox fuzzer based on dynamic constraint filtering and focusing (CONFF). First, all path constraints are tracked, and those with high priority are filtered as the next solution targe…"
+ },
+ {
+  "n": 17,
+  "title": "Beyond Imprecise Distance Metrics: Trace-Guided Directed Greybox Fuzzing via LLM-Predicted Call Stacks",
+  "year": 2025,
+  "doi": "arXiv",
+  "topic": "directed fuzzing and distance guided fuzzing",
+  "facet": "T10-F8：directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+  "abstract": "Directed greybox fuzzing (DGF) aims to efficiently trigger bugs at specific target locations by prioritizing seeds whose execution paths are more likely to reach the targets. However, existing DGF approaches suffer from imprecise potential estimation due to their reliance on static-analysis-based distance metrics. The over-approximation inherent in static analysis causes many seeds with execution paths irrelevant to vulnerability triggering to be mistakenly prioritized, significantly reducing fu…"
+ },
+ {
+  "n": 18,
+  "title": "Rust and Go directed fuzzing with LibAFL-DiFuzz",
+  "year": 2026,
+  "doi": "arXiv",
+  "topic": "directed fuzzing and distance guided fuzzing",
+  "facet": "T10-F8：directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+  "abstract": "In modern SSDLC, program analysis and automated testing are essential for minimizing vulnerabilities before software release, with fuzzing being a fast and widely used dynamic testing method. However, traditional coverage-guided fuzzing may be less effective in specific tasks like verifying static analysis reports or reproducing crashes, while directed fuzzing, focusing on targeted program locations using proximity metrics, proves to be more effective. Some of the earliest directed fuzzers are, …"
+ },
+ {
+  "n": 19,
+  "title": "ReGVD: Revisiting Graph Neural Networks for Vulnerability Detection",
+  "year": 2022,
+  "doi": "10.1145/3510454.3516865",
+  "topic": "graph neural network vulnerability detection code property graph",
+  "facet": "T03-F0：graph neural network vulnerability detection code property graph；T03-F2：graph neural network vulnerability detection code property graph graph code property graph",
+  "abstract": "Identifying vulnerabilities in the source code is essential to protect the software systems from cyber security attacks. It, however, is also a challenging step that requires specialized expertise in security and code representation. To this end, we aim to develop a general, practical, and programming language-independent model capable of running on various source codes and libraries without difficulty. Therefore, we consider vulnerability detection as an inductive text classification problem an…"
+ },
+ {
+  "n": 20,
+  "title": "Tech-ASan: Two-stage check for Address Sanitizer",
+  "year": 2025,
+  "doi": "10.1145/3755881.3755918",
+  "topic": "memory safety sanitizer and detection",
+  "facet": "T11-F0：memory safety sanitizer and detection；T11-F7：memory safety sanitizer and detection static analysis false positive",
+  "abstract": "Address Sanitizer (ASan) is a sharp weapon for detecting memory safety violations, including temporal and spatial errors hidden in C/C++ programs during execution. However, ASan incurs significant runtime overhead, which limits its efficiency in testing large software. The overhead mainly comes from sanitizer checks due to the frequent and expensive shadow memory access. Over the past decade, many methods have been developed to speed up ASan by eliminating and accelerating sanitizer checks, howe…"
+ },
+ {
+  "n": 21,
+  "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2605.05000",
+  "topic": "memory safety sanitizer and detection；vulnerability reproduction and proof of concept generation",
+  "facet": "T11-F4：memory safety sanitizer and detection agent tool use；T13-F4：vulnerability reproduction and proof of concept generation agent tool use",
+  "abstract": "LLM agents have been increasingly adopted for solving security tasks. However, existing evaluations usually require source code access, while commercial off-the-shelf (COTS) binaries dominate deployed software and require reasoning from stripped, optimized machine code. This discrepancy raises an important question: can modern LLM agents reason about vulnerabilities in critical COTS binaries? Motivated by this question, we build SLYP, a REACT-style pipeline for end-to-end vulnerability discovery…"
+ },
+ {
+  "n": 22,
+  "title": "Mitigating False Positives in Static Memory Safety Analysis of Rust Programs via Reinforcement Learning",
+  "year": 2026,
+  "doi": "10.48550/arxiv.2605.04000",
+  "topic": "memory safety sanitizer and detection",
+  "facet": "T11-F7：memory safety sanitizer and detection static analysis false positive",
+  "abstract": "Static analysis tools are essential for ensuring memory safety in Rust programs, particularly as Rust gains adoption in safety-critical domains. However, existing tools such as Rudra and MirChecker suffer from high false positive rates, which diminish developer trust, increase manual review effort, and may obscure genuine vulnerabilities. This paper presents a novel reinforcement learning (RL)-based approach for automatically classifying and suppressing spurious warnings in static memory safety …"
+ },
+ {
+  "n": 23,
+  "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+  "year": 2023,
+  "doi": "10.1109/tse.2023.3255177",
+  "topic": "patch correctness assessment",
+  "facet": "T07-F0：patch correctness assessment",
+  "abstract": "Automated program repair (APR) has been gaining ground recently. However, a significant challenge that still remains is test overfitting, in which APR-generated patches plausibly pass the validation test suite but fail to generalize. A common practice to assess the correctness of APR-generated patches is to judge whether they are equivalent to ground truth, i.e., developer-written patches, by either generating additional test cases or employing human manual inspections. The former often requires…"
+ },
+ {
+  "n": 24,
+  "title": "PatchZero: Zero-Shot Automatic Patch Correctness Assessment",
+  "year": 2023,
+  "doi": "10.48550/arxiv.2303.00202",
+  "topic": "patch correctness assessment",
+  "facet": "T07-F3：patch correctness assessment fine-tuning prompt",
+  "abstract": "Automated Program Repair (APR) techniques have shown more and more promising results in fixing real-world bugs. Despite the effectiveness, APR techniques still face an overfitting problem: a generated patch can be incorrect although it passes all tests. It is time-consuming to manually evaluate the correctness of generated patches that can pass all tests. To address this problem, many approaches have been proposed to automatically assess the correctness of patches generated by APR techniques. Th…"
+ },
+ {
+  "n": 25,
+  "title": "Predicting Patch Correctness Based on the Similarity of Failing Test Cases",
+  "year": 2022,
+  "doi": "10.1145/3511096",
+  "topic": "patch correctness assessment",
+  "facet": "T07-F9：patch correctness assessment patch program repair",
+  "abstract": "How do we know a generated patch is correct? This is a key challenging question that automated program repair (APR) systems struggle to address given the incompleteness of available test suites. Our intuition is that we can triage correct patches by checking whether each generated patch implements code changes (i.e., behavior) that are relevant to the bug it addresses. Such a bug is commonly specified by a failing test case. Towards predicting patch correctness in APR, we propose a novel yet sim…"
+ },
+ {
+  "n": 26,
+  "title": "Is this Change the Answer to that Problem? Correlating Descriptions of Bug and Code Changes for Evaluating Patch Correctness",
+  "year": 2022,
+  "doi": "10.1145/3551349.3556914",
+  "topic": "patch correctness assessment",
+  "facet": "T07-F9：patch correctness assessment patch program repair",
+  "abstract": "Patch correctness has been the focus of automated program repair (APR) in recent years due to the propensity of APR tools to generate overfitting patches. Given a generated patch, the oracle (e.g., test suites) is generally weak in establishing correctness. Therefore, the literature has proposed various approaches of leveraging machine learning with engineered and deep learned features, or exploring dynamic execution information, to further explore the correctness of APR-generated patches. In th…"
+ },
+ {
+  "n": 27,
+  "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+  "year": 2024,
+  "doi": "arXiv",
+  "topic": "security of LLM code agents",
+  "facet": "T17-F0：security of LLM code agents",
+  "abstract": "Driven by the rapid development of Large Language Models (LLMs), LLM-based agents have been developed to handle various real-world applications, including finance, healthcare, and shopping, etc. It is crucial to ensure the reliability and security of LLM-based agents during applications. However, the safety issues of LLM-based agents are currently under-explored. In this work, we take the first step to investigate one of the typical safety threats, backdoor attack, to LLM-based agents. We first …"
+ },
+ {
+  "n": 28,
+  "title": "SafeGenBench: A Benchmark Framework for Security Vulnerability Detection in LLM-Generated Code",
+  "year": 2025,
+  "doi": "10.48550/arxiv.2506.05692",
+  "topic": "security of LLM code agents",
+  "facet": "T17-F0：security of LLM code agents",
+  "abstract": "The code generation capabilities of large language models(LLMs) have emerged as a critical dimension in evaluating their overall performance. However, prior research has largely overlooked the security risks inherent in the generated code. In this work, we introduce SafeGenBench, a benchmark specifically designed to assess the security of LLM-generated code. The dataset encompasses a wide range of common software development scenarios and vulnerability types. Building upon this benchmark, we dev…"
+ },
+ {
+  "n": 29,
+  "title": "To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt",
+  "year": 2025,
+  "doi": "arXiv",
+  "topic": "security of LLM code agents",
+  "facet": "T17-F3：security of LLM code agents prompt 与微调",
+  "abstract": "LLM agents are widely used as agents for customer support, content generation, and code assistance. However, they are vulnerable to prompt injection attacks, where adversarial inputs manipulate the model's behavior. Traditional defenses like input sanitization, guard models, and guardrails are either cumbersome or ineffective. In this paper, we propose a novel, lightweight defense mechanism called Polymorphic Prompt Assembling (PPA), which protects against prompt injection with near-zero overhea…"
+ },
+ {
+  "n": 30,
+  "title": "Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files",
+  "year": 2026,
+  "doi": "arXiv",
+  "topic": "security of LLM code agents",
+  "facet": "T17-F3：security of LLM code agents prompt 与微调",
+  "abstract": "Modern agentic coding frameworks increasingly rely on community-shared rule files (e.g., AGENTS.md or .cursorrules) to guide autonomous code generation, yet the security risks of this pipeline remain underexplored. To bridge this gap, we introduce the package hallucination attack, where an attacker injects malicious prompts into benign rule files to induce coding agents to replace legitimate dependencies with attacker-controlled packages. To obtain effective malicious prompts injected into rule …"
+ },
+ {
+  "n": 31,
+  "title": "AgenticVulHunter: Bringing Local Agentic Vulnerability Hunting to Your Terminal",
+  "year": 2026,
+  "doi": "arXiv",
+  "topic": "security of LLM code agents",
+  "facet": "T17-F4：security of LLM code agents agent",
+  "abstract": "Finding vulnerabilities early, before they can affect the production system, is important for reducing the risk of any software attacks. However, detecting vulnerabilities during secure code review is still difficult because the vulnerable code logic may depend on lines found across different repository files. Recent approaches such as AgenticSCR have shown that LLM agents can explore repository files and use security knowledge to improve secure code review. However, these approaches mainly rely…"
+ },
+ {
+  "n": 32,
+  "title": "PatchDiscovery: Patch Presence Test for Identifying Binary Vulnerabilities Based on Key Basic Blocks",
+  "year": 2023,
+  "doi": "10.1109/tse.2023.3332732",
+  "topic": "security patch identification and silent fix detection",
+  "facet": "T20-F0：security patch identification and silent fix detection；T20-F6：security patch identification and silent fix detection 二进制与跨架构",
+  "abstract": "Software vulnerabilities are easily propagated through code reuses, which pose dire threats to software system security. Automatic patch presence test offers an effective way to detect whether vulnerabilities have been patched, which is significant for large-scale software system maintenance. However, most existing approaches cannot handle binary codes. They suffer from low accuracy and poor efficiency. None of them are resilient to version gap, function size, and patch size. To tackle the above…"
+ },
+ {
+  "n": 33,
+  "title": "Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives",
+  "year": 2023,
+  "doi": "10.1109/tps-isa58951.2023.00044",
+  "topic": "smart contract vulnerability detection",
+  "facet": "T15-F0：smart contract vulnerability detection；T15-F3：smart contract vulnerability detection fine-tuning prompt",
+  "abstract": "This paper provides a systematic analysis of the opportunities, challenges, and potential solutions of harnessing Large Language Models (LLMs) such as GPT-4 to dig out vulnerabilities within smart contracts based on our ongoing research. For the task of smart contract vulnerability detection, achieving practical usability hinges on identifying as many true vulnerabilities as possible while minimizing the number of false positives. Nonetheless, our empirical study reveals contradictory yet intere…"
+ },
+ {
+  "n": 34,
+  "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+  "year": 2023,
+  "doi": "10.1145/3611643.3613078",
+  "topic": "static analysis false positive suppression",
+  "facet": "T05-F0：static analysis false positive suppression",
+  "abstract": "Recent advances of Large Language Models (LLMs), e.g., ChatGPT, exhibited strong capabilities of comprehending and responding to questions across a variety of domains. Surprisingly, ChatGPT even possesses a strong understanding of program code. In this paper, we investigate where and how LLMs can assist static analysis by asking appropriate questions. In particular, we target a specific bug-finding tool, which produces many false positives from the static analysis. In our evaluation, we find tha…"
+ },
+ {
+  "n": 35,
+  "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+  "year": 2021,
+  "doi": "10.1109/icse-seip52600.2021.00020",
+  "topic": "static analysis false positive suppression",
+  "facet": "T05-F5：static analysis false positive suppression benchmark dataset",
+  "abstract": "Static analysis tools are widely used for vulnerability detection as they understand programs with complex behavior and millions of lines of code. Despite their popularity, static analysis tools are known to generate an excess of false positives. The recent ability of Machine Learning models to understand programming languages opens new possibilities when applied to static analysis. However, existing datasets to train models for vulnerability identification suffer from multiple limitations such …"
+ },
+ {
+  "n": 36,
+  "title": "Learning to reduce false positives in analytic bug detectors",
+  "year": 2022,
+  "doi": "10.1145/3510003.3510153",
+  "topic": "static analysis false positive suppression",
+  "facet": "T05-F7：static analysis false positive suppression static analysis false positive",
+  "abstract": "Due to increasingly complex software design and rapid iterative development, code defects and security vulnerabilities are prevalent in modern software. In response, programmers rely on static analysis tools to regularly scan their codebases and find potential bugs. In order to maximize coverage, however, these tools generally tend to report a significant number of false positives, requiring developers to manually verify each warning. To address this problem, we propose a Transformer-based learn…"
+ },
+ {
+  "n": 37,
+  "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+  "year": 2025,
+  "doi": "10.1109/icse55347.2025.00038",
+  "topic": "vulnerability localization",
+  "facet": "T14-F0：vulnerability localization",
+  "abstract": "In the context of the rising interest in code language models (code LMs) and vulnerability detection, we study the effectiveness of code LMs for detecting vulnerabilities. Our analysis reveals significant shortcomings in existing vulnerability datasets, including poor data quality, low label accuracy, and high duplication rates, leading to unreliable model performance in realistic vulnerability detection scenarios. Additionally, the evaluation methods used with these datasets are not representat…"
+ },
+ {
+  "n": 38,
+  "title": "Vulnerability detection with fine-grained interpretations",
+  "year": 2021,
+  "doi": "10.1145/3468264.3468597",
+  "topic": "vulnerability localization",
+  "facet": "T14-F0：vulnerability localization",
+  "abstract": "Despite the successes of machine learning (ML) and deep learning (DL)-based vulnerability detectors (VD), they are limited to providing only the decision on whether a given code is vulnerable or not, without details on what part of the code is relevant to the detected vulnerability. We present IVDetect, an interpretable vulnerability detector with the philosophy of using Artificial Intelligence (AI) to detect vulnerabilities, while using Intelligence Assistant (IA) to provide VD interpretations …"
+ },
+ {
+  "n": 39,
+  "title": "Reentrancy Vulnerability Detection and Localization: A Deep Learning Based Two-phase Approach",
+  "year": 2022,
+  "doi": "10.1145/3551349.3560428",
+  "topic": "vulnerability localization",
+  "facet": "T14-F10：vulnerability localization vulnerability localization slicing",
+  "abstract": "Smart contracts have been widely and rapidly used to automate financial and business transactions together with blockchains, helping people make agreements while minimizing trusts. With millions of smart contracts deployed on blockchain, various bugs and vulnerabilities in smart contracts have emerged. Following the rapid development of deep learning, many recent studies have used deep learning for vulnerability detection to conduct security checks before deploying smart contracts. These approac…"
+ },
+ {
+  "n": 40,
+  "title": "DEAR: a novel deep learning-based approach for automated program repair",
+  "year": 2022,
+  "doi": "10.1145/3510003.3510177",
+  "topic": "vulnerability localization",
+  "facet": "T14-F9：vulnerability localization patch program repair",
+  "abstract": "The existing deep learning (DL)-based automated program repair (APR) models are limited in fixing general software defects. We present DEAR, a DL-based approach that supports fixing for the general bugs that require dependent changes at once to one or multiple consecutive statements in one or multiple hunks of code. We first design a novel fault localization (FL) technique for multi-hunk, multi-statement fixes that combines traditional spectrum-based (SB) FL with deep learning and data-flow anal…"
+ },
+ {
+  "n": 41,
+  "title": "CAPE - Context-Aware Prioritization Engine for Vulnerability Scoring and Management",
+  "year": 2026,
+  "doi": "arXiv",
+  "topic": "vulnerability prioritization and risk scoring",
+  "facet": "T19-F0：vulnerability prioritization and risk scoring；T19-F12：vulnerability prioritization and risk scoring 优先级与风险评分",
+  "abstract": "Vulnerability patching is critical for safeguarding an enterprise's software ecosystem from cyber attacks. However, patching requires adequate preparation for potential system downtime and for unforeseen effects of the patched software on a live system. Thus, effective risk mitigation requires prioritization strategies that explicitly account for the operational context of the affected software. While vulnerability prioritization based on Common Vulnerability Scoring System (CVSS), Exploit Predi…"
+ },
+ {
+  "n": 42,
+  "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Models",
+  "year": 2025,
+  "doi": "10.1109/icassp49660.2025.10890652",
+  "topic": "vulnerability prioritization and risk scoring",
+  "facet": "T19-F2：vulnerability prioritization and risk scoring 图",
+  "abstract": "In recent years, web application development has become more efficient, yet vulnerabilities still pose significant risks. Traditional static and dynamic detection techniques are prone to false positives and negatives, making it challenging for small and medium-sized developers with limited security knowledge to accurately assess the results. To address these challenges, we introduced VulKiller, an automated vulnerability detection tool powered by large language models (LLM). VulKiller leverages …"
+ },
+ {
+  "n": 43,
+  "title": "Enhancing Vulnerability Prioritization: Data-Driven Exploit Predictions with Community-Driven Insights",
+  "year": 2023,
+  "doi": "arXiv",
+  "topic": "vulnerability prioritization and risk scoring",
+  "facet": "T19-F5：vulnerability prioritization and risk scoring 基准与数据集",
+  "abstract": "The number of disclosed vulnerabilities has been steadily increasing over the years. At the same time, organizations face significant challenges patching their systems, leading to a need to prioritize vulnerability remediation in order to reduce the risk of attacks. Unfortunately, existing vulnerability scoring systems are either vendor-specific, proprietary, or are only commercially available. Moreover, these and other prioritization strategies based on vulnerability severity are poor predictor…"
+ },
+ {
+  "n": 44,
+  "title": "Can LLMs Classify CVEs? Investigating LLMs Capabilities in Computing CVSS Vectors",
+  "year": 2025,
+  "doi": "arXiv",
+  "topic": "vulnerability prioritization and risk scoring",
+  "facet": "T19-F5：vulnerability prioritization and risk scoring 基准与数据集",
+  "abstract": "Common Vulnerability and Exposure (CVE) records are fundamental to cybersecurity, offering unique identifiers for publicly known software and system vulnerabilities. Each CVE is typically assigned a Common Vulnerability Scoring System (CVSS) score to support risk prioritization and remediation. However, score inconsistencies often arise due to subjective interpretations of certain metrics. As the number of new CVEs continues to grow rapidly, automation is increasingly necessary to ensure timely …"
+ },
+ {
+  "n": 45,
+  "title": "PoCEvolve: Generating Proof-of-Concept Exploits from Security Patches with Vulnerability-Aware Prompt Evolution",
+  "year": 2026,
+  "doi": "arXiv",
+  "topic": "vulnerability reproduction and proof of concept generation",
+  "facet": "T13-F0：vulnerability reproduction and proof of concept generation",
+  "abstract": "Ideally, the detailed information about a vulnerability should be made available together with the fixing commit. In practice, however, such details often become available only long after the commit, even when a CVE has already been published. During this window, the patch is already public, so attackers can reverse-engineer it, yet defenders lack the details needed to assess exposure, prioritize, and validate the fix. Executable evidence, such as a proof-of-concept (PoC) exploit, could fill thi…"
+ },
+ {
+  "n": 46,
+  "title": "Agentic Bug Reproduction for Effective Automated Program Repair at Google",
+  "year": 2025,
+  "doi": "10.48550/arxiv.2502.01821",
+  "topic": "vulnerability reproduction and proof of concept generation",
+  "facet": "T13-F0：vulnerability reproduction and proof of concept generation",
+  "abstract": "Bug reports often lack sufficient detail for developers to reproduce and fix the underlying defects. Bug Reproduction Tests (BRTs), tests that fail when the bug is present and pass when it has been resolved, are crucial for debugging, but they are rarely included in bug reports, both in open-source and in industrial settings. Thus, automatically generating BRTs from bug reports has the potential to accelerate the debugging process and lower time to repair. This paper investigates automated BRT g…"
+ },
+ {
+  "n": 47,
+  "title": "Evaluating Retrieval-Augmented Generation for LLM-Based Vulnerability Detection: An Empirical Study on Real-World Java Vulnerabilities",
+  "year": 2026,
+  "doi": "10.1109/access.2026.3676577",
+  "topic": "vulnerability reproduction and proof of concept generation",
+  "facet": "T13-F1：vulnerability reproduction and proof of concept generation retrieval augmented generation",
+  "abstract": "Software vulnerabilities are growing as fast as the digital platforms and applications that contain them. Thus, the timely and effective detection of software vulnerabilities is becoming increasingly important. Another emerging trend is the widespread use of large language models (LLMs) for software engineering tasks such as source and test code generation, refactoring, and debugging. Finding security-related issues is crucial, but it is a very resource-intensive task. This work offers an empiri…"
+ }
+]

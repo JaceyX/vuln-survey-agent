@@ -1,0 +1,425 @@
+[
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出细粒度CWE类型预测新方法，属漏洞分类主题",
+  "n": 1,
+  "title": "Fine-grained Commit-level Vulnerability Type Prediction by CWE Tree Structure",
+  "facet": "T12-F0：CWE classification and weakness prediction",
+  "tokens": 508
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出Verilog安全扫描器新方法，属漏洞检测",
+  "n": 2,
+  "title": "Don't CWEAT It: Toward CWE Analysis Techniques in Early Stages of Hardware Design",
+  "facet": "T12-F0：CWE classification and weakness prediction",
+  "tokens": 509
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要未给出公开数据集上的可比数值，量化评估不明",
+  "n": 3,
+  "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+  "facet": "T08-F0：LLM agent repository level issue resolution；T08-F2：LLM agent repository level issue resolution graph code property graph",
+  "tokens": 506
+ },
+ {
+  "judgement": "删",
+  "criterion": "排除",
+  "reason": "主题为fuzzing漏洞检测，与仓库级issue解决子问题跑题",
+  "n": 4,
+  "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+  "facet": "T08-F0：LLM agent repository level issue resolution",
+  "tokens": 507
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出基于LLM的补丁正确性评估新方法，属漏洞修复主题且有量化评估",
+  "n": 5,
+  "title": "Improving Automated Patch Correctness Assessment by Designing LLM-Based Oracles",
+  "facet": "T08-F9：LLM agent repository level issue resolution patch program repair",
+  "tokens": 516
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出知识级RAG新方法，摘要含准确率量化评估",
+  "n": 6,
+  "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+  "facet": "T01-F0：LLM-based vulnerability detection；T13-F1：vulnerability reproduction and proof of concept generation retrieval augmented generation",
+  "tokens": 523
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出基准与LLM攻击者方法，属新方法与基准构建",
+  "n": 7,
+  "title": "Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation",
+  "facet": "T18-F0：automated exploit generation；T18-F9：automated exploit generation 补丁与修复",
+  "tokens": 505
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出ReX新框架并做多模型量化评估，符合新方法与实证要求",
+  "n": 8,
+  "title": "Prompt to Pwn: Automated Exploit Generation for Smart Contracts",
+  "facet": "T18-F9：automated exploit generation 补丁与修复",
+  "tokens": 502
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出基于大预训练语言模型的APR新方法，主题聚焦且英文写作",
+  "n": 9,
+  "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+  "facet": "T06-F0：automated program repair",
+  "tokens": 508
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出微调LLMC修复方法，含实证评估，符合新方法与量化要求",
+  "n": 10,
+  "title": "An Empirical Study on Fine-Tuning Large Language Models of Code for Automated Program Repair",
+  "facet": "T06-F3：automated program repair fine-tuning prompt",
+  "tokens": 516
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出零样本学习修复新方法，属新方法且主题聚焦漏洞修复",
+  "n": 11,
+  "title": "Less training, more repairing please: revisiting automated program repair via zero-shot learning",
+  "facet": "T06-F9：automated program repair patch program repair；T06-F3：automated program repair fine-tuning prompt",
+  "tokens": 513
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出LLM与补全引擎融合的新APR方法，属新方法",
+  "n": 12,
+  "title": "Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair",
+  "facet": "T06-F9：automated program repair patch program repair",
+  "tokens": 511
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出FOX新调度变异方法，属覆盖引导模糊测试新方法",
+  "n": 13,
+  "title": "FOX: Coverage-guided Fuzzing as Online Stochastic Control",
+  "facet": "T09-F0：coverage guided fuzzing；T09-F8：coverage guided fuzzing coverage guided fuzzing",
+  "tokens": 500
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出CovRL新方法，结合覆盖率引导强化学习做模糊测试变异",
+  "n": 14,
+  "title": "CovRL: Fuzzing JavaScript Engines with Coverage-Guided Reinforcement Learning for LLM-based Mutation",
+  "facet": "T09-F8：coverage guided fuzzing coverage guided fuzzing",
+  "tokens": 504
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "构建83个基准的泄漏检测新方法，属基准构建实证",
+  "n": 15,
+  "title": "LessLeak-Bench: A First Investigation of Data Leakage in LLMs Across 83 Software Engineering Benchmarks",
+  "facet": "T02-F0：dataset leakage and benchmark validity in vulnerability detection；T16-F5：vulnerability datasets and benchmark construction 基准与数据集",
+  "tokens": 540
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出CONFF定向模糊测试新方法，属漏洞检测方法贡献",
+  "n": 16,
+  "title": "Directed Greybox Fuzzing with Stepwise Constraint Focusing",
+  "facet": "T10-F0：directed fuzzing and distance guided fuzzing",
+  "tokens": 508
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出LLM预测调用栈的新DGF方法，属新方法且主题聚焦",
+  "n": 17,
+  "title": "Beyond Imprecise Distance Metrics: Trace-Guided Directed Greybox Fuzzing via LLM-Predicted Call Stacks",
+  "facet": "T10-F8：directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+  "tokens": 516
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要节选未给出任何数据集上的量化评估数值",
+  "n": 18,
+  "title": "Rust and Go directed fuzzing with LibAFL-DiFuzz",
+  "facet": "T10-F8：directed fuzzing and distance guided fuzzing coverage guided fuzzing",
+  "tokens": 504
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出ReGVD新方法，摘要称在数据集上评估，符合新方法与量化评估",
+  "n": 19,
+  "title": "ReGVD: Revisiting Graph Neural Networks for Vulnerability Detection",
+  "facet": "T03-F0：graph neural network vulnerability detection code property graph；T03-F2：graph neural network vulnerability detection code property graph graph code property graph",
+  "tokens": 519
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出两阶段检查新方法优化ASan，属漏洞检测新方法",
+  "n": 20,
+  "title": "Tech-ASan: Two-stage check for Address Sanitizer",
+  "facet": "T11-F0：memory safety sanitizer and detection；T11-F7：memory safety sanitizer and detection static analysis false positive",
+  "tokens": 523
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要未给出公开数据集上的可比数值，量化评估不明",
+  "n": 21,
+  "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+  "facet": "T11-F4：memory safety sanitizer and detection agent tool use；T13-F4：vulnerability reproduction and proof of concept generation agent tool use",
+  "tokens": 527
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要未给出公开数据集上的可比数值，量化评估不明",
+  "n": 22,
+  "title": "Mitigating False Positives in Static Memory Safety Analysis of Rust Programs via Reinforcement Learning",
+  "facet": "T11-F7：memory safety sanitizer and detection static analysis false positive",
+  "tokens": 499
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出Invalidator新方法，语义语法推理评估补丁正确性，属新方法",
+  "n": 23,
+  "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+  "facet": "T07-F0：patch correctness assessment",
+  "tokens": 501
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出零样本补丁正确性评估新方法，属漏洞修复实证",
+  "n": 24,
+  "title": "PatchZero: Zero-Shot Automatic Patch Correctness Assessment",
+  "facet": "T07-F3：patch correctness assessment fine-tuning prompt",
+  "tokens": 496
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出基于失败测试用例相似性的补丁正确性预测新方法，属漏洞修复主题",
+  "n": 25,
+  "title": "Predicting Patch Correctness Based on the Similarity of Failing Test Cases",
+  "facet": "T07-F9：patch correctness assessment patch program repair",
+  "tokens": 509
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出基于缺陷与代码变更描述关联评估补丁正确性的新方法，属漏洞修复主题",
+  "n": 26,
+  "title": "Is this Change the Answer to that Problem? Correlating Descriptions of Bug and Code Changes for Evaluating Patch Correctness",
+  "facet": "T07-F9：patch correctness assessment patch program repair",
+  "tokens": 514
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要未明确给出公开数据集上的可比数值",
+  "n": 27,
+  "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+  "facet": "T17-F0：security of LLM code agents",
+  "tokens": 499
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出SafeGenBench基准并做量化评估，满足新基准与实证要求",
+  "n": 28,
+  "title": "SafeGenBench: A Benchmark Framework for Security Vulnerability Detection in LLM-Generated Code",
+  "facet": "T17-F0：security of LLM code agents",
+  "tokens": 504
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出PPA新防御方法，主题聚焦提示注入，英文写作，摘要未明确量化评估",
+  "n": 29,
+  "title": "To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt",
+  "facet": "T17-F3：security of LLM code agents prompt 与微调",
+  "tokens": 503
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要未明确给出公开数据集上的可比量化数值",
+  "n": 30,
+  "title": "Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files",
+  "facet": "T17-F3：security of LLM code agents prompt 与微调",
+  "tokens": 493
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要节选未给出公开数据集上的可比数值，量化评估不明",
+  "n": 31,
+  "title": "AgenticVulHunter: Bringing Local Agentic Vulnerability Hunting to Your Terminal",
+  "facet": "T17-F4：security of LLM code agents agent",
+  "tokens": 486
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出PatchDiscovery新方法，解决二进制补丁存在性检测，含量化评估",
+  "n": 32,
+  "title": "PatchDiscovery: Patch Presence Test for Identifying Binary Vulnerabilities Based on Key Basic Blocks",
+  "facet": "T20-F0：security patch identification and silent fix detection；T20-F6：security patch identification and silent fix detection 二进制与跨架构",
+  "tokens": 524
+ },
+ {
+  "judgement": "删",
+  "criterion": "③",
+  "reason": "摘要为系统性分析与展望，未提出新方法或基准",
+  "n": 33,
+  "title": "Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives",
+  "facet": "T15-F0：smart contract vulnerability detection；T15-F3：smart contract vulnerability detection fine-tuning prompt",
+  "tokens": 503
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出用LLM辅助静态分析抑制误报的新方法，有评估",
+  "n": 34,
+  "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+  "facet": "T05-F0：static analysis false positive suppression",
+  "tokens": 502
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "构建D2A数据集，属基准构建且有量化评估",
+  "n": 35,
+  "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+  "facet": "T05-F5：static analysis false positive suppression benchmark dataset",
+  "tokens": 493
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出Transformer新方法减少静态分析误报，属漏洞检测主题",
+  "n": 36,
+  "title": "Learning to reduce false positives in analytic bug detectors",
+  "facet": "T05-F7：static analysis false positive suppression static analysis false positive",
+  "tokens": 493
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "构建新基准并量化评估，聚焦漏洞检测",
+  "n": 37,
+  "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+  "facet": "T14-F0：vulnerability localization",
+  "tokens": 487
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出可解释漏洞检测新方法IVDetect，含量化评估",
+  "n": 38,
+  "title": "Vulnerability detection with fine-grained interpretations",
+  "facet": "T14-F0：vulnerability localization",
+  "tokens": 493
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出深度学习两阶段新方法，含检测与定位，摘要未显量化数值",
+  "n": 39,
+  "title": "Reentrancy Vulnerability Detection and Localization: A Deep Learning Based Two-phase Approach",
+  "facet": "T14-F10：vulnerability localization vulnerability localization slicing",
+  "tokens": 494
+ },
+ {
+  "judgement": "留",
+  "criterion": "③",
+  "reason": "提出新深度学习方法并含故障定位与量化评估，符合新方法与实证要求",
+  "n": 40,
+  "title": "DEAR: a novel deep learning-based approach for automated program repair",
+  "facet": "T14-F9：vulnerability localization patch program repair",
+  "tokens": 511
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要节选未给出数据集与可比数值，无法确认量化评估",
+  "n": 41,
+  "title": "CAPE - Context-Aware Prioritization Engine for Vulnerability Scoring and Management",
+  "facet": "T19-F0：vulnerability prioritization and risk scoring；T19-F12：vulnerability prioritization and risk scoring 优先级与风险评分",
+  "tokens": 507
+ },
+ {
+  "judgement": "删",
+  "criterion": "排除",
+  "reason": "主题为漏洞检测，与优先级排序子问题跑题",
+  "n": 42,
+  "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Models",
+  "facet": "T19-F2：vulnerability prioritization and risk scoring 图",
+  "tokens": 506
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要未明确给出公开数据集上的可比数值，量化评估存疑",
+  "n": 43,
+  "title": "Enhancing Vulnerability Prioritization: Data-Driven Exploit Predictions with Community-Driven Insights",
+  "facet": "T19-F5：vulnerability prioritization and risk scoring 基准与数据集",
+  "tokens": 490
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要未明确给出公开数据集上的可比量化数值",
+  "n": 44,
+  "title": "Can LLMs Classify CVEs? Investigating LLMs Capabilities in Computing CVSS Vectors",
+  "facet": "T19-F5：vulnerability prioritization and risk scoring 基准与数据集",
+  "tokens": 493
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "④",
+  "reason": "摘要节选未给出公开数据集上的可比数值，量化评估无法确认",
+  "n": 45,
+  "title": "PoCEvolve: Generating Proof-of-Concept Exploits from Security Patches with Vulnerability-Aware Prompt Evolution",
+  "facet": "T13-F0：vulnerability reproduction and proof of concept generation",
+  "tokens": 517
+ },
+ {
+  "judgement": "不确定",
+  "criterion": "①",
+  "reason": "摘要聚焦缺陷复现测试生成，非漏洞复现，主题是否契合存疑",
+  "n": 46,
+  "title": "Agentic Bug Reproduction for Effective Automated Program Repair at Google",
+  "facet": "T13-F0：vulnerability reproduction and proof of concept generation",
+  "tokens": 513
+ },
+ {
+  "judgement": "删",
+  "criterion": "排除",
+  "reason": "主题为漏洞检测，与复现及PoC生成子问题跑题",
+  "n": 47,
+  "title": "Evaluating Retrieval-Augmented Generation for LLM-Based Vulnerability Detection: An Empirical Study on Real-World Java Vulnerabilities",
+  "facet": "T13-F1：vulnerability reproduction and proof of concept generation retrieval augmented generation",
+  "tokens": 521
+ }
+]
