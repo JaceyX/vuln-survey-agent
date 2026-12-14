@@ -2,7 +2,7 @@
 
 日期：2026-12-08　语料 1117 篇 / 43887 片段　索引 `bge_small`（bge-small-en-v1.5 int8，384 维）
 
-> **这不是可以写进简历的 Recall。** `must_cite` 来自 `scripts/prefill_must.py` 的启发式推荐
+> **这不是可用于对外报告的 Recall。** `must_cite` 来自 `scripts/prefill_must.py` 的启发式推荐
 > （被引开方 + 有全文 + 标题命中路线），55 个 facet 每个 2 篇，未经人工确认。
 > 它的唯一用途是回答"现在这套系统大概什么水位、该往哪补"。正式指标要等人工冻结 `goldenset/`。
 

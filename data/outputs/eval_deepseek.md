@@ -45,7 +45,7 @@ MockLLM 分支会自己补这一节，真实模型分支的 prompt 里根本没�
 修法：把 `conflicts` 显式塞进 writer prompt，要求单列一节、并列呈现、不替它们下判断。
 5 facet 抽测（`eval_conf5_deepseek.md`）：degraded 从 5/5 降到 0/5；全量 v3：0/55。
 
-## 三、能写进简历的句子
+## 三、可对外陈述的句子
 
 > 接 DeepSeek 真实模型跑通五阶段链路（55 个 facet 全量），引用核验通过率 1.000（`chunk_id` 按整库校验，
 > 「不存在」与「不支持结论」分离），约一半引用落在本次 top-20 检索窗口内；
