@@ -79,7 +79,7 @@ A verifiable literature-survey agent for vulnerability research: five-role orche
 
 ```bash
 python scripts/demo_offline.py            # 合成语料 → demo 索引 → 检索对比 → 流水线 → 报告
-python -m unittest discover -s tests -q   # 32 个单测，约 3 秒
+python -m unittest discover -s tests -q   # 45 个单测，约 2 秒
 python -m app.server 8000                 # 浏览器演示 http://127.0.0.1:8000（SSE 逐阶段）
 python -m review_agent.mcp_server         # MCP stdio server，供 Cursor 等客户端挂载
 ```
@@ -104,6 +104,23 @@ python scripts/run_a2a.py --topic "LLM-based vulnerability detection"           
 
 评测集为空或全部还是 `draft` 时，`eval_goldenset.py` 会直接退出，不产出数字——不把 0 当指标。
 
+## 复现指标
+
+语料和索引都不入库（全文 235 MB、向量 43887×384），但仓库里带了 `data/outputs/snapshot_top20.json`
+（168 KB）：55 个 facet 的 query、`must_cite`、按名次排好的 top-20 `paper_id`，加上这 459 篇论文的
+标题 / 年份 / DOI，must 论文另附 400 字摘要——判标注的人不用下语料也能看。
+
+```bash
+python scripts/verify_snapshot.py     # 只用标准库，约 3 秒
+```
+
+输出与本页的 0.3909 / 0.5909 / 0.2932 逐位相同，同时校验三件事：逐 facet 存的数字与按名次重算一致
+（防手改）、`retrieved` 无重复 id（去重真的做了）、每条 `must` 都能在 `papers` 里查到（无悬空 id）。
+`tests/test_snapshot.py` 里有一个用例直接跑这份快照，CI 每次提交都验。
+
+重算不等于复跑。要重新产出快照（换语料、换模型、改查询措辞），先建库，再
+`python scripts/export_snapshot.py`。这是有意分层的：**让人能验证结果，又不要求人先下载 235 MB**。
+
 ## 目录
 
 ```
@@ -125,7 +142,7 @@ app/server.py                  SSE 演示（标准库，无 fastapi 也能跑）
 scripts/                       采集 / 建库 / 评测 / 消融 / 标注 / 一致性 / A2A 编排
 goldenset/                     T01–T20.json + _SPEC.md（冻结纪律）+ _SELECTION.md（挑选规则）
 tests/                         unittest，零网络
-data/outputs/                  全部评测报告与逐 facet 明细（本 README 引用的数字都在这里）
+data/outputs/                  全部评测报告 + 逐 facet 明细 + snapshot_top20.json（可复算快照）
 ```
 
 ## 设计取舍
@@ -180,6 +197,7 @@ data/outputs/                  全部评测报告与逐 facet 明细（本 READM
   **这仍不是双人标注**：第二标注员是模型，与首标注相关性偏高；另外 12 条不确定全部来自"500 字摘要里看不到量化数值"，属截断产物而非真分歧。
 - **引用准确率未测**。1.000 只证明"没编不存在的 chunk_id"，不证明"结论被原文支持"。0.499 的窗口内比例说明一半证据在本次 top-20 之外，抽检需分层。
 - **7 个 facet 召不回**。不是排序问题，是查询措辞与摘要表述对不上（例如问"数据集泄漏与基准有效性"，对题论文写的是"数据质量"）。修法是全 55 个统一重写查询规格并冻结第二版，不能只改失败的 7 个。
+- **只有检索指标能离线复算**。快照覆盖 Recall@k 与 MRR；引用通过率、消融里的模型行为（reviewer 是否触发、writer 约束的效果）要真模型 + 真语料，clone 的人只能读报告，不能重跑。
 - **Milvus 分支未验证**。接口与代码在，本机无依赖，从未实跑；能跑的是 LocalStore。
 - 本机 23 GB 内存、无独显（commit 常年 80/82 GB），torch 版 bge 必 OOM，改用 fastembed int8；43887 片段建库 2001 s，加载 3.6 s，单次混合检索 0.06 s。
 - 406 篇 ACM/Elsevier 论文非 OA、只有摘要，摘要级片段做不了引用准确率抽检。
