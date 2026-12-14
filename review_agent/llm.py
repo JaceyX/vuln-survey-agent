@@ -7,11 +7,15 @@ from __future__ import annotations
 
 import hashlib
 import json
+import random
 import re
+import time
 
 import requests
 
 import config
+
+_RETRY_STATUS = {408, 409, 425, 429, 500, 502, 503, 504}
 
 
 def is_online() -> bool:
@@ -29,6 +33,31 @@ def _mock_answer(prompt: str, context: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def _post_with_retry(url: str, headers: dict, payload: dict) -> requests.Response:
+    """限流和 5xx 一律退避重试：4 路并发跑 55 个 facet 时，429 本来就会零星出现，
+    早先一次 429 直接把整个 facet 判成失败，报告里看起来像"模型答不出来"。
+    退避时间 1.5s / 3s / 6s，加抖动避免四个线程同时回来再撞一次。"""
+    retries = max(1, config.LLM_RETRIES)
+    last: Exception | None = None
+    for attempt in range(retries):
+        try:
+            resp = requests.post(url, headers=headers, json=payload, timeout=config.LLM_TIMEOUT)
+        except requests.RequestException as exc:  # 连接超时/重置：可重试
+            last = exc
+        else:
+            if resp.status_code in _RETRY_STATUS:
+                last = requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
+            elif resp.status_code >= 400:
+                # 401/400 这类重试也没用，直接抛，别浪费三次配额
+                raise RuntimeError(f"LLM 返回 {resp.status_code}：{resp.text[:200]}")
+            else:
+                return resp
+        if attempt == retries - 1:
+            break
+        time.sleep(config.LLM_BACKOFF * (2 ** attempt) + random.uniform(0, 0.4))
+    raise RuntimeError(f"LLM 调用失败（重试 {retries} 次）：{last}") from last
+
+
 def chat(messages: list[dict], context: list[dict] | None = None, temperature: float = 0.2) -> dict:
     """返回 {text, tokens, model, mock}。tokens 为粗略估算，用于成本核算。"""
     context = context or []
@@ -37,13 +66,11 @@ def chat(messages: list[dict], context: list[dict] | None = None, temperature: f
         tokens = sum(len(m.get("content", "")) for m in messages) // 4
         return {"text": text, "tokens": tokens, "model": "mock", "mock": True}
 
-    resp = requests.post(
+    resp = _post_with_retry(
         config.LLM_BASE_URL.rstrip("/") + "/chat/completions",
-        headers={"Authorization": f"Bearer {config.LLM_API_KEY}", "Content-Type": "application/json"},
-        json={"model": config.LLM_MODEL, "messages": messages, "temperature": temperature},
-        timeout=config.LLM_TIMEOUT,
+        {"Authorization": f"Bearer {config.LLM_API_KEY}", "Content-Type": "application/json"},
+        {"model": config.LLM_MODEL, "messages": messages, "temperature": temperature},
     )
-    resp.raise_for_status()
     data = resp.json()
     text = data["choices"][0]["message"]["content"]
     usage = data.get("usage") or {}

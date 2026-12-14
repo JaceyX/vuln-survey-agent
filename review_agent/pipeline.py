@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import re
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
@@ -116,10 +117,35 @@ def read_one(query: str, retriever: Retriever, k: int = 6) -> dict:
     }
 
 
-def read_parallel(queries: list[str], retriever: Retriever, trace: Trace, workers: int = 4) -> list[dict]:
+_SEM: threading.BoundedSemaphore | None = None
+
+
+def _semaphore() -> threading.BoundedSemaphore:
+    global _SEM
+    if _SEM is None:
+        _SEM = threading.BoundedSemaphore(max(1, config.LLM_CONCURRENCY))
+    return _SEM
+
+
+def read_parallel(queries: list[str], retriever: Retriever, trace: Trace, workers: int | None = None) -> list[dict]:
+    """并行精读，但在 LLM 调用外挂一个信号量。
+
+    早先只限线程数（4），一跑 55 个 facet 就零星 429：线程数和 API 的并发配额不是一回事，
+    重试退避在 llm 层，并发上限必须在这一层。离线（MockLLM）不走网络，信号量只会让它变慢，
+    所以只在在线时生效。
+    """
     t0 = time.time()
+    workers = workers or max(1, config.LLM_CONCURRENCY)
+    gate = _semaphore() if llm.is_online() else None
+
+    def one(query: str) -> dict:
+        if gate is None:
+            return read_one(query, retriever)
+        with gate:
+            return read_one(query, retriever)
+
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        results = list(pool.map(lambda q: read_one(q, retriever), queries))
+        results = list(pool.map(one, queries))
     trace.add(
         "read", (time.time() - t0) * 1000,
         sum(r["tokens"] for r in results),
@@ -149,7 +175,12 @@ def synthesize(readings: list[dict], trace: Trace) -> dict:
                 polarity = "negative" if _NEG.search(text) else "positive" if _POS.search(text) else "neutral"
             claims.append({**claim, "polarity": polarity, "query": reading["query"]})
 
+    # 先把"问过的子问题"全部建好键，再往里填。早先只按 claim 反建 by_topic，
+    # 一个子问题如果一条 claim 都没捞到，它连名字都不会出现——审稿器算覆盖度时
+    # 只看得见有证据的那些，thin_coverage 里的"具体子问题"永远空，补检索等于没写。
     by_topic: dict[str, list[dict]] = {}
+    for reading in readings:
+        by_topic.setdefault(reading.get("query", ""), [])
     for claim in claims:
         by_topic.setdefault(claim["query"], []).append(claim)
 
@@ -164,16 +195,44 @@ def synthesize(readings: list[dict], trace: Trace) -> dict:
     return {"claims": claims, "by_topic": by_topic, "conflicts": conflicts, "papers": sorted({r for rd in readings for r in rd.get("papers", [])})}
 
 
+def _evidence_payload(claims: list[dict], budget: int | None = None) -> tuple[str, int]:
+    """按整条 claim 组装证据 JSON，返回（文本，被丢弃的条数）。
+
+    早先是 `json.dumps(claims)[:12000]`——那段 JSON 一旦被切断就是坏的，模型照样往下写，
+    而截断点之后的证据（常常是后几个子问题）等于不存在。现在只送 claim / evidence / query /
+    polarity 四个字段，能装多少装多少，装不下的整条丢弃并显式告诉模型，JSON 永远可解析。
+    """
+    budget = config.WRITE_EVIDENCE_CHARS if budget is None else budget
+    picked: list[dict] = []
+    size = 0
+    for claim in claims:
+        item = {
+            "claim": (claim.get("claim") or "")[:400],
+            "evidence": claim.get("evidence", ""),
+            "query": claim.get("query", ""),
+            "polarity": claim.get("polarity", ""),
+        }
+        piece = len(json.dumps(item, ensure_ascii=False)) + 1
+        if picked and size + piece > budget:
+            continue  # 装不下的整条丢弃，绝不把 JSON 从中间切断
+        picked.append(item)
+        size += piece
+    dropped = len(claims) - len(picked)
+    return json.dumps({"claims": picked}, ensure_ascii=False), dropped
+
+
 def write_review(topic: str, synthesis: dict, trace: Trace) -> dict:
     """按子问题组织章节；每条结论后强制挂引用。"""
     t0 = time.time()
+    evidence_text, dropped = _evidence_payload(synthesis["claims"])
     if llm.is_online():
         outline = "\n".join(f"- {t}" for t in synthesis["by_topic"])
         reply = llm.chat([
             {"role": "system", "content": "你是综述写作助手。每条结论后必须原样保留 [chunk_id] 引用，不得编造。"},
             {"role": "user", "content": (
                 f"主题：{topic}\n结构：\n{outline}\n证据：\n"
-                + json.dumps(synthesis["claims"], ensure_ascii=False)[:12000]
+                + evidence_text
+                + (f"\n（另有 {dropped} 条证据因篇幅未列出，不要凭印象补写。）" if dropped else "")
                 + "\n写 600–900 字中文综述，按子问题分节，保留引用标记。"
                 + "\n硬性要求：每个分节至少 2 处 [chunk_id] 引用，直接抄证据里的 id；"
                   "不允许出现没有任何引用的结论句；没有证据支撑的话不要写。"
@@ -199,8 +258,8 @@ def write_review(topic: str, synthesis: dict, trace: Trace) -> dict:
                 parts.append(f"- {item['topic']}：存在不一致结论，需按数据集与设定分别看待。")
         text, tokens = "\n".join(parts), 0
 
-    trace.add("write", (time.time() - t0) * 1000, tokens, f"{len(text)} chars")
-    return {"draft": text, "tokens": tokens}
+    trace.add("write", (time.time() - t0) * 1000, tokens, f"{len(text)} chars, evidence {len(evidence_text)} chars, dropped {dropped}")
+    return {"draft": text, "tokens": tokens, "dropped_evidence": dropped}
 
 
 def review(draft: str, synthesis: dict, trace: Trace, valid_chunk_ids: set[str] | None = None) -> dict:
@@ -256,23 +315,50 @@ def review(draft: str, synthesis: dict, trace: Trace, valid_chunk_ids: set[str] 
     }
 
 
+_SENTINEL_PREFIX = "全部子问题"
+
+
+def supplement_queries(thin_detail: list[str], known: set[str]) -> list[str]:
+    """把"证据太薄"的子问题变成补检索查询，最多两条且必须是真子问题。
+
+    早先直接 `q + " (survey)"`，两个坑：`thin_detail` 里有一条是哨兵文案
+    "全部子问题（总证据 <4 条）"，拿它当查询去检索只会捞回噪声；
+    补进来的名字又混进 `queries`，下一轮把旧查询整批重跑。
+    """
+    out = []
+    for name in thin_detail:
+        if not name or name.startswith(_SENTINEL_PREFIX) or name + " (survey)" in known:
+            continue
+        out.append(f"{name} (survey)")
+        if len(out) == 2:
+            break
+    return out
+
+
 def run(topic: str, retriever: Retriever, k_per_query: int = 6) -> dict:
     """跑完整条链路，最多两轮审稿回环（第三轮降级并标记证据不足）。"""
     trace = Trace()
     queries = plan_queries(topic, trace)
 
     draft, review_result, rounds = "", {}, 0
+    readings: list[dict] = []
+    extra: list[str] = []
     for rounds in range(1, 3):
-        readings = read_parallel(queries, retriever, trace)
+        todo = [q for q in queries + extra if q not in {r["query"] for r in readings}]
+        if todo:
+            readings += read_parallel(todo, retriever, trace)
         synthesis = synthesize(readings, trace)
         draft = write_review(topic, synthesis, trace)["draft"]
         review_result = review(draft, synthesis, trace, retriever.all_chunk_ids)
         if not review_result["issues"]:
             break
-        # 有缺口：把"覆盖不足"的子问题补进检索，再来一轮
+        # 有缺口：只补"覆盖不足"的那一两个子问题，且只读新查询。
+        # 早先是把补的名字拼进 queries 再整批重跑，第二轮成本翻倍、旧证据原样重算一遍。
+        # 最后一轮不再排新查询：排了也读不到，只会让 supplemented 里出现没跑过的名字。
         thin = [i for i in review_result["issues"] if i["type"] == "thin_coverage"]
-        if thin:
-            queries = queries + [q + " (survey)" for q in thin[0]["detail"]][:2]
+        if thin and rounds < 2:
+            known = set(queries + extra)
+            extra += [q for q in supplement_queries(thin[0]["detail"], known) if q not in known]
 
     degraded = bool(review_result.get("issues"))
     if degraded:
@@ -281,7 +367,9 @@ def run(topic: str, retriever: Retriever, k_per_query: int = 6) -> dict:
     return {
         "topic": topic,
         "draft": draft,
-        "queries": queries,
+        "queries": queries + extra,
+        "planned": queries,
+        "supplemented": extra,
         "synthesis": synthesis,
         "review": review_result,
         "rounds": rounds,

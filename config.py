@@ -32,6 +32,12 @@ LLM_BASE_URL = os.getenv("RA_LLM_BASE_URL", "")
 LLM_API_KEY = os.getenv("RA_LLM_API_KEY", "")
 LLM_MODEL = os.getenv("RA_LLM_MODEL", "")
 LLM_TIMEOUT = int(os.getenv("RA_LLM_TIMEOUT", "120"))
+# 并发与重试：4 路并发直接打满限流时全是 429，退避比加线程有用
+LLM_CONCURRENCY = int(os.getenv("RA_LLM_CONCURRENCY", "4"))
+LLM_RETRIES = int(os.getenv("RA_LLM_RETRIES", "3"))
+LLM_BACKOFF = float(os.getenv("RA_LLM_BACKOFF", "1.5"))
+# 送进 writer 的证据预算（字符）。按整条 claim 累加，绝不把 JSON 从中间切断
+WRITE_EVIDENCE_CHARS = int(os.getenv("RA_WRITE_EVIDENCE_CHARS", "24000"))
 
 # 语料规模目标（写进报告，不参与计算）
 TARGET_PAPERS = int(os.getenv("RA_TARGET_PAPERS", "300"))

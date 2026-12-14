@@ -69,9 +69,10 @@ class Retriever:
         if not self.records:
             raise RuntimeError("本地索引为空；Milvus 模式请改用 dense_only=True 或先导出 records")
         # 轻量 BM25F：正文 BM25 + 标题整串命中的硬加成。
-        # 只把标题重复几遍（原做法）没用：正文 300+ token 里同一术语出现十几次，
-        # 标题里出现 3 次仍然被压下去。改成"查询词全部出现在标题里"给 idf 加成，
-        # vul-rag 这种标题完全匹配的论文才能进 top20。
+        # 加成只加在"查询词全部出现在标题里"的那些片段上，量级无关紧要、加不加很要紧：
+        # 6 / 10 / 14 三档一位小数不差，但**关掉**会让 T01-F0 从 0.5 掉到 0.0
+        # （全卷 @20 掉 0.0091）——那个 facet 唯独靠这条机制把标题全命中的 must 抬进 top20。
+        # 所以保留默认开启，参数只用于消融复现。
         self.title_tokens = [set(tokenize(r.get("title", ""))) for r in self.records]
         self.bm25 = BM25([tokenize(r["text"]) for r in self.records])
         self.title_index: dict[str, set[int]] = {}
@@ -127,7 +128,6 @@ class Retriever:
             docs.append(f"{title} {abstract}")
             by_id[pid] = p or {"paper_id": pid, "title": title}
         return ids, docs, by_id
-        self.reranker = reranker
 
     # ---- 单路 ----
     def dense(self, query: str, k: int | None = None) -> list[dict]:
