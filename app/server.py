@@ -59,13 +59,58 @@ function go(){
 class Handler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
 
+    # 鉴权 + 配额：这个服务会烧模型配额，默认只监听本机还不够——一旦被反代出去，
+    # 谁都能打。设了 RA_DEMO_TOKEN 就必须带 token，并且按 IP 限速；
+    # 两个都留空时行为跟以前一致（本地演示），但 /health 会报出来，不假装安全。
+    _hits: dict[str, list[float]] = {}
+    _hits_lock = threading.Lock()
+
     def log_message(self, fmt, *args):  # 安静点
         pass
 
+    def _client(self) -> str:
+        return self.client_address[0]
+
+    def _allowed(self) -> tuple[bool, str]:
+        if config.DEMO_TOKEN:
+            from urllib.parse import parse_qs, urlparse
+
+            given = parse_qs(urlparse(self.path).query).get("token", [""])[0] or self.headers.get("X-Demo-Token", "")
+            if given != config.DEMO_TOKEN:
+                return False, "token required"
+        limit = config.DEMO_RATE_PER_MIN
+        if limit <= 0:
+            return True, ""
+        now = time.time()
+        with self._hits_lock:
+            bucket = [t for t in self._hits.get(self._client(), []) if now - t < 60]
+            if len(bucket) >= limit:
+                self._hits[self._client()] = bucket
+                return False, f"rate limit {limit}/min"
+            bucket.append(now)
+            self._hits[self._client()] = bucket
+        return True, ""
+
+    def _deny(self, reason: str, code: int = 401) -> None:
+        body = json.dumps({"ok": False, "error": reason}, ensure_ascii=False).encode("utf-8")
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
     def do_GET(self):  # noqa: N802
         if self.path.startswith("/health"):
-            return self._json({"ok": True, "chunks": len(get_retriever().records)})
+            return self._json({
+                "ok": True,
+                "chunks": len(get_retriever().records),
+                "auth_required": bool(config.DEMO_TOKEN),
+                "rate_per_min": config.DEMO_RATE_PER_MIN,
+            })
         if self.path.startswith("/api/review"):
+            ok, reason = self._allowed()
+            if not ok:
+                return self._deny(reason, 401 if "token" in reason else 429)
             topic = "vulnerability detection"
             if "?" in self.path:
                 from urllib.parse import parse_qs, unquote, urlparse

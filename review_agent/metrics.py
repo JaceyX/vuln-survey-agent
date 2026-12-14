@@ -3,6 +3,7 @@
 指标：
 - recall_at_k      关键论文召回率（按主题平均）
 - mrr              平均倒数排名，衡量"关键论文排多前"
+- must_coverage    成品级：最终文章里覆盖了几成 must（与 recall@k 差三道环节）
 - citation_stats   引用存在性通过率（只判 chunk_id 在不在库里）
 - grounded_rate    引用落没落在本次提供给模型的那批 chunk 里
 - coverage         覆盖度：每个子问题的 claim 数
@@ -78,6 +79,27 @@ def grounded_rate(draft: str, provided_chunk_ids: set[str]) -> float | None:
     return round(hits / len(cited), 4)
 
 
+def paper_id_of(chunk_id: str) -> str:
+    """chunk_id = paper_id#section#i —— 取回论文 id，用于"论文级"统计。"""
+    return chunk_id.split("#", 1)[0]
+
+
+def must_coverage(draft: str, must_cite: list[str]) -> float | None:
+    """最终文章里覆盖了几成"必须引用"的论文——成品级指标，不是检索级。
+
+    `recall_at_k` 问的是"检索 top-k 里有没有"，这里问的是"写进正文了没有"：
+    两者中间还隔着 reader 抽 claim、synthesizer 合并、writer 落笔三道可能丢论文的环节。
+    一条引用都没有时返回 None：没写不等于全没覆盖，跟 citation_stats 保持一致。
+    """
+    if not must_cite:
+        return None
+    cited = {paper_id_of(c) for c in CITE_RE.findall(draft)}
+    if not cited:
+        return None
+    hit = sum(1 for pid in must_cite if pid in cited)
+    return round(hit / len(must_cite), 4)
+
+
 def evaluate_topic(topic: dict, retrieved_ids: list[str], draft: str, valid_chunk_ids: set[str]) -> dict:
     ids = dedupe_ids(retrieved_ids)
     return {
@@ -86,6 +108,7 @@ def evaluate_topic(topic: dict, retrieved_ids: list[str], draft: str, valid_chun
         "recall@20": recall_at_k(ids, topic.get("must_cite", []), 20),
         "mrr": mrr(ids, topic.get("must_cite", [])),
         "citations": citation_stats(draft, valid_chunk_ids),
+        "must_coverage": must_coverage(draft, topic.get("must_cite", [])),
         "must_cite": len(topic.get("must_cite", [])),
     }
 
@@ -95,6 +118,7 @@ def aggregate(rows: list[dict]) -> dict:
         return {}
     n = len(rows)
     with_cites = [r for r in rows if r["citations"]["total"] and r["citations"]["pass_rate"] is not None]
+    covered = [r["must_coverage"] for r in rows if r.get("must_coverage") is not None]
     return {
         "topics": n,
         "recall@10": round(sum(r["recall@10"] for r in rows) / n, 4),
@@ -105,6 +129,7 @@ def aggregate(rows: list[dict]) -> dict:
             round(sum(r["citations"]["pass_rate"] for r in with_cites) / len(with_cites), 4)
             if with_cites else None
         ),
+        "must_coverage": round(sum(covered) / len(covered), 4) if covered else None,
         "topics_with_citations": len(with_cites),
     }
 

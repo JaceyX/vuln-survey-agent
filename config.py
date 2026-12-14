@@ -38,6 +38,15 @@ LLM_RETRIES = int(os.getenv("RA_LLM_RETRIES", "3"))
 LLM_BACKOFF = float(os.getenv("RA_LLM_BACKOFF", "1.5"))
 # 送进 writer 的证据预算（字符）。按整条 claim 累加，绝不把 JSON 从中间切断
 WRITE_EVIDENCE_CHARS = int(os.getenv("RA_WRITE_EVIDENCE_CHARS", "24000"))
+# 成本台账用的单价（元 / 百万 token）。默认值是 2026-12 的公开价量级，
+# 只用来给"一个主题多少钱"一个数量级；换模型/调价就改这两个环境变量，不改代码。
+LLM_PRICE_IN = float(os.getenv("RA_LLM_PRICE_IN", "2.0"))
+LLM_PRICE_OUT = float(os.getenv("RA_LLM_PRICE_OUT", "8.0"))
+
+# 演示服务的闸门：设了 token 就必须带（?token= 或 X-Demo-Token），并把每 IP 每分钟限到 N 次。
+# 默认留空 = 本机演示原样；/health 会如实报出当前是否开着闸，不假装安全。
+DEMO_TOKEN = os.getenv("RA_DEMO_TOKEN", "")
+DEMO_RATE_PER_MIN = int(os.getenv("RA_DEMO_RATE_PER_MIN", "0"))
 
 # 语料规模目标（写进报告，不参与计算）
 TARGET_PAPERS = int(os.getenv("RA_TARGET_PAPERS", "300"))

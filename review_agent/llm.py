@@ -9,6 +9,7 @@ import hashlib
 import json
 import random
 import re
+import threading
 import time
 
 import requests
@@ -16,6 +17,30 @@ import requests
 import config
 
 _RETRY_STATUS = {408, 409, 425, 429, 500, 502, 503, 504}
+
+# 用量台账：并发 reader 共用一个进程，所以必须带锁；按"一轮 run"为单位 reset/snapshot，
+# 这样"一个主题花多少 token、多少钱"是实测值而不是估的字符数。
+_LOCK = threading.Lock()
+_USAGE = {"calls": 0, "prompt_tokens": 0, "completion_tokens": 0}
+
+
+def usage_reset() -> None:
+    with _LOCK:
+        _USAGE.update({"calls": 0, "prompt_tokens": 0, "completion_tokens": 0})
+
+
+def usage() -> dict:
+    with _LOCK:
+        snap = dict(_USAGE)
+    snap["total_tokens"] = snap["prompt_tokens"] + snap["completion_tokens"]
+    return snap
+
+
+def _record(prompt_tokens: int, completion_tokens: int) -> None:
+    with _LOCK:
+        _USAGE["calls"] += 1
+        _USAGE["prompt_tokens"] += prompt_tokens
+        _USAGE["completion_tokens"] += completion_tokens
 
 
 def is_online() -> bool:
@@ -73,10 +98,15 @@ def chat(messages: list[dict], context: list[dict] | None = None, temperature: f
     )
     data = resp.json()
     text = data["choices"][0]["message"]["content"]
-    usage = data.get("usage") or {}
+    usage_obj = data.get("usage") or {}
+    prompt_tokens = int(usage_obj.get("prompt_tokens") or 0)
+    completion_tokens = int(usage_obj.get("completion_tokens") or 0)
+    _record(prompt_tokens, completion_tokens)
     return {
         "text": text,
-        "tokens": int(usage.get("total_tokens") or (len(text) // 4)),
+        "tokens": int(usage_obj.get("total_tokens") or (len(text) // 4)),
+        "prompt_tokens": prompt_tokens,
+        "completion_tokens": completion_tokens,
         "model": config.LLM_MODEL,
         "mock": False,
     }

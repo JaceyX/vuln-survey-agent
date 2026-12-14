@@ -71,6 +71,19 @@ v1 的查询是"子问题名直接当检索式"，描述的是综述要讨论什
 
 三处必须一起说的口径：检索增益的一半以上来自"把 20 个位置分给 20 篇论文"而不是模型；融合层的开关与深度是在这 55 个 facet 上选的，属同卷调参，真实增益按 +0.03~+0.06 说更稳；**标注只有一人完成，没有第二标注员一致性（IAA）**。完整报告见 [`data/outputs/eval.md`](data/outputs/eval.md)。
 
+**成品级覆盖率：检索到了 ≠ 写进去了**（`scripts/eval_goldenset.py`，10 个 facet 抽样）
+
+早先所有指标都停在检索层，`recall@20` 回答的是"该引的论文在不在候选里"，不回答"有没有写进文章"。中间隔着 reader 抽 claim、synthesizer 合并、writer 落笔三道，每一道都可能把论文丢掉。补上 `must_coverage`（按 `chunk_id` 还原到论文、再看正文引没引）后，同一批 10 个 facet（故意含 4 个零召回）上：`recall@20` **0.30**、成品覆盖 **0.25**。
+
+两个方向的偏差都出现了，比均值更能说明问题：
+
+- **T13/F1**：检索把 2 篇 must 全排进 top-20（`recall@20` 1.0），正文一篇都没引（覆盖 **0.0**）——检索全中，成品全丢。
+- **T03/F0**：`recall@20` 只有 0.5，成品覆盖 **1.0**——reader 自己往下捞到的证据超出了 top-20，反而把另一篇引上了。
+
+所以两个数谁高谁低不固定，唯一确定的是它们不是同一个指标。成本也一并记了（实测 usage，不按字符估）：**9.6k token / facet、约 ¥0.034 / facet**（输入 2 元/M、输出 8 元/M 的估计价），跑完 55 个 facet 的模型花销在 2 元以内。
+
+> 55 个 facet 的全量数字还没跑完：DeepSeek 账户余额在开跑时就不够了（HTTP 402），只留下这 10 个。评测脚本现在支持逐 facet 落盘（`--checkpoint` + `--resume`），充值后可以直接续，不用从头再花一遍钱。
+
 ## 架构
 
 ```
@@ -99,7 +112,7 @@ v1 的查询是"子问题名直接当检索式"，描述的是综述要讨论什
 
 ```bash
 python scripts/demo_offline.py            # 合成语料 → demo 索引 → 检索对比 → 流水线 → 报告
-python -m unittest discover -s tests -q   # 69 个单测，约 3 秒
+python -m unittest discover -s tests -q   # 81 个单测，约 3 秒
 python -m app.server 8000                 # 浏览器演示 http://127.0.0.1:8000（SSE 逐阶段）
 python -m review_agent.mcp_server         # MCP stdio server，供 Cursor 等客户端挂载
 ```
@@ -118,9 +131,13 @@ python scripts/corpus_report.py           # 语料体检，覆盖不够会打 �
 
 python scripts/eval_goldenset.py --topics goldenset --mode hybrid --chunk-pool 2000 --out data/outputs/eval.md
 python scripts/eval_goldenset.py --topics goldenset --no-pipeline --no-paper-fuse    # 复现旧基线
+python scripts/eval_goldenset.py --topics goldenset --checkpoint data/outputs/eval.jsonl --resume  # 断了续跑
 python scripts/ablation.py --mode collapse                                            # 17 秒
+python scripts/review_injection.py                                                    # 审稿门槛注入实验
 python scripts/run_a2a.py --topic "LLM-based vulnerability detection"                 # 五服务端到端
 ```
+
+`--checkpoint` 是逐 facet 追加写：模型余额耗尽、Ctrl-C、断网都只损失当前这一条，已跑完的钱不会白花。
 
 评测集为空或全部还是 `draft` 时，`eval_goldenset.py` 会直接退出，不产出数字——不把 0 当指标。
 
@@ -163,6 +180,7 @@ scripts/                       采集 / 建库 / 评测 / 消融 / 标注 / 一�
 goldenset/                     T01–T20.json + _SPEC.md（冻结纪律）+ _SELECTION.md（挑选规则）
 tests/                         unittest，零网络
 data/outputs/                  全部评测报告 + 逐 facet 明细 + snapshot_top20.json（可复算快照）
+LICENSE                        MIT
 ```
 
 ## 设计取舍
@@ -191,7 +209,7 @@ data/outputs/                  全部评测报告 + 逐 facet 明细 + snapshot_
 
 ## 实验记录
 
-15 组实验，包括没成的。逐条明细在 `data/outputs/` 下同名报告里。
+17 组实验，包括没成的。逐条明细在 `data/outputs/` 下同名报告里。
 
 | # | 改动 | 结果 | 一句话 |
 |---|---|---|---|
@@ -210,6 +228,8 @@ data/outputs/                  全部评测报告 + 逐 facet 明细 + snapshot_
 | 13 | 第二轮只补读新增子问题 | 10 facet 复审仍 0 触发；盲补查询原来一条都没发出过 | `by_topic` 只收有证据的子问题，`thin_coverage` 里永远没有具体子问题名，补检索是死代码 |
 | 14 | 查询式重写（55 条，v2 冻结） | @20 +0.009、@10 +0.073、MRR +0.153，7 升 6 降 | 改写让对的排更前，没让更多对的进来 |
 | 15 | 两版措辞 RRF 融合（不选版本） | @20 0.609、@10 0.473、MRR −0.027 | 只拿到作弊上界（0.655）的 17%，50/55 个 facet 等于 v2 单路 |
+| 16 | 审稿器注入 5 类错误草稿 | 5/5 全部点名，干净稿 0 误报 | "零触发"是守卫沉默，不是守卫失灵 |
+| 17 | 补成品级 must 覆盖率（10 facet） | 检索 0.30 → 成品 0.25；T13/F1 检索 1.0 而覆盖 0.0 | 检索指标测的不是成品，两个数必须分开报 |
 
 三个值得展开的：
 
@@ -226,12 +246,13 @@ data/outputs/                  全部评测报告 + 逐 facet 明细 + snapshot_
   **这仍不是双人标注**：第二标注员是模型，与首标注相关性偏高；另外 12 条不确定全部来自"500 字摘要里看不到量化数值"，属截断产物而非真分歧。
 - **引用准确率只能说到 0.73，且判定者仍是模型**。100 条分层抽检（严格判据要求逐字摘原句）支撑率 0.73、partial 0.27、unsupported 0，负对照 0/50。三个限度必须一起讲：判定者与 writer 同族、只喂 1200 字符片段、只覆盖 8 个 facet；partial 那 27% 里多数是"原文只支持结论的一部分"。见 `data/outputs/cite_audit_strict.md`。
 - **仍有 9 个 facet 一个 must 都召不回**（v1 是 12 个）。不是排序问题，是"问的概念"和"摘要写的对象"对不上：问数据集泄漏，摘要写数据质量。重写查询式救回 3 个、又踩坏 2 个，净效果 @20 只有 +0.009；把两版措辞融合也只拿到上界收益的 17%。**问法这条路的余量已经量过了**：逐 facet 作弊上界 0.655，融合 0.609。再往下得动检索单元（全文级）或按子问题类型分流。
-- **只有检索指标能离线复算**。快照覆盖 Recall@k 与 MRR；引用通过率、消融里的模型行为（reviewer 是否触发、writer 约束的效果）要真模型 + 真语料，clone 的人只能读报告，不能重跑。
+- **只有检索指标能离线复算**。快照覆盖 Recall@k 与 MRR；引用通过率、成品级 must 覆盖率、成本台账、消融里的模型行为（reviewer 是否触发、writer 约束的效果）都要真模型 + 真语料，clone 的人只能读报告，不能重跑。
+- **成品级覆盖率目前只有 10 个 facet**。补这个指标时 DeepSeek 余额不够（402），55 个 facet 的全量没跑完，README 里那个 0.25 来自 10 个抽查 facet（含 4 个零召回），不是全量均值；脚本已支持 `--checkpoint/--resume`，充值后能续跑补齐。
 - **Milvus 分支跑通了，但只验证了数据通路**。43887 × 384 灌进 milvus-lite，与 LocalStore 在 10 个 facet 上对拍：top-20 重合率 1.0、分数逐位相同，说明字段、metric、批量插入都没问题；也说明 milvus-lite 下 HNSW 没体现近似行为（或恰好全召回）。**近似检索在真实规模下的表现仍未验证**，那要连真 Milvus 服务。见 `data/outputs/milvus_smoke.md`。
 - 本机 23 GB 内存、无独显（commit 常年 80/82 GB），torch 版 bge 必 OOM，改用 fastembed int8；43887 片段建库 2001 s，加载 3.6 s，单次混合检索 0.06 s。
 - 406 篇 ACM/Elsevier 论文非 OA、只有摘要，摘要级片段做不了引用准确率抽检。
-- 单机单进程，无鉴权无配额；`app/server.py` 是演示用，不要直接暴露公网。
+- 单机单进程，无队列；`app/server.py` 是演示用。已加两道闸：设 `RA_DEMO_TOKEN` 就要求 `?token=` 或 `X-Demo-Token`，`RA_DEMO_RATE_PER_MIN` 按 IP 限速，`/health` 会如实报出闸门状态（默认两者都空，只在本机演示）。真要上公网仍需 FastAPI + 队列 + 会话隔离。
 
 ## 许可
 
-仅用于个人研究与作品展示；语料版权归原作者，`data/raw` 与索引不入库。
+MIT（见 [LICENSE](LICENSE)）。语料版权归原作者，`data/raw` 与索引不入库；`data/outputs/` 里的快照只带标题、年份、DOI 与短摘要节选，用于复核。
