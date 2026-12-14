@@ -80,8 +80,10 @@ Cohen's κ = **0.000，但不可解释**：第一标注员 47 条全标「留」
 | 原因 | 条数 | 说明 |
 |---|---|---|
 | ④ 量化评估看不到 | 12 | 全部判「不确定」，理由都是“摘要节选未给出数据集或可比数值”。这是 500 字截断的产物，不是真分歧——摘要里本来就不一定写数字 |
-| 疑似子问题错配 | 2 | #42 VulKiller（Java Web 漏洞检测 + CPG）被放进 T19-F2 优先级排序；#47 RAG for LLM-based **detection** 被放进 T13-F1 **复现/PoC 生成**。看标题就不对题 |
-| 违反自定 rubric | 1 | #33《LLM-Powered Smart Contract Vulnerability Detection: New Perspectives》是观点/展望类，而判据 ③ 明写“纯 survey、纯观点文不算” |
-| 边缘但可辩护 | 1 | #4 SWE-Fuzz（coding agent 当 fuzzer）放进 T08-F0“仓库级 issue 解决”：同属 agent 在真实仓库上干活，但不是 issue resolution，属能力证据而非任务对齐 |
+| 确认子问题错配 | 2 | #42 VulKiller（Java Web 漏洞检测 + CPG）确在 T19-F2 的 must 里，而该 facet 问的是优先级排序与风险评分；#47 RAG for LLM-based **detection** 确在 T13-F1 的 must 里，该 facet 问的是**复现 / PoC 生成**。两条都是被查询里的修饰语（“图”“retrieval augmented generation”）拉进来的，头词不对 |
+| 违反自定 rubric | 1 | #33《LLM-Powered Smart Contract Vulnerability Detection: New Perspectives》确在 T15-F0 的 must 里，但属观点/展望类，而判据 ③ 明写“纯 survey、纯观点文不算” |
+| 待核 | 1 | #4 SWE-Fuzz 标的是 T08-F0，但该 facet 的两条 must 里没有它——说明边界集这张表的 `facet` 列对个别行只记了主题的首个子问题。论文归属查证不了，这条不算分歧 |
+
+顺带暴露一个表本身的缺陷：`facet` 列是生成时按主题首个子问题填的，不是真实归属，用它做统计会错。要修就在生成脚本里改成按 must 反查 facet。
 
 **这批要动吗？现在不动。** 冻结集一改，55 个 facet 的 must 计数、`0.591` 与全部消融都得重跑，而且改 2–4 条会让指标变动落在单 facet 抖动（≈0.05）之内、解释不了。正确做法是记进 `goldenset/LABEL_AUDIT.md` 的待议队列，等第二版查询规格一起冻结。这条本身也是结论：**边界样本的争议集中在“子问题边界”而不是“论文质量”**，而子问题边界恰恰是模型判据最弱的一环（它只看得到 facet 名）。
