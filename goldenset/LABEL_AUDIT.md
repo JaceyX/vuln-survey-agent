@@ -85,3 +85,23 @@
 | v3：prefill 加主题门禁（已进代码） | 18/18 可疑项原样保留 | 摘要里出现一个主题词就放行，挡不住"高被引蹭词" |
 
 结论：**这类判断只能人做**，所以这份清单是给人看的，不是给脚本看的。
+
+## 待议队列（2026-12-14，模型复核提出，未改动冻结集）
+
+来源：`data/outputs/llm_ias.md`。把 47 条边界样本（110 条里"语料内被引入度"最低的一批）
+交给 DeepSeek 独立盲评，结果 31 留 / 4 删 / 12 不确定，原始一致率 0.660。判删的 4 条里
+3 条经查证成立，1 条是表格归属错误。**都没动冻结集**——一改就要重跑 55 个 facet 的全部指标，
+而 2–3 条的变动会落在单 facet 抖动（≈0.05）之内，解释不了。
+
+| # | 论文 | 所在 facet | 问题 | 建议 |
+|---|---|---|---|---|
+| 42 | VulKiller: Java Web Vulnerability Detection with Code Property Graph | T19-F2（优先级排序与风险评分） | 子问题错配：被 query 里的"图"拉进来，头词是检测不是排序 | 换成本主题里讲优先级/评分的那篇，或把该条降为 evidence |
+| 47 | RAG for LLM-based Vulnerability Detection | T13-F1（复现 / PoC 生成） | 子问题错配：被 "retrieval augmented generation" 拉进来，问的是检测不是复现 | 同上 |
+| 33 | LLM-Powered Smart Contract Vulnerability Detection: New Perspectives | T15-F0 | 违反自定判据 ③：属观点/展望类，而规则写明"纯 survey、纯观点文不算" | 删，或改判据并在 `_SELECTION.md` 写明例外 |
+| 4 | SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers | 标 T08-F0 | 表格归属错误：该 facet 的 must 里没有它，边界集 `facet` 列只记了主题首个子问题 | 不是标注分歧，修表格即可 |
+
+三条经查证成立的问题都指向同一件事：**争议集中在"子问题边界"，不在"论文质量"**。
+这也解释了为什么模型判据在这一环最弱——它只看得到 facet 名，看不到该 facet 在综述里承担什么。
+
+处理时机：与 `goldenset_v2` 的 must 适配核对一起做，一次改完只重跑一遍指标。
+

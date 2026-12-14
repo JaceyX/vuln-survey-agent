@@ -1,0 +1,847 @@
+{
+ "summary": {
+  "facets": 55,
+  "base": {
+   "recall@10": 0.3909,
+   "recall@20": 0.5909,
+   "mrr": 0.2932,
+   "zero": 12
+  },
+  "rerank": {
+   "recall@10": 0.4455,
+   "recall@20": 0.6091,
+   "mrr": 0.3315,
+   "zero": 10
+  },
+  "lifted": 7,
+  "dropped": 4,
+  "seconds": 694.8
+ },
+ "rows": [
+  {
+   "facet": "T01-F0",
+   "must": [
+    "doi:10.1145/3797277",
+    "doi:10.1109/access.2025.3546700"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.5,
+   "base_mrr": 0.0625,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.0588,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T01-F2",
+   "must": [
+    "doi:10.48550/arxiv.2507.16585",
+    "doi:10.1145/3524842.3527949"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.5,
+   "base_mrr": 0.0588,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.1667,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T02-F0",
+   "must": [
+    "doi:10.1145/3607199.3607242",
+    "doi:10.48550/arxiv.2502.06215"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.25,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.0833,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T02-F5",
+   "must": [
+    "doi:10.1145/3607199.3607242",
+    "doi:10.1109/icse48619.2023.00022"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T03-F0",
+   "must": [
+    "doi:10.1145/3524842.3527949",
+    "doi:10.1145/3510454.3516865"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.5,
+   "base_mrr": 0.0833,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.0588,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T03-F2",
+   "must": [
+    "doi:10.1145/3510454.3516865",
+    "doi:10.1016/j.infsof.2021.106576"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.5,
+   "base_mrr": 0.0625,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.0833,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T04-F0",
+   "must": [
+    "doi:10.14722/ndss.2023.24415",
+    "doi:10.1145/3585386"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.5,
+   "base_mrr": 0.0833,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.0625,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T04-F6",
+   "must": [
+    "doi:10.14722/ndss.2023.24415",
+    "doi:10.48550/arxiv.2505.22010"
+   ],
+   "base@10": 0.0,
+   "base@20": 1.0,
+   "base_mrr": 0.0833,
+   "rerank@10": 0.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.0667,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T05-F0",
+   "must": [
+    "doi:10.1109/tse.2023.3329667",
+    "doi:10.1145/3611643.3613078"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.25,
+   "lifted": true,
+   "dropped": false
+  },
+  {
+   "facet": "T05-F7",
+   "must": [
+    "doi:10.1145/3510003.3510153",
+    "doi:10.1145/3597503.3623321"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 0.3333,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": true
+  },
+  {
+   "facet": "T05-F5",
+   "must": [
+    "doi:10.1109/icse-seip52600.2021.00020",
+    "doi:10.1007/978-3-031-98208-8_15"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.2,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 1.0,
+   "lifted": true,
+   "dropped": false
+  },
+  {
+   "facet": "T06-F0",
+   "must": [
+    "doi:10.1109/icse48619.2023.00129",
+    "doi:10.1145/3631974"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.1667,
+   "lifted": true,
+   "dropped": false
+  },
+  {
+   "facet": "T06-F9",
+   "must": [
+    "doi:10.1145/3540250.3549101",
+    "doi:10.1145/3611643.3616271"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T06-F3",
+   "must": [
+    "doi:10.1109/ase56229.2023.00181",
+    "doi:10.1145/3540250.3549101"
+   ],
+   "base@10": 0.5,
+   "base@20": 1.0,
+   "base_mrr": 1.0,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.125,
+   "lifted": false,
+   "dropped": true
+  },
+  {
+   "facet": "T07-F0",
+   "must": [
+    "doi:10.1109/tse.2023.3255177",
+    "doi:10.1145/3505247"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.1667,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.125,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T07-F9",
+   "must": [
+    "doi:10.1145/3511096",
+    "doi:10.1145/3551349.3556914"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.1429,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.3333,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T07-F3",
+   "must": [
+    "doi:10.1109/tse.2024.3354969",
+    "doi:10.48550/arxiv.2303.00202"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.2,
+   "rerank@10": 0.5,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.25,
+   "lifted": true,
+   "dropped": false
+  },
+  {
+   "facet": "T08-F0",
+   "must": [
+    "arxiv:2612.04546",
+    "arxiv:2612.11350"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T08-F4",
+   "must": [
+    "arxiv:2510.02389",
+    "arxiv:2610.23109"
+   ],
+   "base@10": 0.5,
+   "base@20": 1.0,
+   "base_mrr": 0.1667,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.0833,
+   "lifted": false,
+   "dropped": true
+  },
+  {
+   "facet": "T08-F9",
+   "must": [
+    "doi:10.1145/3691620.3695537",
+    "doi:10.1109/icst69053.2026.00041"
+   ],
+   "base@10": 0.0,
+   "base@20": 1.0,
+   "base_mrr": 0.0769,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": true
+  },
+  {
+   "facet": "T08-F2",
+   "must": [
+    "openalex:W7197134613",
+    "arxiv:2612.04546"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 1.0,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T09-F0",
+   "must": [
+    "arxiv:2406.04517",
+    "arxiv:2208.14530"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.3333,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T09-F8",
+   "must": [
+    "arxiv:2406.04517",
+    "arxiv:2402.12222"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 0.5,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T09-F3",
+   "must": [
+    "arxiv:2312.17677",
+    "arxiv:2505.03425"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.5,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T10-F0",
+   "must": [
+    "arxiv:2208.14530",
+    "arxiv:2303.14895"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.1667,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.0667,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T10-F8",
+   "must": [
+    "arxiv:2510.23101",
+    "arxiv:2601.22772"
+   ],
+   "base@10": 0.5,
+   "base@20": 1.0,
+   "base_mrr": 1.0,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.1667,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T11-F0",
+   "must": [
+    "doi:10.1145/3510003.3510219",
+    "arxiv:2506.05022"
+   ],
+   "base@10": 0.5,
+   "base@20": 1.0,
+   "base_mrr": 0.3333,
+   "rerank@10": 0.5,
+   "rerank@20": 1.0,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T11-F6",
+   "must": [
+    "doi:10.48550/arxiv.2505.22010",
+    "doi:10.23919/wac50355.2021.9559467"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T11-F4",
+   "must": [
+    "doi:10.1109/ibcast71075.2026.11762223",
+    "doi:10.48550/arxiv.2605.05000"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.1,
+   "lifted": true,
+   "dropped": false
+  },
+  {
+   "facet": "T11-F7",
+   "must": [
+    "doi:10.48550/arxiv.2605.04000",
+    "arxiv:2506.05022"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 0.25,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T12-F0",
+   "must": [
+    "doi:10.1109/icse48619.2023.00088",
+    "doi:10.1145/3508352.3549369"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.125,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.2,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T13-F0",
+   "must": [
+    "doi:10.48550/arxiv.2502.01821",
+    "arxiv:2607.22076"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.5,
+   "base_mrr": 0.0909,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.25,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T13-F4",
+   "must": [
+    "doi:10.48550/arxiv.2605.05000",
+    "doi:10.1109/ibcast71075.2026.11762223"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T13-F1",
+   "must": [
+    "doi:10.1145/3797277",
+    "doi:10.1109/access.2026.3676577"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 0.3333,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.5,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T14-F0",
+   "must": [
+    "doi:10.1145/3468264.3468597",
+    "doi:10.1109/icse55347.2025.00038"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T14-F9",
+   "must": [
+    "doi:10.1145/3510003.3510177",
+    "doi:10.1145/3715004"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.3333,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.05,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T14-F2",
+   "must": [
+    "doi:10.1007/s10515-023-00379-9",
+    "doi:10.1145/3597503.3623345"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T14-F10",
+   "must": [
+    "doi:10.1145/3551349.3560428",
+    "doi:10.1109/tse.2025.3649250"
+   ],
+   "base@10": 0.0,
+   "base@20": 1.0,
+   "base_mrr": 0.0833,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.25,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T15-F0",
+   "must": [
+    "doi:10.1109/tkde.2021.3095196",
+    "doi:10.1109/tps-isa58951.2023.00044"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.2,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.25,
+   "lifted": true,
+   "dropped": false
+  },
+  {
+   "facet": "T15-F3",
+   "must": [
+    "doi:10.1145/3639478.3643065",
+    "doi:10.1109/tps-isa58951.2023.00044"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T15-F2",
+   "must": [
+    "doi:10.1109/tkde.2021.3095196",
+    "doi:10.1145/3597503.3623345"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 1.0,
+   "rerank@10": 0.5,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.5,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T16-F0",
+   "must": [
+    "doi:10.1109/icse48619.2023.00022",
+    "doi:10.1145/3607199.3607242"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.3333,
+   "rerank@10": 0.0,
+   "rerank@20": 0.5,
+   "rerank_mrr": 0.0769,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T16-F5",
+   "must": [
+    "doi:10.1109/icse48619.2023.00022",
+    "doi:10.48550/arxiv.2502.06215"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 0.2,
+   "rerank@10": 0.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.0833,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T17-F0",
+   "must": [
+    "doi:10.48550/arxiv.2506.05692",
+    "arxiv:2402.11208"
+   ],
+   "base@10": 0.5,
+   "base@20": 0.5,
+   "base_mrr": 0.2,
+   "rerank@10": 0.5,
+   "rerank@20": 1.0,
+   "rerank_mrr": 1.0,
+   "lifted": true,
+   "dropped": false
+  },
+  {
+   "facet": "T17-F4",
+   "must": [
+    "arxiv:2510.14700",
+    "arxiv:2610.27383"
+   ],
+   "base@10": 0.5,
+   "base@20": 1.0,
+   "base_mrr": 0.25,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.3333,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T17-F3",
+   "must": [
+    "arxiv:2506.05739",
+    "arxiv:2610.09264"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 0.1667,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T18-F0",
+   "must": [
+    "arxiv:2505.01065",
+    "arxiv:2011.07862"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 1.0,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.25,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T18-F9",
+   "must": [
+    "arxiv:2508.01371",
+    "arxiv:2505.01065"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 1.0,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.25,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T19-F0",
+   "must": [
+    "arxiv:2610.13071",
+    "arxiv:2506.01220"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 0.5,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.3333,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T19-F12",
+   "must": [
+    "arxiv:2610.13071",
+    "arxiv:2506.01220"
+   ],
+   "base@10": 1.0,
+   "base@20": 1.0,
+   "base_mrr": 1.0,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.3333,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T19-F2",
+   "must": [
+    "doi:10.1109/icassp49660.2025.10890652",
+    "doi:10.48550/arxiv.2604.22176"
+   ],
+   "base@10": 0.0,
+   "base@20": 0.0,
+   "base_mrr": 0.0,
+   "rerank@10": 0.0,
+   "rerank@20": 0.0,
+   "rerank_mrr": 0.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T19-F5",
+   "must": [
+    "arxiv:2302.14172",
+    "arxiv:2504.10713"
+   ],
+   "base@10": 0.5,
+   "base@20": 1.0,
+   "base_mrr": 0.1667,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.2,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T20-F0",
+   "must": [
+    "arxiv:2312.01241",
+    "doi:10.1109/tse.2023.3332732"
+   ],
+   "base@10": 0.5,
+   "base@20": 1.0,
+   "base_mrr": 1.0,
+   "rerank@10": 0.5,
+   "rerank@20": 1.0,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T20-F9",
+   "must": [
+    "arxiv:2312.01241",
+    "arxiv:2312.07921"
+   ],
+   "base@10": 0.5,
+   "base@20": 1.0,
+   "base_mrr": 1.0,
+   "rerank@10": 1.0,
+   "rerank@20": 1.0,
+   "rerank_mrr": 1.0,
+   "lifted": false,
+   "dropped": false
+  },
+  {
+   "facet": "T20-F6",
+   "must": [
+    "doi:10.1109/tse.2023.3332732",
+    "arxiv:2312.07921"
+   ],
+   "base@10": 0.0,
+   "base@20": 1.0,
+   "base_mrr": 0.0909,
+   "rerank@10": 0.5,
+   "rerank@20": 1.0,
+   "rerank_mrr": 0.125,
+   "lifted": false,
+   "dropped": false
+  }
+ ]
+}
