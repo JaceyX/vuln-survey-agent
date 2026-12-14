@@ -1,0 +1,318 @@
+{
+ "topics": "goldenset_v2",
+ "depth": 200,
+ "zero_facets": [
+  "T05-F0",
+  "T06-F0",
+  "T06-F9",
+  "T13-F4",
+  "T14-F0",
+  "T14-F2",
+  "T15-F3",
+  "T16-F0",
+  "T19-F2"
+ ],
+ "buckets": {
+  "51–100 名": 6,
+  "21–50 名": 9,
+  "101+ 名": 2,
+  "未收录": 1
+ },
+ "rows": [
+  {
+   "facet": "T05-F0",
+   "query": "static analysis false positive suppression using llm",
+   "paper": "doi:10.1109/tse.2023.3329667",
+   "title": "Mitigating False Positive Static Analysis Warnings: Progress, Challenges, and Opportunitie",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 51,
+   "bucket": "51–100 名",
+   "query_word_cover": 0.667,
+   "sample_unmatched": [
+    "llm",
+    "suppression"
+   ]
+  },
+  {
+   "facet": "T05-F0",
+   "query": "static analysis false positive suppression using llm",
+   "paper": "doi:10.1145/3611643.3613078",
+   "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 87,
+   "bucket": "51–100 名",
+   "query_word_cover": 0.5,
+   "sample_unmatched": [
+    "llm",
+    "positive",
+    "suppression"
+   ]
+  },
+  {
+   "facet": "T06-F0",
+   "query": "llm based automated program repair of source code patches",
+   "paper": "doi:10.1109/icse48619.2023.00129",
+   "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+   "in_corpus": true,
+   "fulltext_chunks": 2,
+   "rank": 48,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.857,
+   "sample_unmatched": [
+    "source"
+   ]
+  },
+  {
+   "facet": "T06-F0",
+   "query": "llm based automated program repair of source code patches",
+   "paper": "doi:10.1145/3631974",
+   "title": "A Survey of Learning-based Automated Program Repair",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 45,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.714,
+   "sample_unmatched": [
+    "llm",
+    "patches"
+   ]
+  },
+  {
+   "facet": "T06-F9",
+   "query": "automated patch generation and program repair for bug fixing",
+   "paper": "doi:10.1145/3540250.3549101",
+   "title": "Less training, more repairing please: revisiting automated program repair via zero-shot le",
+   "in_corpus": true,
+   "fulltext_chunks": 2,
+   "rank": 44,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.714,
+   "sample_unmatched": [
+    "generation",
+    "patch"
+   ]
+  },
+  {
+   "facet": "T06-F9",
+   "query": "automated patch generation and program repair for bug fixing",
+   "paper": "doi:10.1145/3611643.3616271",
+   "title": "Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automate",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 60,
+   "bucket": "51–100 名",
+   "query_word_cover": 0.714,
+   "sample_unmatched": [
+    "bug",
+    "fixing"
+   ]
+  },
+  {
+   "facet": "T13-F4",
+   "query": "agent tool use for vulnerability reproduction and proof of concept generation",
+   "paper": "doi:10.48550/arxiv.2605.05000",
+   "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 37,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.5,
+   "sample_unmatched": [
+    "agent",
+    "generation",
+    "reproduction",
+    "use"
+   ]
+  },
+  {
+   "facet": "T13-F4",
+   "query": "agent tool use for vulnerability reproduction and proof of concept generation",
+   "paper": "doi:10.1109/ibcast71075.2026.11762223",
+   "title": "VulnAgent: A Multi-Agent Agentic System for Automated Vulnerability Detection, CWE Classif",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 52,
+   "bucket": "51–100 名",
+   "query_word_cover": 0.375,
+   "sample_unmatched": [
+    "concept",
+    "proof",
+    "reproduction",
+    "tool",
+    "use"
+   ]
+  },
+  {
+   "facet": "T14-F0",
+   "query": "fine grained vulnerability localization line level with code llm",
+   "paper": "doi:10.1145/3468264.3468597",
+   "title": "Vulnerability detection with fine-grained interpretations",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 35,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.5,
+   "sample_unmatched": [
+    "level",
+    "line",
+    "llm",
+    "localization"
+   ]
+  },
+  {
+   "facet": "T14-F0",
+   "query": "fine grained vulnerability localization line level with code llm",
+   "paper": "doi:10.1109/icse55347.2025.00038",
+   "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 120,
+   "bucket": "101+ 名",
+   "query_word_cover": 0.25,
+   "sample_unmatched": [
+    "fine",
+    "grained",
+    "level",
+    "line",
+    "llm",
+    "localization"
+   ]
+  },
+  {
+   "facet": "T14-F2",
+   "query": "graph based vulnerability localization using code property graph and data flow",
+   "paper": "doi:10.1007/s10515-023-00379-9",
+   "title": "",
+   "in_corpus": false,
+   "fulltext_chunks": 0,
+   "rank": null,
+   "bucket": "未收录",
+   "query_word_cover": 0.0,
+   "sample_unmatched": [
+    "code",
+    "data",
+    "flow",
+    "graph",
+    "localization",
+    "property"
+   ]
+  },
+  {
+   "facet": "T14-F2",
+   "query": "graph based vulnerability localization using code property graph and data flow",
+   "paper": "doi:10.1145/3597503.3623345",
+   "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 49,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.571,
+   "sample_unmatched": [
+    "flow",
+    "localization",
+    "property"
+   ]
+  },
+  {
+   "facet": "T15-F3",
+   "query": "prompt tuning llm smart contract vulnerability detection",
+   "paper": "doi:10.1145/3639478.3643065",
+   "title": "Prompt-Enhanced Software Vulnerability Detection Using ChatGPT",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 48,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.429,
+   "sample_unmatched": [
+    "contract",
+    "llm",
+    "smart",
+    "tuning"
+   ]
+  },
+  {
+   "facet": "T15-F3",
+   "query": "prompt tuning llm smart contract vulnerability detection",
+   "paper": "doi:10.1109/tps-isa58951.2023.00044",
+   "title": "Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 23,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.714,
+   "sample_unmatched": [
+    "prompt",
+    "tuning"
+   ]
+  },
+  {
+   "facet": "T16-F0",
+   "query": "vulnerability dataset construction and benchmark evaluation for code models",
+   "paper": "doi:10.1109/icse48619.2023.00022",
+   "title": "Data Quality for Software Vulnerability Datasets",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 79,
+   "bucket": "51–100 名",
+   "query_word_cover": 0.429,
+   "sample_unmatched": [
+    "code",
+    "construction",
+    "dataset",
+    "evaluation"
+   ]
+  },
+  {
+   "facet": "T16-F0",
+   "query": "vulnerability dataset construction and benchmark evaluation for code models",
+   "paper": "doi:10.1145/3607199.3607242",
+   "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Det",
+   "in_corpus": true,
+   "fulltext_chunks": 71,
+   "rank": 32,
+   "bucket": "21–50 名",
+   "query_word_cover": 0.571,
+   "sample_unmatched": [
+    "benchmark",
+    "construction",
+    "evaluation"
+   ]
+  },
+  {
+   "facet": "T19-F2",
+   "query": "graph based vulnerability prioritization and risk scoring using program dependence",
+   "paper": "doi:10.1109/icassp49660.2025.10890652",
+   "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Mo",
+   "in_corpus": true,
+   "fulltext_chunks": 1,
+   "rank": 67,
+   "bucket": "51–100 名",
+   "query_word_cover": 0.429,
+   "sample_unmatched": [
+    "dependence",
+    "prioritization",
+    "program",
+    "scoring"
+   ]
+  },
+  {
+   "facet": "T19-F2",
+   "query": "graph based vulnerability prioritization and risk scoring using program dependence",
+   "paper": "doi:10.48550/arxiv.2604.22176",
+   "title": "FixV2W: Correcting Invalid CVE-CWE Mappings with Knowledge Graph Embeddings",
+   "in_corpus": true,
+   "fulltext_chunks": 59,
+   "rank": 135,
+   "bucket": "101+ 名",
+   "query_word_cover": 0.429,
+   "sample_unmatched": [
+    "dependence",
+    "prioritization",
+    "program",
+    "scoring"
+   ]
+  }
+ ]
+}
