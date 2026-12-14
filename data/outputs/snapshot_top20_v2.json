@@ -1,0 +1,4514 @@
+{
+ "meta": {
+  "generated": "2026-12-14",
+  "commit": "2199da7",
+  "index": "bge_small",
+  "embed_model": "fastembed:BAAI/bge-small-en-v1.5",
+  "mode": "hybrid",
+  "chunk_pool": 2000,
+  "k": 20,
+  "agg": "max",
+  "paper_fuse": true,
+  "corpus_papers": 1117,
+  "chunks": 43887
+ },
+ "expect": {
+  "facets": 55,
+  "recall@10": 0.4636,
+  "recall@20": 0.6,
+  "mrr": 0.4464
+ },
+ "facets": [
+  {
+   "topic_id": "T01",
+   "facet_id": "T01-F0",
+   "query": "llm vulnerability detection with retrieval augmentation and fine tuning on code",
+   "must_cite": [
+    "doi:10.1145/3797277",
+    "doi:10.1109/access.2025.3546700"
+   ],
+   "retrieved": [
+    "arxiv:2510.17919",
+    "doi:10.48550/arxiv.2605.09461",
+    "doi:10.1109/ijcnn64981.2025.11229292",
+    "openalex:W7155248805",
+    "doi:10.1109/access.2026.3676577",
+    "arxiv:2510.27675",
+    "arxiv:2512.08493",
+    "doi:10.48550/arxiv.2503.01449",
+    "arxiv:2504.16584",
+    "doi:10.1145/3797277",
+    "arxiv:2408.04125",
+    "arxiv:2505.17416",
+    "arxiv:2512.20062",
+    "arxiv:2507.10103",
+    "arxiv:2503.03586",
+    "arxiv:2612.00300",
+    "arxiv:2511.11250",
+    "doi:10.48550/arxiv.2512.16538",
+    "arxiv:2501.02229",
+    "doi:10.1109/tse.2025.3605442"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.1
+  },
+  {
+   "topic_id": "T01",
+   "facet_id": "T01-F2",
+   "query": "llm vulnerability detection using code property graph and program dependence",
+   "must_cite": [
+    "doi:10.48550/arxiv.2507.16585",
+    "doi:10.1145/3524842.3527949"
+   ],
+   "retrieved": [
+    "doi:10.1109/icccit62592.2025.10928033",
+    "doi:10.1109/iccwamtip53232.2021.9674145",
+    "doi:10.1016/j.jss.2026.113104",
+    "doi:10.14529/secur260205",
+    "openalex:W7197134613",
+    "doi:10.71317/kjard.2.11.2026.1093",
+    "doi:10.5281/zenodo.22809121",
+    "doi:10.1109/cscwd57460.2023.10152662",
+    "doi:10.1109/qrs-c60940.2023.00074",
+    "doi:10.14722/bar.2026.23091",
+    "doi:10.1109/issre52982.2021.00054",
+    "doi:10.48550/arxiv.2507.16585",
+    "doi:10.1145/3786165.3788441",
+    "doi:10.1109/trustcom56396.2022.00046",
+    "doi:10.1109/access.2022.3216395",
+    "openalex:W7113752763",
+    "doi:10.1145/3485447.3512235",
+    "doi:10.1109/icassp49660.2025.10890652",
+    "arxiv:2109.02527",
+    "doi:10.1109/tse.2026.3742453"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.5,
+   "mrr": 0.0833
+  },
+  {
+   "topic_id": "T02",
+   "facet_id": "T02-F0",
+   "query": "dataset leakage benchmark validity vulnerability detection lessleak-bench",
+   "must_cite": [
+    "doi:10.1145/3607199.3607242",
+    "doi:10.48550/arxiv.2502.06215"
+   ],
+   "retrieved": [
+    "doi:10.5281/zenodo.23792099",
+    "doi:10.48550/arxiv.2502.06215",
+    "doi:10.1109/tr.2026.3716597",
+    "doi:10.1109/bigdata66926.2025.11402559",
+    "doi:10.18653/v1/2025.findings-emnlp.993",
+    "doi:10.6084/m9.figshare.32885981",
+    "doi:10.4230/lipics.esem.2026.21",
+    "arxiv:2611.35437",
+    "arxiv:2410.23312",
+    "doi:10.1109/icse55347.2025.00038",
+    "arxiv:2610.08571",
+    "arxiv:2512.22306",
+    "arxiv:2605.22087",
+    "arxiv:2512.01255",
+    "arxiv:2608.12246",
+    "doi:10.5281/zenodo.21240149",
+    "doi:10.1109/isci69762.2026.11763369",
+    "arxiv:2609.04075",
+    "doi:10.1007/978-3-031-98208-8_15",
+    "arxiv:2505.19395"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.5
+  },
+  {
+   "topic_id": "T02",
+   "facet_id": "T02-F5",
+   "query": "data leakage and benchmark validity in software vulnerability detection datasets",
+   "must_cite": [
+    "doi:10.1145/3607199.3607242",
+    "doi:10.1109/icse48619.2023.00022"
+   ],
+   "retrieved": [
+    "doi:10.1109/icse48619.2023.00022",
+    "doi:10.1109/tr.2026.3716597",
+    "doi:10.48550/arxiv.2502.06215",
+    "doi:10.1109/isci69762.2026.11763369",
+    "arxiv:2608.12246",
+    "doi:10.5281/zenodo.23792099",
+    "doi:10.1109/icse55347.2025.00038",
+    "doi:10.18653/v1/2025.findings-emnlp.993",
+    "doi:10.33411/ijist/1623",
+    "arxiv:2410.23312",
+    "doi:10.48550/arxiv.2311.12420",
+    "doi:10.1109/bigdata66926.2025.11402559",
+    "doi:10.6084/m9.figshare.32885981",
+    "doi:10.6084/m9.figshare.30994396",
+    "doi:10.1109/tse.2025.3605442",
+    "arxiv:2505.19395",
+    "doi:10.1109/eurospw59978.2023.00008",
+    "arxiv:2610.17542",
+    "arxiv:2411.16099",
+    "doi:10.1145/3769082"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T03",
+   "facet_id": "T03-F0",
+   "query": "graph neural network vulnerability detection using code property graph representations",
+   "must_cite": [
+    "doi:10.1145/3524842.3527949",
+    "doi:10.1145/3510454.3516865"
+   ],
+   "retrieved": [
+    "doi:10.1109/icccit62592.2025.10928033",
+    "openalex:W7113752763",
+    "doi:10.1109/ccwc51732.2021.9376145",
+    "doi:10.1109/access.2022.3216395",
+    "doi:10.1109/cscwd57460.2023.10152662",
+    "doi:10.1145/3691621.3694950",
+    "arxiv:2006.08614",
+    "openalex:W7137578551",
+    "arxiv:2603.29216",
+    "doi:10.1016/j.jss.2026.113104",
+    "doi:10.1145/3673277.3673305",
+    "doi:10.20381/ruor-31586",
+    "arxiv:2310.20067",
+    "doi:10.1109/tse.2024.3427815",
+    "doi:10.71317/kjard.2.11.2026.1093",
+    "arxiv:2401.14886",
+    "arxiv:2307.08549",
+    "arxiv:2609.17254",
+    "doi:10.1109/tkde.2021.3095196",
+    "doi:10.1145/3510454.3516865"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.5,
+   "mrr": 0.05
+  },
+  {
+   "topic_id": "T03",
+   "facet_id": "T03-F2",
+   "query": "graph neural network detect vulnerable code via code property graph",
+   "must_cite": [
+    "doi:10.1145/3510454.3516865",
+    "doi:10.1016/j.infsof.2021.106576"
+   ],
+   "retrieved": [
+    "arxiv:2006.08614",
+    "openalex:W7113752763",
+    "doi:10.1109/access.2022.3216395",
+    "doi:10.1109/cscwd57460.2023.10152662",
+    "doi:10.1109/icccit62592.2025.10928033",
+    "doi:10.1109/tse.2024.3427815",
+    "doi:10.1145/3691621.3694950",
+    "doi:10.1109/iccwamtip53232.2021.9674145",
+    "doi:10.1109/ccwc51732.2021.9376145",
+    "doi:10.48550/arxiv.2208.01853",
+    "doi:10.1016/j.jss.2026.113104",
+    "openalex:W7137578551",
+    "doi:10.1145/3510454.3516865",
+    "doi:10.1145/3661167.3661211",
+    "arxiv:2307.08549",
+    "doi:10.1109/iscas58744.2024.10558497",
+    "arxiv:2603.29216",
+    "doi:10.1109/tkde.2021.3095196",
+    "doi:10.1145/3673277.3673305",
+    "arxiv:2306.05375"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.5,
+   "mrr": 0.0769
+  },
+  {
+   "topic_id": "T04",
+   "facet_id": "T04-F0",
+   "query": "binary vulnerability detection across architectures with interpretable deep learning models",
+   "must_cite": [
+    "doi:10.14722/ndss.2023.24415",
+    "doi:10.1145/3585386"
+   ],
+   "retrieved": [
+    "arxiv:2601.09157",
+    "arxiv:2511.22095",
+    "doi:10.1145/3529836.3529926",
+    "doi:10.48550/arxiv.2610.33716",
+    "doi:10.1007/978-3-031-30122-3_28",
+    "doi:10.1145/3468264.3468597",
+    "doi:10.1145/3607199.3607242",
+    "doi:10.1145/3673277.3673305",
+    "doi:10.1109/cscwd68734.2026.11582177",
+    "doi:10.1109/ijcnn55064.2022.9892280",
+    "doi:10.48550/arxiv.2408.07181",
+    "doi:10.1145/3585386",
+    "doi:10.1145/3597503.3623345",
+    "doi:10.1109/jiot.2025.3630683",
+    "doi:10.1016/j.eij.2026.101036",
+    "doi:10.1109/icse48619.2023.00188",
+    "doi:10.71317/kjard.2.11.2026.1093",
+    "arxiv:2612.00227",
+    "doi:10.1145/3551349.3560428",
+    "arxiv:2404.19025"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.5,
+   "mrr": 0.0833
+  },
+  {
+   "topic_id": "T04",
+   "facet_id": "T04-F6",
+   "query": "binary firmware vulnerability detection from stripped assembly code",
+   "must_cite": [
+    "doi:10.14722/ndss.2023.24415",
+    "doi:10.48550/arxiv.2505.22010"
+   ],
+   "retrieved": [
+    "doi:10.48550/arxiv.2610.33716",
+    "arxiv:2609.17254",
+    "doi:10.1145/3673277.3673305",
+    "doi:10.1145/3529836.3529926",
+    "doi:10.1016/j.eij.2026.101036",
+    "arxiv:2606.28870",
+    "doi:10.48550/arxiv.2505.22010",
+    "arxiv:2601.09157",
+    "doi:10.1109/ecnct66493.2025.11172443",
+    "arxiv:2601.01308",
+    "arxiv:2501.08840",
+    "arxiv:2612.10160",
+    "doi:10.1109/gcce53005.2021.9621783",
+    "arxiv:2308.00288",
+    "arxiv:2608.17729",
+    "doi:10.1109/tse.2023.3332732",
+    "arxiv:2501.17413",
+    "doi:10.14722/ndss.2023.24415",
+    "doi:10.1109/cscwd68734.2026.11582177",
+    "doi:10.48550/arxiv.2408.07181"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.5,
+   "recall@20": 1.0,
+   "mrr": 0.1429
+  },
+  {
+   "topic_id": "T05",
+   "facet_id": "T05-F0",
+   "query": "static analysis false positive suppression using llm",
+   "must_cite": [
+    "doi:10.1109/tse.2023.3329667",
+    "doi:10.1145/3611643.3613078"
+   ],
+   "retrieved": [
+    "doi:10.20944/preprints202509.0917.v1",
+    "doi:10.1145/3786583.3786910",
+    "doi:10.1145/3664646.3664777",
+    "doi:10.48550/arxiv.2605.04000",
+    "doi:10.1145/3510003.3510166",
+    "doi:10.48550/arxiv.2311.07482",
+    "arxiv:2608.09181",
+    "doi:10.23919/icact51234.2021.9370442",
+    "doi:10.1145/3773365.3773410",
+    "doi:10.1145/3597503.3623321",
+    "arxiv:2605.01885",
+    "arxiv:2609.04535",
+    "arxiv:2503.09002",
+    "openalex:W7155248805",
+    "doi:10.17760/d20859549",
+    "doi:10.48550/arxiv.2611.19079",
+    "doi:10.1109/saner60148.2024.00075",
+    "doi:10.5281/zenodo.17861560",
+    "doi:10.1145/3769082",
+    "arxiv:2606.11672"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T05",
+   "facet_id": "T05-F7",
+   "query": "static analysis false positive suppression bug detector alarm pruning",
+   "must_cite": [
+    "doi:10.1145/3510003.3510153",
+    "doi:10.1145/3597503.3623321"
+   ],
+   "retrieved": [
+    "doi:10.1145/3786583.3786910",
+    "doi:10.1145/3664646.3664777",
+    "doi:10.48550/arxiv.2611.19079",
+    "doi:10.1145/3510003.3510166",
+    "doi:10.5281/zenodo.17861560",
+    "doi:10.48550/arxiv.2311.07482",
+    "doi:10.1145/3510003.3510153",
+    "doi:10.1145/3597503.3623321",
+    "doi:10.23919/icact51234.2021.9370442",
+    "doi:10.1109/icse-seip66354.2025.00021",
+    "doi:10.1109/saner60148.2024.00075",
+    "arxiv:2503.09002",
+    "doi:10.48550/arxiv.2605.04000",
+    "arxiv:2609.04535",
+    "arxiv:2608.31062",
+    "arxiv:2108.04081",
+    "arxiv:2210.07465",
+    "arxiv:2608.09181",
+    "arxiv:2605.01885",
+    "doi:10.1145/3773365.3773410"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 0.1429
+  },
+  {
+   "topic_id": "T05",
+   "facet_id": "T05-F5",
+   "query": "static analysis false positive suppression benchmark dataset cwe",
+   "must_cite": [
+    "doi:10.1109/icse-seip52600.2021.00020",
+    "doi:10.1007/978-3-031-98208-8_15"
+   ],
+   "retrieved": [
+    "doi:10.1007/978-3-031-98208-8_15",
+    "doi:10.58532/nbennur3439c2",
+    "doi:10.23919/icact51234.2021.9370442",
+    "doi:10.1145/3510003.3510166",
+    "arxiv:2210.07465",
+    "arxiv:2608.09181",
+    "openalex:W7155248805",
+    "doi:10.48550/arxiv.2510.02534",
+    "arxiv:2605.01885",
+    "doi:10.1145/3597503.3623321",
+    "arxiv:2108.04081",
+    "doi:10.48550/arxiv.2605.04000",
+    "doi:10.1145/3664646.3664777",
+    "doi:10.48550/arxiv.2311.07482",
+    "arxiv:2609.04535",
+    "doi:10.1038/s41598-026-67921-z",
+    "doi:10.71465/ajainn3632",
+    "arxiv:2604.27001",
+    "arxiv:2508.01451",
+    "doi:10.1109/isci69762.2026.11763369"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T06",
+   "facet_id": "T06-F0",
+   "query": "llm based automated program repair of source code patches",
+   "must_cite": [
+    "doi:10.1109/icse48619.2023.00129",
+    "doi:10.1145/3631974"
+   ],
+   "retrieved": [
+    "doi:10.48550/arxiv.2301.13246",
+    "doi:10.1145/3715004",
+    "doi:10.1109/icse48619.2023.00111",
+    "doi:10.1109/qrs65678.2025.00024",
+    "arxiv:2507.02976",
+    "arxiv:2605.04251",
+    "doi:10.1145/3788082",
+    "doi:10.1109/icse-nier66352.2025.00024",
+    "doi:10.1145/3533767.3534368",
+    "doi:10.1145/3551349.3559519",
+    "doi:10.1109/icst69053.2026.00041",
+    "arxiv:2604.12994",
+    "doi:10.18653/v1/2021.findings-acl.111",
+    "doi:10.1145/3618305.3623587",
+    "doi:10.1145/3611643.3616271",
+    "doi:10.48550/arxiv.2602.08263",
+    "doi:10.1145/3650212.3680323",
+    "doi:10.1145/3702972",
+    "arxiv:2610.34290",
+    "doi:10.1109/tse.2026.3684016"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T06",
+   "facet_id": "T06-F9",
+   "query": "automated patch generation and program repair for bug fixing",
+   "must_cite": [
+    "doi:10.1145/3540250.3549101",
+    "doi:10.1145/3611643.3616271"
+   ],
+   "retrieved": [
+    "doi:10.1109/icsme58944.2024.00039",
+    "arxiv:2505.13103",
+    "doi:10.1109/icccs52626.2021.9449233",
+    "doi:10.1145/3631974",
+    "doi:10.1145/3618305.3623587",
+    "doi:10.1145/3650212.3680359",
+    "doi:10.1145/3715004",
+    "arxiv:2002.08454",
+    "doi:10.5281/zenodo.20088584",
+    "doi:10.1145/3533767.3534368",
+    "doi:10.1109/qrs65678.2025.00024",
+    "doi:10.1145/3643991.3644878",
+    "arxiv:2510.02773",
+    "doi:10.1145/3551349.3559519",
+    "doi:10.1109/icse48619.2023.00111",
+    "doi:10.1145/3551349.3556914",
+    "doi:10.48550/arxiv.2607.12605",
+    "doi:10.1145/3696450",
+    "doi:10.1145/3650212.3680323",
+    "doi:10.48550/arxiv.2502.01821"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T06",
+   "facet_id": "T06-F3",
+   "query": "fine tuning prompt code llm automated program repair transfer learning",
+   "must_cite": [
+    "doi:10.1109/ase56229.2023.00181",
+    "doi:10.1145/3540250.3549101"
+   ],
+   "retrieved": [
+    "doi:10.1109/ase56229.2023.00181",
+    "doi:10.48550/arxiv.2304.07840",
+    "arxiv:2507.10103",
+    "doi:10.1109/icse48619.2023.00125",
+    "doi:10.1145/3650212.3680359",
+    "doi:10.1145/3540250.3549101",
+    "doi:10.1109/tse.2025.3649250",
+    "doi:10.48550/arxiv.2511.03925",
+    "doi:10.48550/arxiv.2301.13246",
+    "arxiv:2604.12994",
+    "doi:10.18653/v1/2024.findings-acl.973",
+    "doi:10.1109/icse-nier66352.2025.00024",
+    "doi:10.1109/tse.2026.3684016",
+    "doi:10.1109/tlt.2024.3403710",
+    "arxiv:2607.29422",
+    "doi:10.1109/msr52588.2021.00063",
+    "doi:10.1145/3631974",
+    "arxiv:2509.16275",
+    "doi:10.48550/arxiv.2602.08263",
+    "doi:10.1109/qrs65678.2025.00024"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T07",
+   "facet_id": "T07-F0",
+   "query": "invalid patch detection using context aware code change embeddings",
+   "must_cite": [
+    "doi:10.1109/tse.2023.3255177",
+    "doi:10.1145/3505247"
+   ],
+   "retrieved": [
+    "doi:10.5281/zenodo.4717348",
+    "doi:10.1109/wi-iat59888.2023.00056",
+    "doi:10.1145/3505247",
+    "doi:10.1007/s10515-026-00667-0",
+    "arxiv:2506.03651",
+    "arxiv:2412.08068",
+    "arxiv:2609.26749",
+    "doi:10.1016/j.jss.2026.113104",
+    "arxiv:2612.09163",
+    "doi:10.1145/3551349.3556914",
+    "arxiv:2601.06177",
+    "doi:10.1109/icst69053.2026.00041",
+    "arxiv:2312.01241",
+    "arxiv:2607.29422",
+    "doi:10.1109/smc63593.2026.11788194",
+    "arxiv:2612.05531",
+    "arxiv:2312.07921",
+    "doi:10.48550/arxiv.2604.22176",
+    "doi:10.1007/s10115-025-02383-9",
+    "arxiv:2505.19395"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.3333
+  },
+  {
+   "topic_id": "T07",
+   "facet_id": "T07-F9",
+   "query": "patch correctness assessment using test similarity and description change relevance",
+   "must_cite": [
+    "doi:10.1145/3511096",
+    "doi:10.1145/3551349.3556914"
+   ],
+   "retrieved": [
+    "doi:10.1145/3551349.3556914",
+    "doi:10.1145/3533767.3534368",
+    "doi:10.1109/wi-iat59888.2023.00056",
+    "doi:10.1145/3505247",
+    "doi:10.1145/3511096",
+    "doi:10.1109/icst60714.2024.00036",
+    "doi:10.5281/zenodo.4717348",
+    "doi:10.1145/3650212.3685308",
+    "doi:10.1109/qrs65678.2025.00024",
+    "doi:10.1145/3702972",
+    "doi:10.1109/icst69053.2026.00041",
+    "doi:10.1109/tse.2024.3452252",
+    "doi:10.4230/lipics.esem.2026.77",
+    "doi:10.1016/j.neucom.2026.134583",
+    "doi:10.5281/zenodo.7475915",
+    "doi:10.1145/3551349.3559519",
+    "doi:10.5281/zenodo.24039329",
+    "doi:10.5281/zenodo.20624103",
+    "doi:10.5281/zenodo.20088584",
+    "doi:10.1145/3811825"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T07",
+   "facet_id": "T07-F3",
+   "query": "fine-tuning and prompt learning for patch correctness assessment",
+   "must_cite": [
+    "doi:10.1109/tse.2024.3354969",
+    "doi:10.48550/arxiv.2303.00202"
+   ],
+   "retrieved": [
+    "doi:10.1109/qrs65678.2025.00024",
+    "doi:10.1109/tse.2024.3354969",
+    "doi:10.5281/zenodo.20624103",
+    "doi:10.1145/3551349.3556914",
+    "doi:10.1109/icst69053.2026.00041",
+    "doi:10.5281/zenodo.7475915",
+    "doi:10.1145/3505247",
+    "doi:10.4230/lipics.esem.2026.21",
+    "doi:10.1109/tse.2026.3684016",
+    "doi:10.1016/j.neucom.2026.134583",
+    "doi:10.1145/3811825",
+    "doi:10.1145/3533767.3534368",
+    "doi:10.1109/icst60714.2024.00036",
+    "doi:10.5281/zenodo.4717348",
+    "arxiv:2511.11250",
+    "arxiv:2510.03705",
+    "doi:10.1145/3511096",
+    "doi:10.1145/3650212.3685308",
+    "doi:10.1145/3702972",
+    "doi:10.4230/lipics.esem.2026.77"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.5
+  },
+  {
+   "topic_id": "T08",
+   "facet_id": "T08-F0",
+   "query": "llm agent repository level issue resolution and fuzz testing",
+   "must_cite": [
+    "arxiv:2612.04546",
+    "arxiv:2612.11350"
+   ],
+   "retrieved": [
+    "arxiv:2611.10776",
+    "arxiv:2603.08616",
+    "openalex:W7197134613",
+    "arxiv:2510.02185",
+    "arxiv:2607.13439",
+    "arxiv:2507.02976",
+    "arxiv:2607.01138",
+    "arxiv:2307.11247",
+    "arxiv:2609.04075",
+    "arxiv:2610.23109",
+    "arxiv:2612.11350",
+    "arxiv:2609.15963",
+    "arxiv:2510.02389",
+    "arxiv:2611.34181",
+    "doi:10.48550/arxiv.2605.04000",
+    "arxiv:2609.31318",
+    "arxiv:2603.22853",
+    "arxiv:2510.14700",
+    "arxiv:2506.07728",
+    "arxiv:2503.03586"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.5,
+   "mrr": 0.0909
+  },
+  {
+   "topic_id": "T08",
+   "facet_id": "T08-F4",
+   "query": "llm agent tool use repository level issue resolution",
+   "must_cite": [
+    "arxiv:2510.02389",
+    "arxiv:2610.23109"
+   ],
+   "retrieved": [
+    "arxiv:2611.10776",
+    "arxiv:2507.02976",
+    "openalex:W7197134613",
+    "arxiv:2610.27383",
+    "arxiv:2607.13439",
+    "arxiv:2610.23109",
+    "arxiv:2609.31318",
+    "arxiv:2603.22853",
+    "arxiv:2607.01138",
+    "arxiv:2609.04075",
+    "arxiv:2612.08973",
+    "arxiv:2506.07728",
+    "arxiv:2609.15963",
+    "arxiv:2612.09438",
+    "arxiv:2612.06948",
+    "arxiv:2611.34181",
+    "arxiv:2510.02389",
+    "arxiv:2612.04847",
+    "arxiv:2502.09809",
+    "arxiv:2612.02980"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.5,
+   "recall@20": 1.0,
+   "mrr": 0.1667
+  },
+  {
+   "topic_id": "T08",
+   "facet_id": "T08-F9",
+   "query": "llm agent repository level issue resolution patch correctness evaluation",
+   "must_cite": [
+    "doi:10.1145/3691620.3695537",
+    "doi:10.1109/icst69053.2026.00041"
+   ],
+   "retrieved": [
+    "arxiv:2611.10776",
+    "arxiv:2609.04075",
+    "doi:10.21203/rs.3.rs-11166234/v1",
+    "arxiv:2610.32345",
+    "arxiv:2607.13439",
+    "arxiv:2507.02976",
+    "arxiv:2505.18955",
+    "doi:10.1109/icst69053.2026.00041",
+    "doi:10.5281/zenodo.7475915",
+    "doi:10.1109/tse.2026.3684016",
+    "doi:10.5281/zenodo.20624103",
+    "doi:10.1109/tce.2026.3676742",
+    "doi:10.4230/lipics.esem.2026.21",
+    "openalex:W7197134613",
+    "arxiv:2610.23109",
+    "doi:10.1145/3702972",
+    "arxiv:2612.03088",
+    "arxiv:2412.08068",
+    "arxiv:2610.17020",
+    "doi:10.1145/3631974"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.125
+  },
+  {
+   "topic_id": "T08",
+   "facet_id": "T08-F2",
+   "query": "llm agent repository level issue resolution using code property graph",
+   "must_cite": [
+    "openalex:W7197134613",
+    "arxiv:2612.04546"
+   ],
+   "retrieved": [
+    "openalex:W7197134613",
+    "arxiv:2611.10776",
+    "arxiv:2507.02976",
+    "arxiv:2607.01138",
+    "arxiv:2607.13439",
+    "arxiv:2610.27383",
+    "doi:10.1117/12.3108854",
+    "arxiv:2412.08068",
+    "doi:10.1016/j.jss.2026.113104",
+    "arxiv:2609.15963",
+    "arxiv:2610.23109",
+    "arxiv:2609.31318",
+    "doi:10.1145/3786165.3788441",
+    "doi:10.1109/icccit62592.2025.10928033",
+    "doi:10.1109/icsme64153.2025.00019",
+    "doi:10.1109/qrs-c60940.2023.00074",
+    "doi:10.14529/secur260205",
+    "doi:10.1145/3576915.3623084",
+    "doi:10.1109/cscwd57460.2023.10152662",
+    "doi:10.1145/3485447.3512235"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T09",
+   "facet_id": "T09-F0",
+   "query": "coverage guided fuzzing for vulnerability detection in code",
+   "must_cite": [
+    "arxiv:2406.04517",
+    "arxiv:2208.14530"
+   ],
+   "retrieved": [
+    "arxiv:2402.12222",
+    "arxiv:2211.11595",
+    "arxiv:2512.18102",
+    "arxiv:2209.03441",
+    "arxiv:2010.12149",
+    "arxiv:2406.04517",
+    "arxiv:2312.17677",
+    "arxiv:2603.08616",
+    "arxiv:2005.11907",
+    "arxiv:2603.25354",
+    "arxiv:2511.08443",
+    "arxiv:2509.20808",
+    "arxiv:2509.04967",
+    "arxiv:2602.10487",
+    "arxiv:2507.12084",
+    "arxiv:2410.22555",
+    "arxiv:2202.09947",
+    "arxiv:2307.11247",
+    "arxiv:2605.26651",
+    "arxiv:2601.22772"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.1667
+  },
+  {
+   "topic_id": "T09",
+   "facet_id": "T09-F8",
+   "query": "coverage guided fuzzing javascript engine branch coverage reinforcement learning",
+   "must_cite": [
+    "arxiv:2406.04517",
+    "arxiv:2402.12222"
+   ],
+   "retrieved": [
+    "arxiv:2402.12222",
+    "arxiv:2612.11070",
+    "arxiv:2512.18102",
+    "arxiv:2406.04517",
+    "arxiv:2605.26651",
+    "arxiv:2312.17677",
+    "arxiv:2205.04047",
+    "arxiv:2507.12084",
+    "arxiv:2209.03441",
+    "arxiv:2511.08443",
+    "arxiv:2603.08616",
+    "arxiv:2010.12149",
+    "arxiv:2211.11595",
+    "arxiv:2202.09947",
+    "arxiv:2312.04512",
+    "arxiv:2607.16487",
+    "arxiv:2612.11350",
+    "arxiv:2509.20808",
+    "arxiv:2603.25354",
+    "arxiv:2212.11162"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T09",
+   "facet_id": "T09-F3",
+   "query": "coverage guided fuzzing llm prompt fine-tuning fuzz driver generation",
+   "must_cite": [
+    "arxiv:2312.17677",
+    "arxiv:2505.03425"
+   ],
+   "retrieved": [
+    "arxiv:2312.17677",
+    "arxiv:2603.08616",
+    "arxiv:2402.12222",
+    "arxiv:2510.02185",
+    "arxiv:2406.04517",
+    "arxiv:2507.12084",
+    "arxiv:2211.11595",
+    "arxiv:2509.26509",
+    "arxiv:2612.11350",
+    "arxiv:2509.20808",
+    "arxiv:2512.18102",
+    "arxiv:2607.16487",
+    "arxiv:2406.07714",
+    "arxiv:2604.17750",
+    "arxiv:2307.11247",
+    "arxiv:2511.08443",
+    "arxiv:2010.12149",
+    "arxiv:2609.27300",
+    "arxiv:2506.15648",
+    "arxiv:2409.13139"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T10",
+   "facet_id": "T10-F0",
+   "query": "directed fuzzing distance guided seed scheduling reachability",
+   "must_cite": [
+    "arxiv:2208.14530",
+    "arxiv:2303.14895"
+   ],
+   "retrieved": [
+    "arxiv:2409.12701",
+    "arxiv:2507.12084",
+    "arxiv:2510.23101",
+    "arxiv:2507.04855",
+    "arxiv:2412.19143",
+    "arxiv:2307.07815",
+    "arxiv:2511.10828",
+    "arxiv:2607.08949",
+    "arxiv:2206.14977",
+    "arxiv:2509.20808",
+    "arxiv:2304.04233",
+    "arxiv:2406.04517",
+    "arxiv:2005.11907",
+    "arxiv:2208.14530",
+    "arxiv:2002.10751",
+    "arxiv:2409.13139",
+    "arxiv:2512.04611",
+    "arxiv:2303.14895",
+    "arxiv:2608.17729",
+    "arxiv:2508.21302"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 1.0,
+   "mrr": 0.0714
+  },
+  {
+   "topic_id": "T10",
+   "facet_id": "T10-F8",
+   "query": "directed greybox fuzzing with distance guidance and coverage feedback",
+   "must_cite": [
+    "arxiv:2510.23101",
+    "arxiv:2601.22772"
+   ],
+   "retrieved": [
+    "arxiv:2510.23101",
+    "arxiv:2208.14530",
+    "arxiv:2511.10828",
+    "arxiv:2507.04855",
+    "arxiv:2608.17729",
+    "arxiv:2304.04233",
+    "arxiv:2604.17750",
+    "arxiv:2005.11907",
+    "arxiv:2603.25354",
+    "arxiv:2002.10751",
+    "arxiv:2312.04512",
+    "arxiv:2512.04611",
+    "arxiv:2505.03425",
+    "arxiv:2409.13139",
+    "arxiv:2609.27300",
+    "arxiv:2303.14895",
+    "arxiv:2604.04102",
+    "arxiv:2206.14977",
+    "arxiv:2409.12701",
+    "arxiv:2602.21892"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T11",
+   "facet_id": "T11-F0",
+   "query": "memory safety sanitizer detection use after free buffer overflow",
+   "must_cite": [
+    "doi:10.1145/3510003.3510219",
+    "arxiv:2506.05022"
+   ],
+   "retrieved": [
+    "arxiv:2204.02773",
+    "arxiv:2203.04117",
+    "arxiv:2509.16389",
+    "arxiv:2607.19246",
+    "arxiv:2202.03950",
+    "arxiv:2506.05022",
+    "arxiv:2606.22263",
+    "arxiv:2510.20688",
+    "arxiv:2609.08871",
+    "arxiv:2602.09131",
+    "arxiv:2007.13113",
+    "arxiv:2208.12900",
+    "arxiv:2612.06798",
+    "arxiv:2606.19055",
+    "arxiv:2506.15648",
+    "arxiv:2401.04538",
+    "arxiv:2608.05870",
+    "doi:10.1145/3786165.3788441",
+    "arxiv:2509.22796",
+    "arxiv:2607.29422"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.1667
+  },
+  {
+   "topic_id": "T11",
+   "facet_id": "T11-F6",
+   "query": "binary firmware vulnerability detection using sanitizer and assembly analysis",
+   "must_cite": [
+    "doi:10.48550/arxiv.2505.22010",
+    "doi:10.23919/wac50355.2021.9559467"
+   ],
+   "retrieved": [
+    "doi:10.1016/j.eij.2026.101036",
+    "arxiv:2609.17254",
+    "doi:10.48550/arxiv.2610.33716",
+    "doi:10.1145/3673277.3673305",
+    "arxiv:2606.28870",
+    "doi:10.1109/ecnct66493.2025.11172443",
+    "doi:10.1145/3529836.3529926",
+    "doi:10.1109/icicc66840.2025.11199548",
+    "arxiv:2601.01308",
+    "arxiv:2601.09157",
+    "arxiv:2501.08840",
+    "doi:10.1109/gcce53005.2021.9621783",
+    "arxiv:2611.15316",
+    "arxiv:2308.00288",
+    "doi:10.48550/arxiv.2408.07181",
+    "doi:10.1109/cscwd68734.2026.11582177",
+    "doi:10.48550/arxiv.2505.22010",
+    "doi:10.1109/tse.2023.3332732",
+    "arxiv:2608.17729",
+    "doi:10.1109/smc63593.2026.11788194"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.5,
+   "mrr": 0.0588
+  },
+  {
+   "topic_id": "T11",
+   "facet_id": "T11-F4",
+   "query": "memory safety vulnerability detection agent tool use sanitizer",
+   "must_cite": [
+    "doi:10.1109/ibcast71075.2026.11762223",
+    "doi:10.48550/arxiv.2605.05000"
+   ],
+   "retrieved": [
+    "arxiv:2506.05022",
+    "arxiv:2509.16389",
+    "arxiv:2606.22263",
+    "arxiv:2609.08871",
+    "arxiv:2607.19246",
+    "arxiv:2510.20688",
+    "arxiv:2202.03950",
+    "arxiv:2204.02773",
+    "arxiv:2612.06798",
+    "arxiv:2506.15648",
+    "arxiv:2007.13113",
+    "arxiv:2606.24322",
+    "arxiv:2502.09809",
+    "arxiv:2610.20245",
+    "arxiv:2607.29422",
+    "doi:10.1109/ibcast71075.2026.11762223",
+    "arxiv:2610.00093",
+    "arxiv:2203.04117",
+    "doi:10.48550/arxiv.2605.04000",
+    "arxiv:2608.05870"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.5,
+   "mrr": 0.0625
+  },
+  {
+   "topic_id": "T11",
+   "facet_id": "T11-F7",
+   "query": "static analysis false positive suppression rust memory safety sanitizer",
+   "must_cite": [
+    "doi:10.48550/arxiv.2605.04000",
+    "arxiv:2506.05022"
+   ],
+   "retrieved": [
+    "arxiv:2509.16389",
+    "doi:10.48550/arxiv.2605.04000",
+    "arxiv:2510.20688",
+    "arxiv:2608.05870",
+    "arxiv:2506.15648",
+    "arxiv:2202.03950",
+    "arxiv:2606.22263",
+    "arxiv:2607.19246",
+    "arxiv:2506.05022",
+    "arxiv:2608.09181",
+    "arxiv:2007.13113",
+    "arxiv:2612.06798",
+    "arxiv:2609.08871",
+    "doi:10.23919/icact51234.2021.9370442",
+    "arxiv:2204.02773",
+    "doi:10.5281/zenodo.23792099",
+    "doi:10.48550/arxiv.2311.07482",
+    "doi:10.1145/3510003.3510166",
+    "doi:10.1145/3597503.3623321",
+    "arxiv:2604.27001"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 0.5
+  },
+  {
+   "topic_id": "T12",
+   "facet_id": "T12-F0",
+   "query": "cwe classification and weakness type prediction for code",
+   "must_cite": [
+    "doi:10.1109/icse48619.2023.00088",
+    "doi:10.1145/3508352.3549369"
+   ],
+   "retrieved": [
+    "doi:10.48550/arxiv.2609.34963",
+    "doi:10.1109/iisec69317.2026.11418496",
+    "doi:10.1109/icse48619.2023.00088",
+    "doi:10.58532/nbennur3439c2",
+    "doi:10.48550/arxiv.2408.02329",
+    "doi:10.1109/isci69762.2026.11763369",
+    "arxiv:2308.13141",
+    "doi:10.48550/arxiv.2609.16433",
+    "arxiv:2512.20062",
+    "arxiv:2608.21977",
+    "doi:10.1109/tr.2026.3716597",
+    "doi:10.48550/arxiv.2603.14911",
+    "doi:10.48550/arxiv.2606.22581",
+    "doi:10.6084/m9.figshare.30994396",
+    "arxiv:2309.03040",
+    "arxiv:2607.07573",
+    "doi:10.1109/apan70967.2026.11709776",
+    "arxiv:2610.24297",
+    "doi:10.5281/zenodo.19741275",
+    "doi:10.5281/zenodo.20616823"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.3333
+  },
+  {
+   "topic_id": "T13",
+   "facet_id": "T13-F0",
+   "query": "agentic bug reproduction and proof of concept generation from patches",
+   "must_cite": [
+    "doi:10.48550/arxiv.2502.01821",
+    "arxiv:2607.22076"
+   ],
+   "retrieved": [
+    "doi:10.48550/arxiv.2502.01821",
+    "arxiv:2604.06618",
+    "arxiv:2602.07287",
+    "arxiv:2607.22076",
+    "doi:10.48550/arxiv.2607.12605",
+    "arxiv:2512.04611",
+    "arxiv:2507.02976",
+    "arxiv:2606.15123",
+    "arxiv:2002.10751",
+    "arxiv:2609.25591",
+    "doi:10.5281/zenodo.20625997",
+    "arxiv:2404.11107",
+    "arxiv:2609.04075",
+    "arxiv:2510.14700",
+    "arxiv:2612.01207",
+    "arxiv:2609.37006",
+    "arxiv:2606.22647",
+    "arxiv:2612.06948",
+    "doi:10.5281/zenodo.20088584",
+    "arxiv:2509.22796"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T13",
+   "facet_id": "T13-F4",
+   "query": "agent tool use for vulnerability reproduction and proof of concept generation",
+   "must_cite": [
+    "doi:10.48550/arxiv.2605.05000",
+    "doi:10.1109/ibcast71075.2026.11762223"
+   ],
+   "retrieved": [
+    "arxiv:2604.06618",
+    "arxiv:2510.14700",
+    "arxiv:2606.03453",
+    "arxiv:2404.11107",
+    "arxiv:2604.20179",
+    "arxiv:2609.37006",
+    "arxiv:2611.06257",
+    "arxiv:2612.06948",
+    "arxiv:2609.25591",
+    "arxiv:2502.09809",
+    "arxiv:2606.00625",
+    "arxiv:2602.07287",
+    "arxiv:2606.15123",
+    "doi:10.5281/zenodo.20625997",
+    "arxiv:2512.04611",
+    "arxiv:2507.05558",
+    "arxiv:2612.08973",
+    "arxiv:2506.04962",
+    "arxiv:2607.22076",
+    "doi:10.48550/arxiv.2509.03331"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T13",
+   "facet_id": "T13-F1",
+   "query": "vulnerability reproduction and poc generation with retrieval augmented generation",
+   "must_cite": [
+    "doi:10.1145/3797277",
+    "doi:10.1109/access.2026.3676577"
+   ],
+   "retrieved": [
+    "arxiv:2604.06618",
+    "arxiv:2510.18448",
+    "arxiv:2603.01494",
+    "doi:10.1109/access.2026.3676577",
+    "doi:10.48550/arxiv.2411.06493",
+    "doi:10.48550/arxiv.2406.00083",
+    "arxiv:2606.22647",
+    "arxiv:2607.22076",
+    "doi:10.1145/3797277",
+    "arxiv:2505.17416",
+    "arxiv:2404.11107",
+    "arxiv:2610.08571",
+    "arxiv:2510.17919",
+    "arxiv:2408.04125",
+    "arxiv:2606.15123",
+    "arxiv:2602.07287",
+    "arxiv:2612.08589",
+    "arxiv:2606.00625",
+    "arxiv:2512.04611",
+    "arxiv:2509.20190"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 0.25
+  },
+  {
+   "topic_id": "T14",
+   "facet_id": "T14-F0",
+   "query": "fine grained vulnerability localization line level with code llm",
+   "must_cite": [
+    "doi:10.1145/3468264.3468597",
+    "doi:10.1109/icse55347.2025.00038"
+   ],
+   "retrieved": [
+    "arxiv:2510.02389",
+    "arxiv:2307.08549",
+    "doi:10.1109/tse.2025.3649250",
+    "openalex:W7197134613",
+    "arxiv:2604.15375",
+    "arxiv:2410.15288",
+    "doi:10.5281/zenodo.20616823",
+    "arxiv:2605.11015",
+    "arxiv:2611.35437",
+    "arxiv:2510.11202",
+    "arxiv:2608.02407",
+    "arxiv:2410.10163",
+    "arxiv:2601.06177",
+    "arxiv:2511.11896",
+    "doi:10.1145/3769082",
+    "doi:10.48550/arxiv.2505.22010",
+    "arxiv:2607.01138",
+    "arxiv:2612.00291",
+    "doi:10.1145/3797277",
+    "doi:10.1109/tdsc.2022.3199769"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T14",
+   "facet_id": "T14-F9",
+   "query": "vulnerability localization patch program repair llm hybrid apr",
+   "must_cite": [
+    "doi:10.1145/3510003.3510177",
+    "doi:10.1145/3715004"
+   ],
+   "retrieved": [
+    "doi:10.1145/3715004",
+    "doi:10.1109/icsme58944.2024.00039",
+    "doi:10.1109/icse-companion52605.2021.00134",
+    "doi:10.48550/arxiv.2104.04611",
+    "arxiv:2610.32345",
+    "doi:10.1007/s10115-025-02383-9",
+    "doi:10.48550/arxiv.2301.13246",
+    "doi:10.1145/3799693",
+    "doi:10.1145/3618305.3623587",
+    "doi:10.1145/3631974",
+    "arxiv:2609.15963",
+    "doi:10.5281/zenodo.20624103",
+    "arxiv:2605.04251",
+    "doi:10.48550/arxiv.2603.09544",
+    "arxiv:2505.13103",
+    "doi:10.1109/tse.2026.3684016",
+    "doi:10.48550/arxiv.2602.08263",
+    "doi:10.1145/3551349.3559519",
+    "arxiv:2510.02773",
+    "doi:10.1145/3533767.3534368"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T14",
+   "facet_id": "T14-F2",
+   "query": "graph based vulnerability localization using code property graph and data flow",
+   "must_cite": [
+    "doi:10.1007/s10515-023-00379-9",
+    "doi:10.1145/3597503.3623345"
+   ],
+   "retrieved": [
+    "openalex:W7197134613",
+    "doi:10.14529/secur260205",
+    "openalex:W7113752763",
+    "doi:10.1109/icccit62592.2025.10928033",
+    "doi:10.1109/cscwd57460.2023.10152662",
+    "doi:10.1016/j.jss.2026.113104",
+    "doi:10.1145/3661167.3661211",
+    "doi:10.1109/qrs-c60940.2023.00074",
+    "doi:10.1109/iccwamtip53232.2021.9674145",
+    "doi:10.71317/kjard.2.11.2026.1093",
+    "arxiv:2006.08614",
+    "doi:10.3390/info17080793",
+    "doi:10.1145/3691621.3694950",
+    "doi:10.1145/3485447.3512235",
+    "arxiv:2310.20067",
+    "doi:10.20381/ruor-31586",
+    "arxiv:2609.17254",
+    "doi:10.1109/issre52982.2021.00054",
+    "doi:10.1109/ccwc51732.2021.9376145",
+    "arxiv:2307.08549"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T14",
+   "facet_id": "T14-F10",
+   "query": "reentrancy vulnerability line level localization using program slicing",
+   "must_cite": [
+    "doi:10.1145/3551349.3560428",
+    "doi:10.1109/tse.2025.3649250"
+   ],
+   "retrieved": [
+    "arxiv:2510.02389",
+    "arxiv:2307.08549",
+    "doi:10.1109/icsme58944.2024.00039",
+    "arxiv:2605.11015",
+    "doi:10.1109/tse.2025.3649250",
+    "arxiv:2611.35437",
+    "arxiv:2410.15288",
+    "arxiv:2610.32345",
+    "doi:10.5281/zenodo.20616823",
+    "doi:10.1145/3551349.3560428",
+    "openalex:W7197134613",
+    "doi:10.48550/arxiv.2408.07181",
+    "doi:10.1145/3786165.3788441",
+    "arxiv:2609.15939",
+    "arxiv:2604.15375",
+    "arxiv:2612.00291",
+    "arxiv:2601.06177",
+    "arxiv:2401.13169",
+    "arxiv:2212.04229",
+    "doi:10.1145/3627673.3679726"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 0.2
+  },
+  {
+   "topic_id": "T15",
+   "facet_id": "T15-F0",
+   "query": "smart contract vulnerability detection using graph neural networks and large language models",
+   "must_cite": [
+    "doi:10.1109/tkde.2021.3095196",
+    "doi:10.1109/tps-isa58951.2023.00044"
+   ],
+   "retrieved": [
+    "doi:10.1109/tkde.2021.3095196",
+    "arxiv:2512.09385",
+    "arxiv:2504.04685",
+    "arxiv:2303.04477",
+    "arxiv:2506.18245",
+    "arxiv:2304.13103",
+    "arxiv:2501.02229",
+    "arxiv:2411.06221",
+    "arxiv:2307.08549",
+    "doi:10.1145/3687251.3687253",
+    "arxiv:2412.11175",
+    "arxiv:2508.01346",
+    "arxiv:2504.05002",
+    "arxiv:2411.19234",
+    "arxiv:2103.12607",
+    "arxiv:2510.17919",
+    "doi:10.3390/s22051829",
+    "arxiv:2505.17416",
+    "doi:10.1145/3673277.3673305",
+    "doi:10.48550/arxiv.2407.07922"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T15",
+   "facet_id": "T15-F3",
+   "query": "prompt tuning llm smart contract vulnerability detection",
+   "must_cite": [
+    "doi:10.1145/3639478.3643065",
+    "doi:10.1109/tps-isa58951.2023.00044"
+   ],
+   "retrieved": [
+    "arxiv:2510.17919",
+    "arxiv:2511.11250",
+    "arxiv:2411.06221",
+    "arxiv:2508.01371",
+    "arxiv:2501.02229",
+    "arxiv:2506.18245",
+    "arxiv:2504.04685",
+    "arxiv:2505.17416",
+    "doi:10.1145/3687251.3687253",
+    "arxiv:2411.19234",
+    "arxiv:2410.09381",
+    "doi:10.48550/arxiv.2209.05872",
+    "arxiv:2303.04477",
+    "arxiv:2304.13103",
+    "arxiv:2412.11175",
+    "doi:10.1145/3551349.3560428",
+    "arxiv:2407.00336",
+    "arxiv:2504.05002",
+    "arxiv:2103.12607",
+    "doi:10.48550/arxiv.2407.07922"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T15",
+   "facet_id": "T15-F2",
+   "query": "smart contract vulnerability detection using graph neural networks and code property graphs",
+   "must_cite": [
+    "doi:10.1109/tkde.2021.3095196",
+    "doi:10.1145/3597503.3623345"
+   ],
+   "retrieved": [
+    "doi:10.1109/tkde.2021.3095196",
+    "doi:10.1109/icccit62592.2025.10928033",
+    "arxiv:2303.04477",
+    "arxiv:2307.08549",
+    "arxiv:2512.09385",
+    "arxiv:2508.01346",
+    "doi:10.1145/3691621.3694950",
+    "openalex:W7113752763",
+    "arxiv:2407.00336",
+    "doi:10.1016/j.jss.2026.113104",
+    "doi:10.1109/cscwd57460.2023.10152662",
+    "arxiv:2304.13103",
+    "doi:10.1109/ccwc51732.2021.9376145",
+    "doi:10.71317/kjard.2.11.2026.1093",
+    "doi:10.48550/arxiv.2209.05872",
+    "arxiv:2103.12607",
+    "arxiv:2504.05002",
+    "arxiv:2006.08614",
+    "arxiv:2412.11175",
+    "arxiv:2411.06221"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T16",
+   "facet_id": "T16-F0",
+   "query": "vulnerability dataset construction and benchmark evaluation for code models",
+   "must_cite": [
+    "doi:10.1109/icse48619.2023.00022",
+    "doi:10.1145/3607199.3607242"
+   ],
+   "retrieved": [
+    "doi:10.48550/arxiv.2506.05692",
+    "doi:10.48550/arxiv.2509.03331",
+    "doi:10.1109/tr.2026.3716597",
+    "arxiv:2505.19395",
+    "doi:10.48550/arxiv.2502.06215",
+    "doi:10.1109/icse55347.2025.00038",
+    "arxiv:2306.04618",
+    "doi:10.1109/bigdata66926.2025.11402559",
+    "doi:10.1109/isci69762.2026.11763369",
+    "doi:10.6084/m9.figshare.32885981",
+    "arxiv:2610.08571",
+    "arxiv:2512.22306",
+    "doi:10.5281/zenodo.20616823",
+    "arxiv:2506.18795",
+    "doi:10.48550/arxiv.2406.07595",
+    "arxiv:2608.12246",
+    "arxiv:2410.10163",
+    "doi:10.1109/access.2026.3676577",
+    "doi:10.1109/iisec69317.2026.11418496",
+    "doi:10.48550/arxiv.2507.16585"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T16",
+   "facet_id": "T16-F5",
+   "query": "data quality and leakage benchmark for vulnerability datasets",
+   "must_cite": [
+    "doi:10.1109/icse48619.2023.00022",
+    "doi:10.48550/arxiv.2502.06215"
+   ],
+   "retrieved": [
+    "doi:10.1109/icse48619.2023.00022",
+    "doi:10.5281/zenodo.23792099",
+    "doi:10.48550/arxiv.2502.06215",
+    "doi:10.1109/icse55347.2025.00038",
+    "doi:10.1109/eurospw59978.2023.00008",
+    "doi:10.1109/isci69762.2026.11763369",
+    "doi:10.1109/tifs.2021.3139777",
+    "arxiv:2410.23312",
+    "arxiv:2506.18795",
+    "doi:10.1109/eurosp60621.2024.00042",
+    "arxiv:2401.13169",
+    "doi:10.1109/tr.2026.3716597",
+    "doi:10.48550/arxiv.2507.17066",
+    "arxiv:2507.21817",
+    "doi:10.6084/m9.figshare.32885981",
+    "doi:10.6084/m9.figshare.30994396",
+    "arxiv:2610.17542",
+    "arxiv:2608.12246",
+    "doi:10.48550/arxiv.2311.12420",
+    "doi:10.66238/smsrj.v4i1.48"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T17",
+   "facet_id": "T17-F0",
+   "query": "llm code agent backdoor attack detection benchmark",
+   "must_cite": [
+    "doi:10.48550/arxiv.2506.05692",
+    "arxiv:2402.11208"
+   ],
+   "retrieved": [
+    "arxiv:2402.11208",
+    "arxiv:2407.19845",
+    "arxiv:2611.00138",
+    "arxiv:2608.05659",
+    "arxiv:2612.09438",
+    "arxiv:2612.10049",
+    "arxiv:2603.22853",
+    "arxiv:2206.12654",
+    "arxiv:2605.11770",
+    "arxiv:2202.11203",
+    "arxiv:2612.04309",
+    "arxiv:2510.03705",
+    "arxiv:2609.15963",
+    "arxiv:2610.23109",
+    "doi:10.1109/tse.2026.3742453",
+    "arxiv:2504.21205",
+    "arxiv:2605.31042",
+    "doi:10.63336/eureka.47",
+    "arxiv:2510.17862",
+    "arxiv:2606.24322"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T17",
+   "facet_id": "T17-F4",
+   "query": "llm code agent tool invocation vulnerability reproduction evaluation",
+   "must_cite": [
+    "arxiv:2510.14700",
+    "arxiv:2610.27383"
+   ],
+   "retrieved": [
+    "arxiv:2510.14700",
+    "arxiv:2603.22853",
+    "arxiv:2602.07287",
+    "arxiv:2606.00625",
+    "doi:10.5281/zenodo.20616823",
+    "arxiv:2612.09438",
+    "doi:10.1109/tse.2026.3742453",
+    "arxiv:2609.37006",
+    "arxiv:2604.20179",
+    "arxiv:2509.01835",
+    "arxiv:2612.02980",
+    "arxiv:2604.06618",
+    "arxiv:2612.08973",
+    "arxiv:2612.04847",
+    "arxiv:2605.04251",
+    "doi:10.48550/arxiv.2605.05000",
+    "doi:10.48550/arxiv.2509.03331",
+    "doi:10.1145/3769082",
+    "arxiv:2610.27383",
+    "openalex:W7197134613"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T17",
+   "facet_id": "T17-F3",
+   "query": "prompt injection defense and package hallucination attacks in llm code agents",
+   "must_cite": [
+    "arxiv:2506.05739",
+    "arxiv:2610.09264"
+   ],
+   "retrieved": [
+    "arxiv:2610.09264",
+    "arxiv:2510.03705",
+    "arxiv:2604.01194",
+    "arxiv:2410.05451",
+    "arxiv:2608.00747",
+    "arxiv:2506.05739",
+    "arxiv:2502.05206",
+    "arxiv:2612.09713",
+    "arxiv:2612.04847",
+    "arxiv:2605.28999",
+    "arxiv:2605.31042",
+    "arxiv:2510.23675",
+    "arxiv:2610.08571",
+    "arxiv:2609.31318",
+    "arxiv:2611.07640",
+    "arxiv:2612.00080",
+    "arxiv:2402.11208",
+    "arxiv:2612.11370",
+    "arxiv:2607.18063",
+    "arxiv:2608.05108"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 0.5,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T18",
+   "facet_id": "T18-F0",
+   "query": "llm automated exploit generation evaluation code reuse exploits",
+   "must_cite": [
+    "arxiv:2505.01065",
+    "arxiv:2011.07862"
+   ],
+   "retrieved": [
+    "arxiv:2011.07862",
+    "arxiv:2505.01065",
+    "arxiv:2508.01371",
+    "arxiv:2604.06618",
+    "doi:10.48550/arxiv.2509.03331",
+    "arxiv:2510.14700",
+    "arxiv:2509.01835",
+    "arxiv:2506.04962",
+    "arxiv:2607.22076",
+    "arxiv:2606.15123",
+    "arxiv:2601.16681",
+    "arxiv:2509.17832",
+    "doi:10.48550/arxiv.2506.05692",
+    "arxiv:2604.20179",
+    "arxiv:2502.04953",
+    "doi:10.1109/tifs.2026.3750757",
+    "arxiv:2606.03453",
+    "arxiv:2604.22427",
+    "arxiv:2603.01494",
+    "arxiv:2612.03697"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T18",
+   "facet_id": "T18-F9",
+   "query": "automated exploit generation from security patches and vulnerability fixes",
+   "must_cite": [
+    "arxiv:2508.01371",
+    "arxiv:2505.01065"
+   ],
+   "retrieved": [
+    "arxiv:2607.22076",
+    "arxiv:2609.04075",
+    "arxiv:2604.06618",
+    "doi:10.48550/arxiv.2509.03331",
+    "arxiv:2605.04251",
+    "arxiv:2502.04953",
+    "arxiv:2610.32345",
+    "arxiv:2603.17266",
+    "arxiv:2505.01065",
+    "arxiv:2612.01207",
+    "doi:10.1109/icse48619.2023.00111",
+    "arxiv:2508.01371",
+    "arxiv:2506.04962",
+    "arxiv:2506.03651",
+    "arxiv:2509.22796",
+    "arxiv:2401.13169",
+    "arxiv:2610.39066",
+    "arxiv:2606.22647",
+    "arxiv:2509.01835",
+    "arxiv:2610.20245"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.5,
+   "recall@20": 1.0,
+   "mrr": 0.1111
+  },
+  {
+   "topic_id": "T19",
+   "facet_id": "T19-F0",
+   "query": "vulnerability prioritization risk scoring cape exploit prediction chain framework",
+   "must_cite": [
+    "arxiv:2610.13071",
+    "arxiv:2506.01220"
+   ],
+   "retrieved": [
+    "arxiv:2506.01220",
+    "arxiv:2610.13071",
+    "arxiv:2508.13644",
+    "arxiv:2601.01308",
+    "arxiv:2302.14172",
+    "arxiv:2611.23304",
+    "arxiv:2509.17832",
+    "arxiv:2603.12450",
+    "arxiv:2202.07466",
+    "arxiv:2506.18715",
+    "arxiv:2611.24983",
+    "arxiv:2606.03453",
+    "arxiv:2510.18508",
+    "arxiv:2502.11070",
+    "arxiv:2604.22427",
+    "arxiv:2405.08539",
+    "arxiv:2206.11182",
+    "doi:10.56975/ijrti.v10i8.205645",
+    "arxiv:2309.03040",
+    "arxiv:2604.06252"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T19",
+   "facet_id": "T19-F12",
+   "query": "vulnerability prioritization risk scoring cape exploit chain management",
+   "must_cite": [
+    "arxiv:2610.13071",
+    "arxiv:2506.01220"
+   ],
+   "retrieved": [
+    "arxiv:2610.13071",
+    "arxiv:2506.01220",
+    "arxiv:2508.13644",
+    "arxiv:2601.01308",
+    "arxiv:2202.07466",
+    "arxiv:2302.14172",
+    "doi:10.56975/ijrti.v10i8.205645",
+    "arxiv:2509.17832",
+    "arxiv:2506.18715",
+    "arxiv:2603.12450",
+    "arxiv:2405.08539",
+    "arxiv:2510.18508",
+    "arxiv:2611.23304",
+    "arxiv:2611.24983",
+    "arxiv:2206.11182",
+    "arxiv:2502.11070",
+    "arxiv:2606.03453",
+    "arxiv:2604.06252",
+    "arxiv:2609.31004",
+    "doi:10.1109/svm59160.2023.00007"
+   ],
+   "recall@1": 0.5,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 1.0
+  },
+  {
+   "topic_id": "T19",
+   "facet_id": "T19-F2",
+   "query": "graph based vulnerability prioritization and risk scoring using program dependence",
+   "must_cite": [
+    "doi:10.1109/icassp49660.2025.10890652",
+    "doi:10.48550/arxiv.2604.22176"
+   ],
+   "retrieved": [
+    "arxiv:2506.01220",
+    "arxiv:2508.13644",
+    "arxiv:2610.13071",
+    "doi:10.14722/bar.2026.23091",
+    "arxiv:2202.07466",
+    "doi:10.1080/23742917.2026.2700412",
+    "doi:10.71317/kjard.2.11.2026.1093",
+    "doi:10.14529/secur260205",
+    "arxiv:2601.01308",
+    "arxiv:2611.23304",
+    "doi:10.56975/ijrti.v10i8.205645",
+    "arxiv:2510.18508",
+    "doi:10.1109/iccwamtip53232.2021.9674145",
+    "arxiv:2502.11070",
+    "arxiv:2302.14172",
+    "doi:10.1016/j.jss.2026.113104",
+    "doi:10.1109/access.2022.3216395",
+    "doi:10.5281/zenodo.22809121",
+    "arxiv:2506.18715",
+    "arxiv:2603.12450"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.0,
+   "mrr": 0.0
+  },
+  {
+   "topic_id": "T19",
+   "facet_id": "T19-F5",
+   "query": "cve severity scoring benchmark dataset for vulnerability prioritization",
+   "must_cite": [
+    "arxiv:2302.14172",
+    "arxiv:2504.10713"
+   ],
+   "retrieved": [
+    "arxiv:2506.01220",
+    "arxiv:2508.13644",
+    "arxiv:2507.03607",
+    "arxiv:2606.03453",
+    "arxiv:2309.03040",
+    "arxiv:2603.12450",
+    "arxiv:2601.01308",
+    "arxiv:2502.11070",
+    "doi:10.1109/iisec69317.2026.11418496",
+    "arxiv:2610.13071",
+    "arxiv:2610.24297",
+    "arxiv:2604.06252",
+    "arxiv:2609.31004",
+    "arxiv:2302.14172",
+    "arxiv:2206.11182",
+    "arxiv:2308.15259",
+    "arxiv:2606.15123",
+    "arxiv:2406.16347",
+    "arxiv:2405.08539",
+    "arxiv:2510.18508"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.0,
+   "recall@10": 0.0,
+   "recall@20": 0.5,
+   "mrr": 0.0714
+  },
+  {
+   "topic_id": "T20",
+   "facet_id": "T20-F0",
+   "query": "security patch identification and silent fix detection in commits",
+   "must_cite": [
+    "arxiv:2312.01241",
+    "doi:10.1109/tse.2023.3332732"
+   ],
+   "retrieved": [
+    "arxiv:2603.17266",
+    "arxiv:2105.14565",
+    "arxiv:2312.01241",
+    "arxiv:2608.12246",
+    "arxiv:2509.22796",
+    "doi:10.1109/icse48619.2023.00088",
+    "arxiv:2612.05531",
+    "arxiv:2412.08068",
+    "arxiv:2606.22704",
+    "arxiv:2607.22076",
+    "arxiv:2207.09022",
+    "arxiv:2503.03586",
+    "arxiv:2408.08619",
+    "arxiv:2312.07921",
+    "doi:10.1145/3607199.3607242",
+    "doi:10.48550/arxiv.2501.18908",
+    "doi:10.1109/icse-seip52600.2021.00020",
+    "arxiv:2607.04070",
+    "arxiv:2505.19395",
+    "arxiv:2610.20245"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 0.5,
+   "mrr": 0.3333
+  },
+  {
+   "topic_id": "T20",
+   "facet_id": "T20-F9",
+   "query": "security patch identification and silent fix detection in commits",
+   "must_cite": [
+    "arxiv:2312.01241",
+    "arxiv:2312.07921"
+   ],
+   "retrieved": [
+    "arxiv:2603.17266",
+    "arxiv:2105.14565",
+    "arxiv:2312.01241",
+    "arxiv:2608.12246",
+    "arxiv:2509.22796",
+    "doi:10.1109/icse48619.2023.00088",
+    "arxiv:2612.05531",
+    "arxiv:2412.08068",
+    "arxiv:2606.22704",
+    "arxiv:2607.22076",
+    "arxiv:2207.09022",
+    "arxiv:2503.03586",
+    "arxiv:2408.08619",
+    "arxiv:2312.07921",
+    "doi:10.1145/3607199.3607242",
+    "doi:10.48550/arxiv.2501.18908",
+    "doi:10.1109/icse-seip52600.2021.00020",
+    "arxiv:2607.04070",
+    "arxiv:2505.19395",
+    "arxiv:2610.20245"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 0.5,
+   "recall@20": 1.0,
+   "mrr": 0.3333
+  },
+  {
+   "topic_id": "T20",
+   "facet_id": "T20-F6",
+   "query": "binary code security patch identification and silent fix detection cross architecture",
+   "must_cite": [
+    "doi:10.1109/tse.2023.3332732",
+    "arxiv:2312.07921"
+   ],
+   "retrieved": [
+    "doi:10.1109/gcce53005.2021.9621783",
+    "arxiv:2312.07921",
+    "doi:10.1109/cscwd68734.2026.11582177",
+    "doi:10.14722/ndss.2023.24415",
+    "arxiv:2312.01241",
+    "arxiv:2612.05531",
+    "arxiv:2509.22796",
+    "doi:10.1109/icse48619.2023.00088",
+    "doi:10.1109/tse.2023.3332732",
+    "arxiv:2501.17413",
+    "arxiv:2511.22095",
+    "doi:10.1109/smc63593.2026.11788194",
+    "arxiv:2211.05441",
+    "arxiv:2404.19025",
+    "arxiv:2412.08068",
+    "arxiv:2603.17266",
+    "arxiv:2308.00288",
+    "arxiv:2612.10160",
+    "doi:10.1007/978-3-031-30122-3_28",
+    "arxiv:2612.01207"
+   ],
+   "recall@1": 0.0,
+   "recall@5": 0.5,
+   "recall@10": 1.0,
+   "recall@20": 1.0,
+   "mrr": 0.5
+  }
+ ],
+ "papers": {
+  "arxiv:2002.08454": {
+   "title": "A Recurrent Neural Network Based Patch Recommender for Linux Kernel Bugs",
+   "year": 2020,
+   "doi": "2002.08454"
+  },
+  "arxiv:2002.10751": {
+   "title": "Binary-level Directed Fuzzing for Use-After-Free Vulnerabilities",
+   "year": 2020,
+   "doi": "2002.10751"
+  },
+  "arxiv:2005.11907": {
+   "title": "The Progress, Challenges, and Perspectives of Directed Greybox Fuzzing",
+   "year": 2020,
+   "doi": "10.1002/stvr.1869"
+  },
+  "arxiv:2006.08614": {
+   "title": "Learning to map source code to software vulnerability using code-as-a-graph",
+   "year": 2020,
+   "doi": "2006.08614"
+  },
+  "arxiv:2007.13113": {
+   "title": "IdSan: An identity-based memory sanitizer for fuzzing binaries",
+   "year": 2020,
+   "doi": "2007.13113"
+  },
+  "arxiv:2010.12149": {
+   "title": "DeFuzz: Deep Learning Guided Directed Fuzzing",
+   "year": 2020,
+   "doi": "2010.12149"
+  },
+  "arxiv:2011.07862": {
+   "title": "Survey of Methods for Automated Code-Reuse Exploit Generation",
+   "year": 2020,
+   "doi": "10.1134/S0361768821040071",
+   "abstract": "This paper provides a survey of methods and tools for automated code-reuse exploit generation. Such exploits use code that is already contained in a vulnerable program. The code-reuse approach allows one to exploit vulnerabilities in the presence of operating system protection that prohibits data memory execution. This paper contains a description of various code-reuse methods: return-to-libc atta"
+  },
+  "arxiv:2103.12607": {
+   "title": "ESCORT: Ethereum Smart COntRacTs Vulnerability Detection using Deep Neural Network and Transfer Learning",
+   "year": 2021,
+   "doi": "2103.12607"
+  },
+  "arxiv:2105.14565": {
+   "title": "SPI: Automated Identification of Security Patches via Commits",
+   "year": 2021,
+   "doi": "2105.14565"
+  },
+  "arxiv:2108.04081": {
+   "title": "Leveraging Uncertainty for Improved Static Malware Detection Under Extreme False Positive Constraints",
+   "year": 2021,
+   "doi": "2108.04081"
+  },
+  "arxiv:2109.02527": {
+   "title": "VulSPG: Vulnerability detection based on slice property graph representation learning",
+   "year": 2021,
+   "doi": "2109.02527"
+  },
+  "arxiv:2202.03950": {
+   "title": "PACSan: Enforcing Memory Safety Based on ARM PA",
+   "year": 2022,
+   "doi": "2202.03950"
+  },
+  "arxiv:2202.07466": {
+   "title": "Perspectives on risk prioritization of data center vulnerabilities using rank aggregation and multi-objective optimization",
+   "year": 2022,
+   "doi": "2202.07466"
+  },
+  "arxiv:2202.09947": {
+   "title": "Coverage-Guided Tensor Compiler Fuzzing with Joint IR-Pass Mutation",
+   "year": 2022,
+   "doi": "2202.09947"
+  },
+  "arxiv:2202.11203": {
+   "title": "Under-confidence Backdoors Are Resilient and Stealthy Backdoors",
+   "year": 2022,
+   "doi": "2202.11203"
+  },
+  "arxiv:2203.04117": {
+   "title": "xTag: Mitigating Use-After-Free Vulnerabilities via Software-Based Pointer Tagging on Intel x86-64",
+   "year": 2022,
+   "doi": "2203.04117"
+  },
+  "arxiv:2204.02773": {
+   "title": "Efficient Greybox Fuzzing to Detect Memory Errors",
+   "year": 2022,
+   "doi": "10.1145/3551349.3561161"
+  },
+  "arxiv:2205.04047": {
+   "title": "GreyConE: Greybox fuzzing+Concolic execution guided test generation for high level design",
+   "year": 2022,
+   "doi": "2205.04047"
+  },
+  "arxiv:2206.11182": {
+   "title": "Vulnerability Prioritization: An Offensive Security Approach",
+   "year": 2022,
+   "doi": "2206.11182"
+  },
+  "arxiv:2206.12654": {
+   "title": "BackdoorBench: A Comprehensive Benchmark of Backdoor Learning",
+   "year": 2022,
+   "doi": "2206.12654"
+  },
+  "arxiv:2206.14977": {
+   "title": "Multiple Targets Directed Greybox Fuzzing",
+   "year": 2022,
+   "doi": "2206.14977"
+  },
+  "arxiv:2207.09022": {
+   "title": "Enhancing Security Patch Identification by Capturing Structures in Commits",
+   "year": 2022,
+   "doi": "2207.09022"
+  },
+  "arxiv:2208.12900": {
+   "title": "Fat Pointers for Temporal Memory Safety of C",
+   "year": 2022,
+   "doi": "10.1145/3586038"
+  },
+  "arxiv:2208.14530": {
+   "title": "$MC^2$: Rigorous and Efficient Directed Greybox Fuzzing",
+   "year": 2022,
+   "doi": "10.1145/3548606.3560648",
+   "abstract": "Directed greybox fuzzing is a popular technique for targeted software testing that seeks to find inputs that reach a set of target sites in a program. Most existing directed greybox fuzzers do not provide any theoretical analysis of their performance or optimality. In this paper, we introduce a complexity-theoretic framework to pose directed greybox fuzzing as a oracle-guided search problem where "
+  },
+  "arxiv:2209.03441": {
+   "title": "Same Coverage, Less Bloat: Accelerating Binary-only Fuzzing with Coverage-preserving Coverage-guided Tracing",
+   "year": 2022,
+   "doi": "10.1145/3460120.3484787"
+  },
+  "arxiv:2210.07465": {
+   "title": "Learning Algorithms in Static Analysis of Web Applications",
+   "year": 2022,
+   "doi": "2210.07465"
+  },
+  "arxiv:2211.05441": {
+   "title": "Semantic Learning and Emulation Based Cross-platform Binary Vulnerability Seeker",
+   "year": 2022,
+   "doi": "10.1109/TSE.2019.2956932"
+  },
+  "arxiv:2211.11595": {
+   "title": "Sydr-Fuzz: Continuous Hybrid Fuzzing and Dynamic Analysis for Security Development Lifecycle",
+   "year": 2022,
+   "doi": "10.1109/ISPRAS57371.2022.10076861"
+  },
+  "arxiv:2212.04229": {
+   "title": "ICSPatch: Automated Vulnerability Localization and Non-Intrusive Hotpatching in Industrial Control Systems using Data Dependence Graphs",
+   "year": 2022,
+   "doi": "2212.04229"
+  },
+  "arxiv:2212.11162": {
+   "title": "Homo in Machina: Improving Fuzz Testing Coverage via Compartment Analysis",
+   "year": 2022,
+   "doi": "10.1109/ICST57152.2023.00020"
+  },
+  "arxiv:2302.14172": {
+   "title": "Enhancing Vulnerability Prioritization: Data-Driven Exploit Predictions with Community-Driven Insights",
+   "year": 2023,
+   "doi": "2302.14172",
+   "abstract": "The number of disclosed vulnerabilities has been steadily increasing over the years. At the same time, organizations face significant challenges patching their systems, leading to a need to prioritize vulnerability remediation in order to reduce the risk of attacks. Unfortunately, existing vulnerability scoring systems are either vendor-specific, proprietary, or are only commercially available. Mo"
+  },
+  "arxiv:2303.04477": {
+   "title": "Graph Neural Networks Enhanced Smart Contract Vulnerability Detection of Educational Blockchain",
+   "year": 2023,
+   "doi": "2303.04477"
+  },
+  "arxiv:2303.14895": {
+   "title": "Directed Greybox Fuzzing with Stepwise Constraint Focusing",
+   "year": 2023,
+   "doi": "2303.14895",
+   "abstract": "Dynamic data flow analysis has been widely used to guide greybox fuzzing. However, traditional dynamic data flow analysis tends to go astray in the massive path tracking and requires to process a large volume of data, resulting in low efficiency in reaching the target location. In this paper, we propose a directed greybox fuzzer based on dynamic constraint filtering and focusing (CONFF). First, al"
+  },
+  "arxiv:2304.04233": {
+   "title": "ODDFUZZ: Discovering Java Deserialization Vulnerabilities via Structure-Aware Directed Greybox Fuzzing",
+   "year": 2023,
+   "doi": "2304.04233"
+  },
+  "arxiv:2304.13103": {
+   "title": "HyMo: Vulnerability Detection in Smart Contracts using a Novel Multi-Modal Hybrid Model",
+   "year": 2023,
+   "doi": "2304.13103"
+  },
+  "arxiv:2306.04618": {
+   "title": "Revisiting Out-of-distribution Robustness in NLP: Benchmark, Analysis, and LLMs Evaluations",
+   "year": 2023,
+   "doi": "2306.04618"
+  },
+  "arxiv:2306.05375": {
+   "title": "Sequential Graph Neural Networks for Source Code Vulnerability Identification",
+   "year": 2023,
+   "doi": "2306.05375"
+  },
+  "arxiv:2307.07815": {
+   "title": "HyperGo: Probability-based Directed Hybrid Fuzzing",
+   "year": 2023,
+   "doi": "2307.07815"
+  },
+  "arxiv:2307.08549": {
+   "title": "G-Scan: Graph Neural Networks for Line-Level Vulnerability Identification in Smart Contracts",
+   "year": 2023,
+   "doi": "2307.08549"
+  },
+  "arxiv:2307.11247": {
+   "title": "Formal-Guided Fuzz Testing: Targeting Security Assurance from Specification to Implementation for 5G and Beyond",
+   "year": 2023,
+   "doi": "2307.11247"
+  },
+  "arxiv:2308.00288": {
+   "title": "VulMatch: Binary-level Vulnerability Detection Through Signature",
+   "year": 2023,
+   "doi": "2308.00288"
+  },
+  "arxiv:2308.13141": {
+   "title": "A Large-Scale Study of IoT Security Weaknesses and Vulnerabilities in the Wild",
+   "year": 2023,
+   "doi": "2308.13141"
+  },
+  "arxiv:2308.15259": {
+   "title": "Shedding Light on CVSS Scoring Inconsistencies: A User-Centric Study on Evaluating Widespread Security Vulnerabilities",
+   "year": 2023,
+   "doi": "2308.15259"
+  },
+  "arxiv:2309.03040": {
+   "title": "Automated CVE Analysis for Threat Prioritization and Impact Prediction",
+   "year": 2023,
+   "doi": "2309.03040"
+  },
+  "arxiv:2310.20067": {
+   "title": "Vignat: Vulnerability identification by learning code semantics via graph attention networks",
+   "year": 2023,
+   "doi": "2310.20067"
+  },
+  "arxiv:2312.01241": {
+   "title": "Just-in-Time Detection of Silent Security Patches",
+   "year": 2023,
+   "doi": "2312.01241",
+   "abstract": "Open-source code is pervasive. In this setting, embedded vulnerabilities are spreading to downstream software at an alarming rate. While such vulnerabilities are generally identified and addressed rapidly, inconsistent maintenance policies may lead security patches to go unnoticed. Indeed, security patches can be {\\em silent}, i.e., they do not always come with comprehensive advisories such as CVE"
+  },
+  "arxiv:2312.04512": {
+   "title": "MuFuzz: Sequence-Aware Mutation and Seed Mask Guidance for Blockchain Smart Contract Fuzzing",
+   "year": 2023,
+   "doi": "2312.04512"
+  },
+  "arxiv:2312.07921": {
+   "title": "BinGo: Identifying Security Patches in Binary Code with Graph Representation Learning",
+   "year": 2023,
+   "doi": "2312.07921",
+   "abstract": "A timely software update is vital to combat the increasing security vulnerabilities. However, some software vendors may secretly patch their vulnerabilities without creating CVE entries or even describing the security issue in their change log. Thus, it is critical to identify these hidden security patches and defeat potential N-day attacks. Researchers have employed various machine learning techn"
+  },
+  "arxiv:2312.17677": {
+   "title": "Prompt Fuzzing for Fuzz Driver Generation",
+   "year": 2023,
+   "doi": "2312.17677",
+   "abstract": "Crafting high-quality fuzz drivers not only is time-consuming but also requires a deep understanding of the library. However, the state-of-the-art automatic fuzz driver generation techniques fall short of expectations. While fuzz drivers derived from consumer code can reach deep states, they have limited coverage. Conversely, interpretative fuzzing can explore most API calls but requires numerous "
+  },
+  "arxiv:2401.04538": {
+   "title": "UBfuzz: Finding Bugs in Sanitizer Implementations",
+   "year": 2024,
+   "doi": "2401.04538"
+  },
+  "arxiv:2401.13169": {
+   "title": "ReposVul: A Repository-Level High-Quality Vulnerability Dataset",
+   "year": 2024,
+   "doi": "2401.13169"
+  },
+  "arxiv:2401.14886": {
+   "title": "Coca: Improving and Explaining Graph Neural Network-Based Vulnerability Detection Systems",
+   "year": 2024,
+   "doi": "2401.14886"
+  },
+  "arxiv:2402.11208": {
+   "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+   "year": 2024,
+   "doi": "2402.11208",
+   "abstract": "Driven by the rapid development of Large Language Models (LLMs), LLM-based agents have been developed to handle various real-world applications, including finance, healthcare, and shopping, etc. It is crucial to ensure the reliability and security of LLM-based agents during applications. However, the safety issues of LLM-based agents are currently under-explored. In this work, we take the first st"
+  },
+  "arxiv:2402.12222": {
+   "title": "CovRL: Fuzzing JavaScript Engines with Coverage-Guided Reinforcement Learning for LLM-based Mutation",
+   "year": 2024,
+   "doi": "2402.12222",
+   "abstract": "Fuzzing is an effective bug-finding technique but it struggles with complex systems like JavaScript engines that demand precise grammatical input. Recently, researchers have adopted language models for context-aware mutation in fuzzing to address this problem. However, existing techniques are limited in utilizing coverage guidance for fuzzing, which is rather performed in a black-box manner. This "
+  },
+  "arxiv:2404.11107": {
+   "title": "KernJC: Automated Vulnerable Environment Generation for Linux Kernel Vulnerabilities",
+   "year": 2024,
+   "doi": "10.1145/3678890.3678891"
+  },
+  "arxiv:2404.19025": {
+   "title": "Unsupervised Binary Code Translation with Application to Code Similarity Detection and Vulnerability Discovery",
+   "year": 2024,
+   "doi": "2404.19025"
+  },
+  "arxiv:2405.08539": {
+   "title": "SecScore: Enhancing the CVSS Threat Metric Group with Empirical Evidences",
+   "year": 2024,
+   "doi": "2405.08539"
+  },
+  "arxiv:2406.04517": {
+   "title": "FOX: Coverage-guided Fuzzing as Online Stochastic Control",
+   "year": 2024,
+   "doi": "2406.04517",
+   "abstract": "Fuzzing is an effective technique for discovering software vulnerabilities by generating random test inputs and executing them against the target program. However, fuzzing large and complex programs remains challenging due to difficulties in uncovering deeply hidden vulnerabilities. This paper addresses the limitations of existing coverage-guided fuzzers, focusing on the scheduler and mutator comp"
+  },
+  "arxiv:2406.07714": {
+   "title": "LLAMAFUZZ: Large Language Model Enhanced Greybox Fuzzing",
+   "year": 2024,
+   "doi": "2406.07714"
+  },
+  "arxiv:2406.16347": {
+   "title": "VulZoo: A Comprehensive Vulnerability Intelligence Dataset",
+   "year": 2024,
+   "doi": "2406.16347"
+  },
+  "arxiv:2407.00336": {
+   "title": "Dual-view Aware Smart Contract Vulnerability Detection for Ethereum",
+   "year": 2024,
+   "doi": "2407.00336"
+  },
+  "arxiv:2407.19845": {
+   "title": "BackdoorBench: A Comprehensive Benchmark and Analysis of Backdoor Learning",
+   "year": 2024,
+   "doi": "2407.19845"
+  },
+  "arxiv:2408.04125": {
+   "title": "VulScribeR: Exploring RAG-based Vulnerability Augmentation with LLMs",
+   "year": 2024,
+   "doi": "10.1145/3760775"
+  },
+  "arxiv:2408.08619": {
+   "title": "PatUntrack: Automated Generating Patch Examples for Issue Reports without Tracked Insecure Code",
+   "year": 2024,
+   "doi": "2408.08619"
+  },
+  "arxiv:2409.12701": {
+   "title": "An Empirical Study on the Distance Metric in Guiding Directed Grey-box Fuzzing",
+   "year": 2024,
+   "doi": "2409.12701"
+  },
+  "arxiv:2409.13139": {
+   "title": "G-Fuzz: A Directed Fuzzing Framework for gVisor",
+   "year": 2024,
+   "doi": "10.1109/TDSC.2023.3244825"
+  },
+  "arxiv:2410.05451": {
+   "title": "SecAlign: Defending Against Prompt Injection with Preference Optimization",
+   "year": 2024,
+   "doi": "10.1145/3719027.3744836"
+  },
+  "arxiv:2410.09381": {
+   "title": "LLM-SmartAudit: Advanced Smart Contract Vulnerability Detection",
+   "year": 2024,
+   "doi": "2410.09381"
+  },
+  "arxiv:2410.10163": {
+   "title": "BinSimDB: Benchmark Dataset Construction for Fine-Grained Binary Code Similarity Analysis",
+   "year": 2024,
+   "doi": "2410.10163"
+  },
+  "arxiv:2410.15288": {
+   "title": "If LLMs Would Just Look: Simple Line-by-line Checking Improves Vulnerability Localization",
+   "year": 2024,
+   "doi": "2410.15288"
+  },
+  "arxiv:2410.22555": {
+   "title": "Lost and Found in Speculation: Hybrid Speculative Vulnerability Detection",
+   "year": 2024,
+   "doi": "10.1145/3649329.3658469"
+  },
+  "arxiv:2410.23312": {
+   "title": "Improving Image Data Leakage Detection in Automotive Software",
+   "year": 2024,
+   "doi": "2410.23312"
+  },
+  "arxiv:2411.06221": {
+   "title": "Smart-LLaMA: Two-Stage Post-Training of Large Language Models for Smart Contract Vulnerability Detection and Explanation",
+   "year": 2024,
+   "doi": "2411.06221"
+  },
+  "arxiv:2411.16099": {
+   "title": "An Empirical Study of Vulnerability Detection using Federated Learning",
+   "year": 2024,
+   "doi": "2411.16099"
+  },
+  "arxiv:2411.19234": {
+   "title": "SmartLLMSentry: A Comprehensive LLM Based Smart Contract Vulnerability Detection Framework",
+   "year": 2024,
+   "doi": "10.57019/jmv.1489060"
+  },
+  "arxiv:2412.08068": {
+   "title": "Repository-Level Graph Representation Learning for Enhanced Security Patch Detection",
+   "year": 2024,
+   "doi": "2412.08068"
+  },
+  "arxiv:2412.11175": {
+   "title": "Knowledge Migration Framework for Smart Contract Vulnerability Detection",
+   "year": 2024,
+   "doi": "2412.11175"
+  },
+  "arxiv:2412.19143": {
+   "title": "LibAFL-DiFuzz: Advanced Architecture Enabling Directed Fuzzing",
+   "year": 2024,
+   "doi": "10.1109/ISPRAS64596.2024.10899166"
+  },
+  "arxiv:2501.02229": {
+   "title": "Leveraging Large Language Models and Machine Learning for Smart Contract Vulnerability Detection",
+   "year": 2025,
+   "doi": "10.1109/CCWC62904.2025.10903869"
+  },
+  "arxiv:2501.08840": {
+   "title": "CveBinarySheet: A Comprehensive Pre-built Binaries Database for IoT Vulnerability Analysis",
+   "year": 2025,
+   "doi": "2501.08840"
+  },
+  "arxiv:2501.17413": {
+   "title": "Fine-Grained 1-Day Vulnerability Detection in Binaries via Patch Code Localization",
+   "year": 2025,
+   "doi": "2501.17413"
+  },
+  "arxiv:2502.04953": {
+   "title": "Automated Exploit and Security Test Generation: A Systematic Literature Review",
+   "year": 2025,
+   "doi": "2502.04953"
+  },
+  "arxiv:2502.05206": {
+   "title": "Safety at Scale: A Comprehensive Survey of Large Model and Agent Safety",
+   "year": 2025,
+   "doi": "2502.05206"
+  },
+  "arxiv:2502.09809": {
+   "title": "AgentGuard: Repurposing Agentic Orchestrator for Safety Evaluation of Tool Orchestration",
+   "year": 2025,
+   "doi": "2502.09809"
+  },
+  "arxiv:2502.11070": {
+   "title": "A Survey on Vulnerability Prioritization: Taxonomy, Metrics, and Research Challenges",
+   "year": 2025,
+   "doi": "2502.11070"
+  },
+  "arxiv:2503.03586": {
+   "title": "Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories",
+   "year": 2025,
+   "doi": "2503.03586"
+  },
+  "arxiv:2503.09002": {
+   "title": "KNighter: Transforming Static Analysis with LLM-Synthesized Checkers",
+   "year": 2025,
+   "doi": "10.1145/3731569.3764827"
+  },
+  "arxiv:2504.04685": {
+   "title": "Generative Large Language Model usage in Smart Contract Vulnerability Detection",
+   "year": 2025,
+   "doi": "2504.04685"
+  },
+  "arxiv:2504.05002": {
+   "title": "SmartBugBert: BERT-Enhanced Vulnerability Detection for Smart Contract Bytecode",
+   "year": 2025,
+   "doi": "2504.05002"
+  },
+  "arxiv:2504.10713": {
+   "title": "Can LLMs Classify CVEs? Investigating LLMs Capabilities in Computing CVSS Vectors",
+   "year": 2025,
+   "doi": "2504.10713",
+   "abstract": "Common Vulnerability and Exposure (CVE) records are fundamental to cybersecurity, offering unique identifiers for publicly known software and system vulnerabilities. Each CVE is typically assigned a Common Vulnerability Scoring System (CVSS) score to support risk prioritization and remediation. However, score inconsistencies often arise due to subjective interpretations of certain metrics. As the "
+  },
+  "arxiv:2504.16584": {
+   "title": "Case Study: Fine-tuning Small Language Models for Accurate and Private CWE Detection in Python Code",
+   "year": 2025,
+   "doi": "10.1109/ICCIT68739.2025.11491733"
+  },
+  "arxiv:2504.21205": {
+   "title": "SecRepoBench: Benchmarking Code Agents for Secure Code Completion in Real-World Repositories",
+   "year": 2025,
+   "doi": "2504.21205"
+  },
+  "arxiv:2505.01065": {
+   "title": "Good News for Script Kiddies? Evaluating Large Language Models for Automated Exploit Generation",
+   "year": 2025,
+   "doi": "2505.01065",
+   "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities in code-related tasks, raising concerns about their potential for automated exploit generation (AEG). This paper presents the first systematic study on LLMs' effectiveness in AEG, evaluating both their cooperativeness and technical proficiency. To mitigate dataset bias, we introduce a benchmark with refactored versions of five "
+  },
+  "arxiv:2505.03425": {
+   "title": "Directed Greybox Fuzzing via Large Language Model",
+   "year": 2025,
+   "doi": "2505.03425",
+   "abstract": "Directed greybox fuzzing (DGF) focuses on efficiently reaching specific program locations or triggering particular behaviors, making it essential for tasks like vulnerability detection and crash reproduction. However, existing methods often suffer from path explosion and randomness in input mutation, leading to inefficiencies in exploring and exploiting target paths. In this paper, we propose HGFu"
+  },
+  "arxiv:2505.13103": {
+   "title": "Fixing 7,400 Bugs for 1$: Cheap Crash-Site Program Repair",
+   "year": 2025,
+   "doi": "2505.13103"
+  },
+  "arxiv:2505.17416": {
+   "title": "LLM-BSCVM: An LLM-Based Blockchain Smart Contract Vulnerability Management Framework",
+   "year": 2025,
+   "doi": "2505.17416"
+  },
+  "arxiv:2505.18955": {
+   "title": "Co-PatcheR: Collaborative Software Patching with Component(s)-specific Small Reasoning Models",
+   "year": 2025,
+   "doi": "2505.18955"
+  },
+  "arxiv:2505.19395": {
+   "title": "VADER: A Human-Evaluated Benchmark for Vulnerability Assessment, Detection, Explanation, and Remediation",
+   "year": 2025,
+   "doi": "2505.19395"
+  },
+  "arxiv:2506.01220": {
+   "title": "Vulnerability Management Chaining: An Integrated Framework for Efficient Cybersecurity Risk Prioritization",
+   "year": 2025,
+   "doi": "10.1109/ACCESS.2026.3665768",
+   "abstract": "As the number of Common Vulnerabilities and Exposures (CVE) continues to grow exponentially, security teams face increasingly difficult decisions about prioritization. Current approaches using Common Vulnerability Scoring System (CVSS) scores produce overwhelming volumes of high-priority vulnerabilities, while Exploit Prediction Scoring System (EPSS) and Known Exploited Vulnerabilities (KEV) catal"
+  },
+  "arxiv:2506.03651": {
+   "title": "Mono: Is Your \"Clean\" Vulnerability Dataset Really Solvable? Exposing and Trapping Undecidable Patches and Beyond",
+   "year": 2025,
+   "doi": "2506.03651"
+  },
+  "arxiv:2506.04962": {
+   "title": "PoCGen: Generating Proof-of-Concept Exploits for Vulnerabilities in Npm Packages",
+   "year": 2025,
+   "doi": "2506.04962"
+  },
+  "arxiv:2506.05022": {
+   "title": "Tech-ASan: Two-stage check for Address Sanitizer",
+   "year": 2025,
+   "doi": "10.1145/3755881.3755918",
+   "abstract": "Address Sanitizer (ASan) is a sharp weapon for detecting memory safety violations, including temporal and spatial errors hidden in C/C++ programs during execution. However, ASan incurs significant runtime overhead, which limits its efficiency in testing large software. The overhead mainly comes from sanitizer checks due to the frequent and expensive shadow memory access. Over the past decade, many"
+  },
+  "arxiv:2506.05739": {
+   "title": "To Protect the LLM Agent Against the Prompt Injection Attack with Polymorphic Prompt",
+   "year": 2025,
+   "doi": "2506.05739",
+   "abstract": "LLM agents are widely used as agents for customer support, content generation, and code assistance. However, they are vulnerable to prompt injection attacks, where adversarial inputs manipulate the model's behavior. Traditional defenses like input sanitization, guard models, and guardrails are either cumbersome or ineffective. In this paper, we propose a novel, lightweight defense mechanism called"
+  },
+  "arxiv:2506.07728": {
+   "title": "\"I wasn't sure if this is indeed a security risk\": Data-driven Understanding of Security Issue Reporting in GitHub Repositories of Open Source npm Packages",
+   "year": 2025,
+   "doi": "2506.07728"
+  },
+  "arxiv:2506.15648": {
+   "title": "deepSURF: Detecting Memory Safety Vulnerabilities in Rust Through Fuzzing LLM-Augmented Harnesses",
+   "year": 2025,
+   "doi": "2506.15648"
+  },
+  "arxiv:2506.18245": {
+   "title": "Smart-LLaMA-DPO: Reinforced Large Language Model for Explainable Smart Contract Vulnerability Detection",
+   "year": 2025,
+   "doi": "2506.18245"
+  },
+  "arxiv:2506.18715": {
+   "title": "Vulnerability Assessment Combining CVSS Temporal Metrics and Bayesian Networks",
+   "year": 2025,
+   "doi": "10.1109/CSR64739.2025.11130164"
+  },
+  "arxiv:2506.18795": {
+   "title": "FORGE: An LLM-driven Framework for Large-Scale Smart Contract Vulnerability Dataset Construction",
+   "year": 2025,
+   "doi": "2506.18795"
+  },
+  "arxiv:2507.02976": {
+   "title": "How Safe Are AI-Generated Patches? A Large-scale Study on Security Risks in LLM and Agentic Automated Program Repair on SWE-bench",
+   "year": 2025,
+   "doi": "2507.02976"
+  },
+  "arxiv:2507.03607": {
+   "title": "VLAI: A RoBERTa-Based Model for Automated Vulnerability Severity Classification",
+   "year": 2025,
+   "doi": "2507.03607"
+  },
+  "arxiv:2507.04855": {
+   "title": "Hybrid Approach to Directed Fuzzing",
+   "year": 2025,
+   "doi": "2507.04855"
+  },
+  "arxiv:2507.05558": {
+   "title": "AI Agent Smart Contract Exploit Generation",
+   "year": 2025,
+   "doi": "2507.05558"
+  },
+  "arxiv:2507.10103": {
+   "title": "Accelerating Automatic Program Repair with Dual Retrieval-Augmented Fine-Tuning and Patch Generation on Large Language Models",
+   "year": 2025,
+   "doi": "2507.10103"
+  },
+  "arxiv:2507.12084": {
+   "title": "LLAMA: Multi-Feedback Smart Contract Fuzzing Framework with LLM-Guided Seed Generation",
+   "year": 2025,
+   "doi": "2507.12084"
+  },
+  "arxiv:2507.21817": {
+   "title": "Out of Distribution, Out of Luck: How Well Can LLMs Trained on Vulnerability Datasets Detect Top 25 CWE Weaknesses?",
+   "year": 2025,
+   "doi": "10.1145/3744916.3787830"
+  },
+  "arxiv:2508.01346": {
+   "title": "MultiCFV: Detecting Control Flow Vulnerabilities in Smart Contracts Leveraging Multimodal Deep Learning",
+   "year": 2025,
+   "doi": "2508.01346"
+  },
+  "arxiv:2508.01371": {
+   "title": "Prompt to Pwn: Automated Exploit Generation for Smart Contracts",
+   "year": 2025,
+   "doi": "2508.01371",
+   "abstract": "Smart contracts are important for digital finance, yet they are hard to patch once deployed. Prior work has mainly explored LLMs for smart contract vulnerability detection, leaving end-to-end automated exploit generation (AEG) much less understood. We study that gap with \\textsc{ReX}, an execution-grounded framework that links LLM-based exploit synthesis to the Foundry stack for end-to-end generat"
+  },
+  "arxiv:2508.01451": {
+   "title": "Think Broad, Act Narrow: CWE Identification with Multi-Agent Large Language Models",
+   "year": 2025,
+   "doi": "2508.01451"
+  },
+  "arxiv:2508.13644": {
+   "title": "Conflicting Scores, Confusing Signals: An Empirical Study of Vulnerability Scoring Systems",
+   "year": 2025,
+   "doi": "2508.13644"
+  },
+  "arxiv:2508.21302": {
+   "title": "Locus: Agentic Predicate Synthesis for Directed Fuzzing",
+   "year": 2025,
+   "doi": "10.1145/3744916.3773102"
+  },
+  "arxiv:2509.01835": {
+   "title": "From CVE Entries to Verifiable Exploits: An Automated Multi-Agent Framework for Reproducing CVEs",
+   "year": 2025,
+   "doi": "2509.01835"
+  },
+  "arxiv:2509.04967": {
+   "title": "FuzzRDUCC: Fuzzing with Reconstructed Def-Use Chain Coverage",
+   "year": 2025,
+   "doi": "2509.04967"
+  },
+  "arxiv:2509.16275": {
+   "title": "SecureFixAgent: A Hybrid LLM Agent for Automated Python Static Vulnerability Repair",
+   "year": 2025,
+   "doi": "2509.16275"
+  },
+  "arxiv:2509.16389": {
+   "title": "LiteRSan: Lightweight Memory Safety Via Rust-specific Program Analysis and Selective Instrumentation",
+   "year": 2025,
+   "doi": "2509.16389"
+  },
+  "arxiv:2509.17832": {
+   "title": "AEAS: Actionable Exploit Assessment System",
+   "year": 2025,
+   "doi": "2509.17832"
+  },
+  "arxiv:2509.20190": {
+   "title": "STAF: Leveraging LLMs for Automated Attack Tree-Based Security Test Generation",
+   "year": 2025,
+   "doi": "10.13154/294-13659"
+  },
+  "arxiv:2509.20808": {
+   "title": "Intelligent Graybox Fuzzing via ATPG-Guided Seed Generation and Submodule Analysis",
+   "year": 2025,
+   "doi": "2509.20808"
+  },
+  "arxiv:2509.22796": {
+   "title": "What Do They Fix? LLM-Aided Categorization of Security Patches for Critical Memory Bugs",
+   "year": 2025,
+   "doi": "10.14722/ndss.2026.230328"
+  },
+  "arxiv:2509.26509": {
+   "title": "Logic Solver Guided Directed Fuzzing for Hardware Designs",
+   "year": 2025,
+   "doi": "2509.26509"
+  },
+  "arxiv:2510.02185": {
+   "title": "FalseCrashReducer: Mitigating False Positive Crashes in OSS-Fuzz-Gen Using Agentic AI",
+   "year": 2025,
+   "doi": "2510.02185"
+  },
+  "arxiv:2510.02389": {
+   "title": "From Trace to Line: LLM Agent for Real-World OSS Vulnerability Localization",
+   "year": 2025,
+   "doi": "2510.02389",
+   "abstract": "Large language models show promise for vulnerability discovery, yet prevailing methods inspect code in isolation, struggle with long contexts, and focus on coarse function- or file-level detections that offer limited guidance to engineers who need precise line-level localization for targeted patches. We introduce T2L, an executable framework for project-level, line-level vulnerability localization"
+  },
+  "arxiv:2510.02773": {
+   "title": "Automated Repair of OpenID Connect Programs (Extended Version)",
+   "year": 2025,
+   "doi": "2510.02773"
+  },
+  "arxiv:2510.03705": {
+   "title": "Backdoor-Powered Prompt Injection Attacks Nullify Defense Methods",
+   "year": 2025,
+   "doi": "2510.03705"
+  },
+  "arxiv:2510.11202": {
+   "title": "Evaluating Line-level Localization Ability of Learning-based Code Vulnerability Detection Models",
+   "year": 2025,
+   "doi": "2510.11202"
+  },
+  "arxiv:2510.14700": {
+   "title": "LLM Agents for Automated Web Vulnerability Reproduction: Are We There Yet?",
+   "year": 2025,
+   "doi": "2510.14700",
+   "abstract": "Large language model (LLM) agents have demonstrated remarkable capabilities in software engineering and cybersecurity tasks, including code generation, vulnerability discovery, and automated testing. One critical but underexplored application is automated web vulnerability reproduction, which transforms vulnerability reports into working exploits. Although recent advances suggest promising potenti"
+  },
+  "arxiv:2510.17862": {
+   "title": "When \"Correct\" Is Not Safe: Can We Trust Functionally Correct Patches Generated by Code Agents?",
+   "year": 2025,
+   "doi": "2510.17862"
+  },
+  "arxiv:2510.17919": {
+   "title": "ParaVul: A Parallel Large Language Model and Retrieval-Augmented Framework for Smart Contract Vulnerability Detection",
+   "year": 2025,
+   "doi": "2510.17919"
+  },
+  "arxiv:2510.18448": {
+   "title": "Real-World Usability of Vulnerability Proof-of-Concepts: A Comprehensive Study",
+   "year": 2025,
+   "doi": "2510.18448"
+  },
+  "arxiv:2510.18508": {
+   "title": "Prompting the Priorities: A First Look at Evaluating LLMs for Vulnerability Triage and Prioritization",
+   "year": 2025,
+   "doi": "2510.18508"
+  },
+  "arxiv:2510.20688": {
+   "title": "SafeFFI: Efficient Sanitization at the Boundary Between Safe and Unsafe Code in Rust and Mixed-Language Applications",
+   "year": 2025,
+   "doi": "2510.20688"
+  },
+  "arxiv:2510.23101": {
+   "title": "Beyond Imprecise Distance Metrics: Trace-Guided Directed Greybox Fuzzing via LLM-Predicted Call Stacks",
+   "year": 2025,
+   "doi": "2510.23101",
+   "abstract": "Directed greybox fuzzing (DGF) aims to efficiently trigger bugs at specific target locations by prioritizing seeds whose execution paths are more likely to reach the targets. However, existing DGF approaches suffer from imprecise potential estimation due to their reliance on static-analysis-based distance metrics. The over-approximation inherent in static analysis causes many seeds with execution "
+  },
+  "arxiv:2510.23675": {
+   "title": "QueryIPI: Query-agnostic Indirect Prompt Injection on Coding Agents",
+   "year": 2025,
+   "doi": "2510.23675"
+  },
+  "arxiv:2510.27675": {
+   "title": "On the Difficulty of Selecting Few-Shot Examples for Effective LLM-based Vulnerability Detection",
+   "year": 2025,
+   "doi": "10.14722/last-x.2026.23025"
+  },
+  "arxiv:2511.08443": {
+   "title": "Coverage-Guided Pre-Silicon Fuzzing of Open-Source Processors based on Leakage Contracts",
+   "year": 2025,
+   "doi": "2511.08443"
+  },
+  "arxiv:2511.10828": {
+   "title": "AFLGopher: Accelerating Directed Fuzzing via Feasibility-Aware Guidance",
+   "year": 2025,
+   "doi": "2511.10828"
+  },
+  "arxiv:2511.11250": {
+   "title": "Prompt Engineering vs. Fine-Tuning for LLM-Based Vulnerability Detection in Solana and Algorand Smart Contracts",
+   "year": 2025,
+   "doi": "2511.11250"
+  },
+  "arxiv:2511.11896": {
+   "title": "VULPO: Context-Aware Vulnerability Detection via On-Policy LLM Optimization",
+   "year": 2025,
+   "doi": "2511.11896"
+  },
+  "arxiv:2511.22095": {
+   "title": "Binary-30K: A Heterogeneous Dataset for Deep Learning in Binary Analysis and Malware Detection",
+   "year": 2025,
+   "doi": "2511.22095"
+  },
+  "arxiv:2512.01255": {
+   "title": "Large Language Models Cannot Reliably Detect Vulnerabilities in JavaScript: The First Systematic Benchmark and Evaluation",
+   "year": 2025,
+   "doi": "2512.01255"
+  },
+  "arxiv:2512.04611": {
+   "title": "PBFuzz: Agentic Directed Fuzzing for PoV Generation",
+   "year": 2025,
+   "doi": "10.1145/3830454.3832663"
+  },
+  "arxiv:2512.08493": {
+   "title": "LLM-based Vulnerable Code Augmentation: Generate or Refactor?",
+   "year": 2025,
+   "doi": "2512.08493"
+  },
+  "arxiv:2512.09385": {
+   "title": "BugSweeper: Function-Level Detection of Smart Contract Vulnerabilities Using Graph Neural Networks",
+   "year": 2025,
+   "doi": "2512.09385"
+  },
+  "arxiv:2512.18102": {
+   "title": "From Coverage to Causes: Data-Centric Fuzzing for JavaScript Engines",
+   "year": 2025,
+   "doi": "2512.18102"
+  },
+  "arxiv:2512.20062": {
+   "title": "On the Effectiveness of Instruction-Tuning Local LLMs for Identifying Software Vulnerabilities",
+   "year": 2025,
+   "doi": "2512.20062"
+  },
+  "arxiv:2512.22306": {
+   "title": "Beyond Single Bugs: Benchmarking Large Language Models for Multi-Vulnerability Detection",
+   "year": 2025,
+   "doi": "2512.22306"
+  },
+  "arxiv:2601.01308": {
+   "title": "Automated SBOM-Driven Vulnerability Triage for IoT Firmware: A Lightweight Pipeline for Risk Prioritization",
+   "year": 2026,
+   "doi": "2601.01308"
+  },
+  "arxiv:2601.06177": {
+   "title": "AutoVulnPHP: LLM-Powered Two-Stage PHP Vulnerability Detection and Automated Localization",
+   "year": 2026,
+   "doi": "2601.06177"
+  },
+  "arxiv:2601.09157": {
+   "title": "Deep Learning-based Binary Analysis for Vulnerability Detection in x86-64 Machine Code",
+   "year": 2026,
+   "doi": "10.1109/SNPD65828.2025.11252836"
+  },
+  "arxiv:2601.16681": {
+   "title": "From Transactions to Exploits: Automated PoC Synthesis for Real-World DeFi Attacks",
+   "year": 2026,
+   "doi": "2601.16681"
+  },
+  "arxiv:2601.22772": {
+   "title": "Rust and Go directed fuzzing with LibAFL-DiFuzz",
+   "year": 2026,
+   "doi": "2601.22772",
+   "abstract": "In modern SSDLC, program analysis and automated testing are essential for minimizing vulnerabilities before software release, with fuzzing being a fast and widely used dynamic testing method. However, traditional coverage-guided fuzzing may be less effective in specific tasks like verifying static analysis reports or reproducing crashes, while directed fuzzing, focusing on targeted program locatio"
+  },
+  "arxiv:2602.07287": {
+   "title": "Patch-to-PoC: A Systematic Study of Agentic LLM Systems for Linux Kernel N-Day Reproduction",
+   "year": 2026,
+   "doi": "2602.07287"
+  },
+  "arxiv:2602.09131": {
+   "title": "PICASSO: Scaling CHERI Use-After-Free Protection to Millions of Allocations using Colored Capabilities",
+   "year": 2026,
+   "doi": "2602.09131"
+  },
+  "arxiv:2602.10487": {
+   "title": "Following Dragons: Code Review-Guided Fuzzing",
+   "year": 2026,
+   "doi": "2602.10487"
+  },
+  "arxiv:2602.21892": {
+   "title": "APFuzz: Towards Automatic Greybox Protocol Fuzzing",
+   "year": 2026,
+   "doi": "2602.21892"
+  },
+  "arxiv:2603.01494": {
+   "title": "Inference-Time Safety For Code LLMs Via Retrieval-Augmented Revision",
+   "year": 2026,
+   "doi": "2603.01494"
+  },
+  "arxiv:2603.08616": {
+   "title": "Coverage-Guided Multi-Agent Harness Generation for Java Library Fuzzing",
+   "year": 2026,
+   "doi": "10.1145/3786155.3788582"
+  },
+  "arxiv:2603.12450": {
+   "title": "Bridging the Gap Between Security Metrics and Key Risk Indicators: An Empirical Framework for Vulnerability Prioritization",
+   "year": 2026,
+   "doi": "2603.12450"
+  },
+  "arxiv:2603.17266": {
+   "title": "Revisiting Vulnerability Patch Identification on Data in the Wild",
+   "year": 2026,
+   "doi": "2603.17266"
+  },
+  "arxiv:2603.22853": {
+   "title": "Agent Audit: A Security Analysis System for LLM Agent Applications",
+   "year": 2026,
+   "doi": "2603.22853"
+  },
+  "arxiv:2603.25354": {
+   "title": "Multi-target Coverage-based Greybox Fuzzing",
+   "year": 2026,
+   "doi": "2603.25354"
+  },
+  "arxiv:2603.29216": {
+   "title": "Software Vulnerability Detection Using a Lightweight Graph Neural Network",
+   "year": 2026,
+   "doi": "2603.29216"
+  },
+  "arxiv:2604.01194": {
+   "title": "AgentWatcher: A Rule-based Prompt Injection Monitor",
+   "year": 2026,
+   "doi": "2604.01194"
+  },
+  "arxiv:2604.04102": {
+   "title": "Triggering and Detecting Exploitable Library Vulnerability from the Client by Directed Greybox Fuzzing",
+   "year": 2026,
+   "doi": "2604.04102"
+  },
+  "arxiv:2604.06252": {
+   "title": "Policy-Driven Vulnerability Risk Quantification framework for Large-Scale Cloud Infrastructure Data Security",
+   "year": 2026,
+   "doi": "2604.06252"
+  },
+  "arxiv:2604.06618": {
+   "title": "PoC-Adapt: Semantic-Aware Automated Vulnerability Reproduction with LLM Multi-Agents and Reinforcement Learning-Driven Adaptive Policy",
+   "year": 2026,
+   "doi": "2604.06618"
+  },
+  "arxiv:2604.12994": {
+   "title": "LogicEval: A Systematic Framework for Evaluating Automated Repair Techniques for Logical Vulnerabilities in Real-World Software",
+   "year": 2026,
+   "doi": "2604.12994"
+  },
+  "arxiv:2604.15375": {
+   "title": "VeriCWEty: Embedding enabled Line-Level CWE Detection in Verilog",
+   "year": 2026,
+   "doi": "2604.15375"
+  },
+  "arxiv:2604.17750": {
+   "title": "SDLLMFuzz: Dynamic-static LLM-assisted greybox fuzzing for structured input programs",
+   "year": 2026,
+   "doi": "2604.17750"
+  },
+  "arxiv:2604.20179": {
+   "title": "Taint-Style Vulnerability Detection and Confirmation for Node.js Packages Using LLM Agent Reasoning",
+   "year": 2026,
+   "doi": "2604.20179"
+  },
+  "arxiv:2604.22427": {
+   "title": "Automation-Exploit: A Multi-Agent LLM Framework for Adaptive Offensive Security with Digital Twin-Based Risk-Mitigated Exploitation",
+   "year": 2026,
+   "doi": "2604.22427"
+  },
+  "arxiv:2604.27001": {
+   "title": "An Empirical Security Evaluation of LLM-Generated Cryptographic Rust Code",
+   "year": 2026,
+   "doi": "2604.27001"
+  },
+  "arxiv:2605.01885": {
+   "title": "QASecClaw: A Multi-Agent LLM Approach for False Positive Reduction in Static Application Security Testing",
+   "year": 2026,
+   "doi": "2605.01885"
+  },
+  "arxiv:2605.04251": {
+   "title": "Root-Cause-Driven Automated Vulnerability Repair",
+   "year": 2026,
+   "doi": "2605.04251"
+  },
+  "arxiv:2605.11015": {
+   "title": "DCVD: Dual-Channel Cross-Modal Fusion for Joint Vulnerability Detection and Localization",
+   "year": 2026,
+   "doi": "2605.11015"
+  },
+  "arxiv:2605.11770": {
+   "title": "Behavioral Integrity Verification for AI Agent Skills",
+   "year": 2026,
+   "doi": "2605.11770"
+  },
+  "arxiv:2605.22087": {
+   "title": "Automated Repair of TEE Partitioning Issues via DSL-Guided and LLM-Assisted Patching",
+   "year": 2026,
+   "doi": "10.1145/3808207"
+  },
+  "arxiv:2605.26651": {
+   "title": "Batch Me If You Can: Coverage-guided RPKI Fuzzing at Scale",
+   "year": 2026,
+   "doi": "2605.26651"
+  },
+  "arxiv:2605.28999": {
+   "title": "Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening",
+   "year": 2026,
+   "doi": "2605.28999"
+  },
+  "arxiv:2605.31042": {
+   "title": "From Prompt Injection to Persistent Control: Defending Agentic Harness Against Trojan Backdoors",
+   "year": 2026,
+   "doi": "2605.31042"
+  },
+  "arxiv:2606.00625": {
+   "title": "NICE: A Framework for Declarative and Machine-Checkable Vulnerability Reproduction",
+   "year": 2026,
+   "doi": "2606.00625"
+  },
+  "arxiv:2606.03453": {
+   "title": "FORGE: Multi-Agent Graduated Exploitation and Detection Engineering",
+   "year": 2026,
+   "doi": "2606.03453"
+  },
+  "arxiv:2606.11672": {
+   "title": "Can Open-Source LLM Agents Replace Static Application Security Testing Tools? An Empirical Assessment",
+   "year": 2026,
+   "doi": "2606.11672"
+  },
+  "arxiv:2606.15123": {
+   "title": "CVE-Conditioned Exploit Generation with LLMs: A Data-Centric Study of Benchmarking and Fine-Tuning",
+   "year": 2026,
+   "doi": "2606.15123"
+  },
+  "arxiv:2606.19055": {
+   "title": "CHERI-D: Secure and efficient inline object ID for CHERI temporal memory safety",
+   "year": 2026,
+   "doi": "2606.19055"
+  },
+  "arxiv:2606.22263": {
+   "title": "Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection For Repository-Scale Codebases",
+   "year": 2026,
+   "doi": "2606.22263"
+  },
+  "arxiv:2606.22647": {
+   "title": "RAVEN: Agentic RAG for Automated Vulnerability Repair",
+   "year": 2026,
+   "doi": "2606.22647"
+  },
+  "arxiv:2606.22704": {
+   "title": "VeriPort: Automated and Verified Patch Backporting at Scale",
+   "year": 2026,
+   "doi": "2606.22704"
+  },
+  "arxiv:2606.24322": {
+   "title": "Securing LLM-Agent Long-Term Memory Against Poisoning: Non-Malleable, Origin-Bound Authority with Machine-Checked Guarantees",
+   "year": 2026,
+   "doi": "2606.24322"
+  },
+  "arxiv:2606.28870": {
+   "title": "Understanding Binary Code Similarity for Real-World Vulnerability Detection: A Large-Scale Empirical Study",
+   "year": 2026,
+   "doi": "2606.28870"
+  },
+  "arxiv:2607.01138": {
+   "title": "Antaeus: Hunting Repository-Level Logic Vulnerabilities via Context-Grounded LLM Reasoning",
+   "year": 2026,
+   "doi": "2607.01138"
+  },
+  "arxiv:2607.04070": {
+   "title": "Conductance-Repair Evidence Graphs for Prospective Security Retrieval",
+   "year": 2026,
+   "doi": "2607.04070"
+  },
+  "arxiv:2607.07573": {
+   "title": "Multi-Class vs. Multi-Label BERT for CVE-to-CWE Mapping: How Taxonomy Structure Shapes the Errors",
+   "year": 2026,
+   "doi": "10.1007/978-3-032-38404-1_29"
+  },
+  "arxiv:2607.08949": {
+   "title": "SeedSmith: LLM-Driven Seed Synthesis for Directed Fuzzing",
+   "year": 2026,
+   "doi": "2607.08949"
+  },
+  "arxiv:2607.13439": {
+   "title": "DREA: Decoupled Reasoning and Exploration Agents for Repository-Level Vulnerability Detection",
+   "year": 2026,
+   "doi": "2607.13439"
+  },
+  "arxiv:2607.16487": {
+   "title": "Fuzz'EMup: Leveraging EM Side-Channel Emanation to Guide Black-Box Embedded Firmware Fuzzing",
+   "year": 2026,
+   "doi": "2607.16487"
+  },
+  "arxiv:2607.18063": {
+   "title": "Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security",
+   "year": 2026,
+   "doi": "2607.18063"
+  },
+  "arxiv:2607.19246": {
+   "title": "PTSan: A Practical Memory Safety Sanitizer for C/C++ with Pointer-Object Authority",
+   "year": 2026,
+   "doi": "2607.19246"
+  },
+  "arxiv:2607.22076": {
+   "title": "PoCEvolve: Generating Proof-of-Concept Exploits from Security Patches with Vulnerability-Aware Prompt Evolution",
+   "year": 2026,
+   "doi": "2607.22076",
+   "abstract": "Ideally, the detailed information about a vulnerability should be made available together with the fixing commit. In practice, however, such details often become available only long after the commit, even when a CVE has already been published. During this window, the patch is already public, so attackers can reverse-engineer it, yet defenders lack the details needed to assess exposure, prioritize,"
+  },
+  "arxiv:2607.29422": {
+   "title": "AgenticRepair: Multi-Faceted Program Context Engineering for Agentic Vulnerability Repair",
+   "year": 2026,
+   "doi": "2607.29422"
+  },
+  "arxiv:2608.00747": {
+   "title": "When Prompts Control Robots: Prompt Injection Attacks in Multi-Agent Robotic Systems",
+   "year": 2026,
+   "doi": "2608.00747"
+  },
+  "arxiv:2608.02407": {
+   "title": "Antares: Foundation Models for Agentic Vulnerability Localization",
+   "year": 2026,
+   "doi": "2608.02407"
+  },
+  "arxiv:2608.05108": {
+   "title": "Agent Against Agent: An Agentic System for Automatic Prompt Injection Red Teaming",
+   "year": 2026,
+   "doi": "2608.05108"
+  },
+  "arxiv:2608.05659": {
+   "title": "Breaking Customized LLMs for Coding: Automated Red Teaming for Instruction Backdoor Attacks",
+   "year": 2026,
+   "doi": "2608.05659"
+  },
+  "arxiv:2608.05870": {
+   "title": "RustGo: Fairly Directed Greybox Fuzzing for Enforcing Rust Memory Safety",
+   "year": 2026,
+   "doi": "2608.05870"
+  },
+  "arxiv:2608.09181": {
+   "title": "Memoir: Learning, Verifying, and Evolving False-Positive Memories for Static Application Security Testing Tools",
+   "year": 2026,
+   "doi": "2608.09181"
+  },
+  "arxiv:2608.12246": {
+   "title": "VICBench: A Multi-Language Benchmark for Code Vulnerability Detection",
+   "year": 2026,
+   "doi": "2608.12246"
+  },
+  "arxiv:2608.17729": {
+   "title": "BullsEye: Directed Firmware Fuzzing",
+   "year": 2026,
+   "doi": "2608.17729"
+  },
+  "arxiv:2608.21977": {
+   "title": "How Reliable Are NVD CWE Labels? A Large-Scale Semantic Audit with Seclometry",
+   "year": 2026,
+   "doi": "2608.21977"
+  },
+  "arxiv:2608.31062": {
+   "title": "The Exclusion Ratchet: False-Positive Suppression Accumulates and Persists in Detection Rule Repositories",
+   "year": 2026,
+   "doi": "2608.31062"
+  },
+  "arxiv:2609.04075": {
+   "title": "PatchBench: Evaluating AI Agents for Vulnerability Patching",
+   "year": 2026,
+   "doi": "2609.04075"
+  },
+  "arxiv:2609.04535": {
+   "title": "An Empirical Analysis of CodeQL False Positives and Query Refinements for Java Vulnerabilities",
+   "year": 2026,
+   "doi": "2609.04535"
+  },
+  "arxiv:2609.08871": {
+   "title": "Towards Standardized Evaluation of GPU Memory Safety with GMSBench",
+   "year": 2026,
+   "doi": "2609.08871"
+  },
+  "arxiv:2609.15939": {
+   "title": "Vulnerability Localization Benchmark: Measuring Agentic Security Analysis at Repository Scale",
+   "year": 2026,
+   "doi": "2609.15939"
+  },
+  "arxiv:2609.15963": {
+   "title": "Adversarial Testing of Automated Program Repair Agents for Security Vulnerabilities",
+   "year": 2026,
+   "doi": "2609.15963"
+  },
+  "arxiv:2609.17254": {
+   "title": "SEMA-GUARD: Semantic and Graph-Based Vulnerability Detection in Assembly Code",
+   "year": 2026,
+   "doi": "2609.17254"
+  },
+  "arxiv:2609.25591": {
+   "title": "Evaluating Coding Agents on Kernel Exploit Generation",
+   "year": 2026,
+   "doi": "2609.25591"
+  },
+  "arxiv:2609.26749": {
+   "title": "Metrics Failure in LLM-Based Code Vulnerability Repair: An Empirical Study and a Change-Aware Screen",
+   "year": 2026,
+   "doi": "2609.26749"
+  },
+  "arxiv:2609.27300": {
+   "title": "SoK: You Find What You Seek: Rethinking Oracles, Guidance, and Input Generation in Hardware Fuzzing",
+   "year": 2026,
+   "doi": "2609.27300"
+  },
+  "arxiv:2609.31004": {
+   "title": "GitHub Engagement Signals for CVE Prioritization: The GitHub Popularity Metric (GPM)",
+   "year": 2026,
+   "doi": "2609.31004"
+  },
+  "arxiv:2609.31318": {
+   "title": "AgentXploit: Autonomous Repository-to-Runtime Red-Teaming for AI Agents",
+   "year": 2026,
+   "doi": "2609.31318"
+  },
+  "arxiv:2609.37006": {
+   "title": "One Pipeline Does Not Fit All: TAILOR, a Type- and State-Aware Framework for CVE Reproduction",
+   "year": 2026,
+   "doi": "2609.37006"
+  },
+  "arxiv:2610.00093": {
+   "title": "Safety in Self-Evolving Agents: A Survey",
+   "year": 2026,
+   "doi": "2610.00093"
+  },
+  "arxiv:2610.08571": {
+   "title": "RAG-PIBench: A Leakage-Aware Benchmark for Prompt-Injection Detection in Trustworthy RAG Systems",
+   "year": 2026,
+   "doi": "2610.08571"
+  },
+  "arxiv:2610.09264": {
+   "title": "Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files",
+   "year": 2026,
+   "doi": "2610.09264",
+   "abstract": "Modern agentic coding frameworks increasingly rely on community-shared rule files (e.g., AGENTS.md or .cursorrules) to guide autonomous code generation, yet the security risks of this pipeline remain underexplored. To bridge this gap, we introduce the package hallucination attack, where an attacker injects malicious prompts into benign rule files to induce coding agents to replace legitimate depen"
+  },
+  "arxiv:2610.13071": {
+   "title": "CAPE - Context-Aware Prioritization Engine for Vulnerability Scoring and Management",
+   "year": 2026,
+   "doi": "2610.13071",
+   "abstract": "Vulnerability patching is critical for safeguarding an enterprise's software ecosystem from cyber attacks. However, patching requires adequate preparation for potential system downtime and for unforeseen effects of the patched software on a live system. Thus, effective risk mitigation requires prioritization strategies that explicitly account for the operational context of the affected software. W"
+  },
+  "arxiv:2610.17020": {
+   "title": "CWE-bench: Refocusing Agentic Security from Exploitation to Defense",
+   "year": 2026,
+   "doi": "2610.17020"
+  },
+  "arxiv:2610.17542": {
+   "title": "Discovery or Memorization? A Faithful Benchmark for Real-World Business-Logic Vulnerability Discovery",
+   "year": 2026,
+   "doi": "2610.17542"
+  },
+  "arxiv:2610.20245": {
+   "title": "P2Patch: Exploit-Guided Vulnerability Repair",
+   "year": 2026,
+   "doi": "2610.20245"
+  },
+  "arxiv:2610.23109": {
+   "title": "Trojan Horse: Automated Repository Poisoning against Coding Agents",
+   "year": 2026,
+   "doi": "2610.23109",
+   "abstract": "Coding agents are increasingly capable with autonomy, which exposes them to repository-level poisoning. Existing red-teaming studies remain restricted to manual selection for malicious payload locations and fixed disguise strategies, which cannot represent realistic repository poisoning. We present TrojanForge, the first automated framework for repository poisoning. TrojanForge parses repository s"
+  },
+  "arxiv:2610.24297": {
+   "title": "Predicting CVSS and CWE from CVE Descriptions with Fine-Tuned Small Language Models",
+   "year": 2026,
+   "doi": "2610.24297"
+  },
+  "arxiv:2610.27383": {
+   "title": "AgenticVulHunter: Bringing Local Agentic Vulnerability Hunting to Your Terminal",
+   "year": 2026,
+   "doi": "2610.27383",
+   "abstract": "Finding vulnerabilities early, before they can affect the production system, is important for reducing the risk of any software attacks. However, detecting vulnerabilities during secure code review is still difficult because the vulnerable code logic may depend on lines found across different repository files. Recent approaches such as AgenticSCR have shown that LLM agents can explore repository f"
+  },
+  "arxiv:2610.32345": {
+   "title": "DeepAVR: Deep Analysis via Multi-Agent Collaboration for Automated Vulnerability Repair",
+   "year": 2026,
+   "doi": "2610.32345"
+  },
+  "arxiv:2610.34290": {
+   "title": "Repairing Broken Access Control in Web Applications with LLMs: An Empirical Benchmark Study",
+   "year": 2026,
+   "doi": "2610.34290"
+  },
+  "arxiv:2610.39066": {
+   "title": "DeepDiff: Neuro-Dynamic Regression-Freedom Checking for Security Patch Validation",
+   "year": 2026,
+   "doi": "2610.39066"
+  },
+  "arxiv:2611.00138": {
+   "title": "Kerkoporta: Injecting Structured-Output Backdoors in Reasoning Coding Agents",
+   "year": 2026,
+   "doi": "2611.00138"
+  },
+  "arxiv:2611.06257": {
+   "title": "Analysis of Local Open-Weight LLM Agents on Vulnerability-Reproduction Tasks",
+   "year": 2026,
+   "doi": "2611.06257"
+  },
+  "arxiv:2611.07640": {
+   "title": "Beyond Instruction Override: Benchmarking Indirect Prompt Injection with Task-Tampering Attacks",
+   "year": 2026,
+   "doi": "2611.07640"
+  },
+  "arxiv:2611.10776": {
+   "title": "SIExBench: A Benchmark for Automated Repair of Sensitive Information Exposure",
+   "year": 2026,
+   "doi": "2611.10776"
+  },
+  "arxiv:2611.15316": {
+   "title": "IoTPwnBench: A Synthetic Benchmark for IoT Firmware Security Analysis",
+   "year": 2026,
+   "doi": "2611.15316"
+  },
+  "arxiv:2611.23304": {
+   "title": "LLMs for Software Vulnerability Prediction and Prioritization: A Review",
+   "year": 2026,
+   "doi": "2611.23304"
+  },
+  "arxiv:2611.24983": {
+   "title": "Ties at the Top: A Point-in-Time Comparison of CVSS and EPSS at a Fixed Budget",
+   "year": 2026,
+   "doi": "2611.24983"
+  },
+  "arxiv:2611.34181": {
+   "title": "Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on Native-Resolution Agentic Inputs",
+   "year": 2026,
+   "doi": "2611.34181"
+  },
+  "arxiv:2611.35437": {
+   "title": "SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair",
+   "year": 2026,
+   "doi": "2611.35437"
+  },
+  "arxiv:2612.00080": {
+   "title": "Where Should the Supervisor of an LLM Agent Sit?",
+   "year": 2026,
+   "doi": "2612.00080"
+  },
+  "arxiv:2612.00227": {
+   "title": "Comparative Evaluation of CNN, CNN-LSTM, and CNN-AGRU Architectures for Encrypted Network Traffic Classification",
+   "year": 2026,
+   "doi": "2612.00227"
+  },
+  "arxiv:2612.00291": {
+   "title": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
+   "year": 2026,
+   "doi": "2612.00291"
+  },
+  "arxiv:2612.00300": {
+   "title": "Cyber Threat Classification Under Non-Stationary Environments: An Adapt In-Context Learning (Adapt-ICL) Approach",
+   "year": 2026,
+   "doi": "2612.00300"
+  },
+  "arxiv:2612.01207": {
+   "title": "Blocked Is Not Fixed: Validating C/C++ Spatial Out-of-Bounds Patches with Counterexamples and Runtime Evidence",
+   "year": 2026,
+   "doi": "2612.01207"
+  },
+  "arxiv:2612.02980": {
+   "title": "From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents",
+   "year": 2026,
+   "doi": "2612.02980"
+  },
+  "arxiv:2612.03088": {
+   "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
+   "year": 2026,
+   "doi": "2612.03088"
+  },
+  "arxiv:2612.03697": {
+   "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+   "year": 2026,
+   "doi": "2612.03697"
+  },
+  "arxiv:2612.04309": {
+   "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+   "year": 2026,
+   "doi": "2612.04309"
+  },
+  "arxiv:2612.04546": {
+   "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+   "year": 2026,
+   "doi": "2612.04546",
+   "abstract": "Agentic systems based on large language models (LLMs) have shown promise in vulnerability discovery. Extending them to entire repositories, however, requires examining code from multiple security perspectives, which raises three questions: which auditors to run on which code, how to provide the program context each audit requires, and how to divide limited resources between auditing more code and "
+  },
+  "arxiv:2612.04847": {
+   "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+   "year": 2026,
+   "doi": "10.1109/SERA69989.2026.11618608"
+  },
+  "arxiv:2612.05531": {
+   "title": "SteelYourHeart: Catching LLMs Taking Shortcuts in Vulnerability Detection",
+   "year": 2026,
+   "doi": "2612.05531"
+  },
+  "arxiv:2612.06798": {
+   "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+   "year": 2026,
+   "doi": "2612.06798"
+  },
+  "arxiv:2612.06948": {
+   "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+   "year": 2026,
+   "doi": "2612.06948"
+  },
+  "arxiv:2612.08589": {
+   "title": "PDFxRay: A RAG-Enhanced LLM Framework for Explainable Malicious PDF Detection in Healthcare",
+   "year": 2026,
+   "doi": "2612.08589"
+  },
+  "arxiv:2612.08973": {
+   "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+   "year": 2026,
+   "doi": "2612.08973"
+  },
+  "arxiv:2612.09163": {
+   "title": "Auditing Privacy Leakage in Tabular Foundation Model Embeddings",
+   "year": 2026,
+   "doi": "2612.09163"
+  },
+  "arxiv:2612.09438": {
+   "title": "Forensic Localization in LLM Multi-Agent Systems",
+   "year": 2026,
+   "doi": "2612.09438"
+  },
+  "arxiv:2612.09713": {
+   "title": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
+   "year": 2026,
+   "doi": "2612.09713"
+  },
+  "arxiv:2612.10049": {
+   "title": "Self-Activating LLM Backdoors",
+   "year": 2026,
+   "doi": "2612.10049"
+  },
+  "arxiv:2612.10160": {
+   "title": "Practical Binary 1-day Vulnerability Discovery via Binary-to-Source Code Matching",
+   "year": 2026,
+   "doi": "2612.10160"
+  },
+  "arxiv:2612.11070": {
+   "title": "ReFuzzRTL: Fuzzing RISC-V RTL with Reinforcement Learning and Mined Assertions",
+   "year": 2026,
+   "doi": "2612.11070"
+  },
+  "arxiv:2612.11350": {
+   "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+   "year": 2026,
+   "doi": "2612.11350",
+   "abstract": "Software has become a cornerstone of modern society, making it critical to identify software bugs before they reach production systems. Fuzzing is one of the most widely adopted and powerful approaches for bug detection. While Large Language Models (LLMs) and agents have shown promising results in fuzzing, most LLM-based and agentic fuzzers still either require customized fuzzing workflows or rely"
+  },
+  "arxiv:2612.11370": {
+   "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+   "year": 2026,
+   "doi": "2612.11370"
+  },
+  "doi:10.1007/978-3-031-30122-3_28": {
+   "title": "Deep-Learning-Based Vulnerability Detection in Binary Executables",
+   "year": 2023,
+   "doi": "10.1007/978-3-031-30122-3_28"
+  },
+  "doi:10.1007/978-3-031-98208-8_15": {
+   "title": "CASTLE: Benchmarking Dataset for Static Code Analyzers and LLMs Towards CWE Detection",
+   "year": 2025,
+   "doi": "10.1007/978-3-031-98208-8_15",
+   "abstract": "Identifying vulnerabilities in source code is crucial, especially in critical software components. Existing methods such as static analysis, dynamic analysis, formal verification, and recently Large Language Models are widely used to detect security flaws. This paper introduces CASTLE (CWE Automated Security Testing and Low-Level Evaluation), a benchmarking framework for evaluating the vulnerabili"
+  },
+  "doi:10.1007/s10115-025-02383-9": {
+   "title": "Advancements in automated program repair: a comprehensive review",
+   "year": 2025,
+   "doi": "10.1007/s10115-025-02383-9"
+  },
+  "doi:10.1007/s10515-023-00379-9": {
+   "title": "bjXnet: an improved bug localization model based on code property graph and attention mechanism",
+   "year": 2023,
+   "doi": "10.1007/s10515-023-00379-9",
+   "abstract": ""
+  },
+  "doi:10.1007/s10515-026-00667-0": {
+   "title": "StructFix: a structure-aware reasoning framework for automated program repair with code property graphs",
+   "year": 2026,
+   "doi": "10.1007/s10515-026-00667-0"
+  },
+  "doi:10.1016/j.eij.2026.101036": {
+   "title": "TIR-VD: Binary vulnerability detection based on texture and input-related embeddings",
+   "year": 2026,
+   "doi": "10.1016/j.eij.2026.101036"
+  },
+  "doi:10.1016/j.infsof.2021.106576": {
+   "title": "BGNN4VD: Constructing Bidirectional Graph Neural-Network for Vulnerability Detection",
+   "year": 2021,
+   "doi": "10.1016/j.infsof.2021.106576",
+   "abstract": ""
+  },
+  "doi:10.1016/j.jss.2026.113104": {
+   "title": "SemVul: Semantic-enhanced graph neural networks for code property graph-based vulnerability detection",
+   "year": 2026,
+   "doi": "10.1016/j.jss.2026.113104"
+  },
+  "doi:10.1016/j.neucom.2026.134583": {
+   "title": "RePaCA: Leveraging reasoning large language models for static automated patch correctness assessment",
+   "year": 2026,
+   "doi": "10.1016/j.neucom.2026.134583"
+  },
+  "doi:10.1038/s41598-026-67921-z": {
+   "title": "Dual-use ambiguity in static ransomware detection: false positive analysis and confidence-gated mitigation",
+   "year": 2026,
+   "doi": "10.1038/s41598-026-67921-z"
+  },
+  "doi:10.1080/23742917.2026.2700412": {
+   "title": "Explainable multi-task transformer-based framework for cross-language source code vulnerability detection with auxiliary CWE and language classification",
+   "year": 2026,
+   "doi": "10.1080/23742917.2026.2700412"
+  },
+  "doi:10.1109/access.2022.3216395": {
+   "title": "Code Aggregate Graph: Effective Representation for Graph Neural Networks to Detect Vulnerable Code",
+   "year": 2022,
+   "doi": "10.1109/access.2022.3216395"
+  },
+  "doi:10.1109/access.2025.3546700": {
+   "title": "Finetuning Large Language Models for Vulnerability Detection",
+   "year": 2025,
+   "doi": "10.1109/access.2025.3546700",
+   "abstract": "This paper presents the results of finetuning large language models (LLMs) for the task of detecting vulnerabilities in Java source code. We leverage WizardCoder, a recent improvement of the state-of-the-art LLM StarCoder, and adapt it for vulnerability detection through further finetuning. To accelerate training, we modify WizardCoder’s training procedure, also we investigate optimal training reg"
+  },
+  "doi:10.1109/access.2026.3676577": {
+   "title": "Evaluating Retrieval-Augmented Generation for LLM-Based Vulnerability Detection: An Empirical Study on Real-World Java Vulnerabilities",
+   "year": 2026,
+   "doi": "10.1109/access.2026.3676577",
+   "abstract": "Software vulnerabilities are growing as fast as the digital platforms and applications that contain them. Thus, the timely and effective detection of software vulnerabilities is becoming increasingly important. Another emerging trend is the widespread use of large language models (LLMs) for software engineering tasks such as source and test code generation, refactoring, and debugging. Finding secu"
+  },
+  "doi:10.1109/apan70967.2026.11709776": {
+   "title": "A Hybrid Hierarchical Contrastive Learning Framework for Multi-Label CVE-to-CWE Mapping",
+   "year": 2026,
+   "doi": "10.1109/apan70967.2026.11709776"
+  },
+  "doi:10.1109/ase56229.2023.00181": {
+   "title": "An Empirical Study on Fine-Tuning Large Language Models of Code for Automated Program Repair",
+   "year": 2023,
+   "doi": "10.1109/ase56229.2023.00181",
+   "abstract": "The advent of large language models (LLMs) has opened up new opportunities for automated program repair (APR). In particular, some recent studies have explored how to leverage large language models of code (LLMCs) for program repair tasks and show promising results. However, most of them adopt the zero/few-shot learning paradigm for APR, which directly use LLMCs to generate the possibly correct co"
+  },
+  "doi:10.1109/bigdata66926.2025.11402559": {
+   "title": "A Benchmark Dataset for Code-Level Vulnerability Detection and Analysis",
+   "year": 2025,
+   "doi": "10.1109/bigdata66926.2025.11402559"
+  },
+  "doi:10.1109/ccwc51732.2021.9376145": {
+   "title": "Vulnerability Detection in C/C++ Source Code With Graph Representation Learning",
+   "year": 2021,
+   "doi": "10.1109/ccwc51732.2021.9376145"
+  },
+  "doi:10.1109/cscwd57460.2023.10152662": {
+   "title": "Code Property Graph based Vulnerability Type Identification with Fusion Representation",
+   "year": 2023,
+   "doi": "10.1109/cscwd57460.2023.10152662"
+  },
+  "doi:10.1109/cscwd68734.2026.11582177": {
+   "title": "PGVD: Cross-Architecture Binary Vulnerability Detection Based on Probabilistic Graph",
+   "year": 2026,
+   "doi": "10.1109/cscwd68734.2026.11582177"
+  },
+  "doi:10.1109/ecnct66493.2025.11172443": {
+   "title": "IRIS: A Generalizable and Context-Aware Framework for Binary Vulnerability Detection",
+   "year": 2025,
+   "doi": "10.1109/ecnct66493.2025.11172443"
+  },
+  "doi:10.1109/eurosp60621.2024.00042": {
+   "title": "Bad Design Smells in Benchmark NIDS Datasets",
+   "year": 2024,
+   "doi": "10.1109/eurosp60621.2024.00042"
+  },
+  "doi:10.1109/eurospw59978.2023.00008": {
+   "title": "An Investigation of Quality Issues in Vulnerability Detection Datasets",
+   "year": 2023,
+   "doi": "10.1109/eurospw59978.2023.00008"
+  },
+  "doi:10.1109/gcce53005.2021.9621783": {
+   "title": "Feature Extraction Method for Cross-Architecture Binary Vulnerability Detection",
+   "year": 2021,
+   "doi": "10.1109/gcce53005.2021.9621783"
+  },
+  "doi:10.1109/ibcast71075.2026.11762223": {
+   "title": "VulnAgent: A Multi-Agent Agentic System for Automated Vulnerability Detection, CWE Classification and Patch Generation in C/C++ Code",
+   "year": 2026,
+   "doi": "10.1109/ibcast71075.2026.11762223",
+   "abstract": "Memory-safety and logic bugs in old code bases written in C/C++ are a continued risk in software security that goes largely unmitigated. While traditional static analysis techniques generate too many false positives, reducing analyst confidence, deep learning-based models perform poorly when working on its own in the presence of sparsely distributed or context-specific code regions. Adding to thes"
+  },
+  "doi:10.1109/icassp49660.2025.10890652": {
+   "title": "VulKiller: Java Web Vulnerability Detection with Code Property Graph and Large Language Models",
+   "year": 2025,
+   "doi": "10.1109/icassp49660.2025.10890652",
+   "abstract": "In recent years, web application development has become more efficient, yet vulnerabilities still pose significant risks. Traditional static and dynamic detection techniques are prone to false positives and negatives, making it challenging for small and medium-sized developers with limited security knowledge to accurately assess the results. To address these challenges, we introduced VulKiller, an"
+  },
+  "doi:10.1109/icccit62592.2025.10928033": {
+   "title": "Enhancing Software Vulnerability Detection Using Code Property Graphs and Convolutional Neural Networks",
+   "year": 2025,
+   "doi": "10.1109/icccit62592.2025.10928033"
+  },
+  "doi:10.1109/icccs52626.2021.9449233": {
+   "title": "Fix Director for Automated Program Repair",
+   "year": 2021,
+   "doi": "10.1109/icccs52626.2021.9449233"
+  },
+  "doi:10.1109/iccwamtip53232.2021.9674145": {
+   "title": "Vulmg: A Static Detection Solution For Source Code Vulnerabilities Based On Code Property Graph and Graph Attention Network",
+   "year": 2021,
+   "doi": "10.1109/iccwamtip53232.2021.9674145"
+  },
+  "doi:10.1109/icicc66840.2025.11199548": {
+   "title": "CITA: Enhancing Multi-Binary Vulnerability Detection in IoT Firmware via Path-Aware Static Taint Analysis",
+   "year": 2025,
+   "doi": "10.1109/icicc66840.2025.11199548"
+  },
+  "doi:10.1109/icse-companion52605.2021.00134": {
+   "title": "High-Quality Automated Program Repair",
+   "year": 2021,
+   "doi": "10.1109/icse-companion52605.2021.00134"
+  },
+  "doi:10.1109/icse-nier66352.2025.00024": {
+   "title": "Evaluating the Generalizability of LLMs in Automated Program Repair",
+   "year": 2025,
+   "doi": "10.1109/icse-nier66352.2025.00024"
+  },
+  "doi:10.1109/icse-seip52600.2021.00020": {
+   "title": "D2A: A Dataset Built for AI-Based Vulnerability Detection Methods Using Differential Analysis",
+   "year": 2021,
+   "doi": "10.1109/icse-seip52600.2021.00020",
+   "abstract": "Static analysis tools are widely used for vulnerability detection as they understand programs with complex behavior and millions of lines of code. Despite their popularity, static analysis tools are known to generate an excess of false positives. The recent ability of Machine Learning models to understand programming languages opens new possibilities when applied to static analysis. However, exist"
+  },
+  "doi:10.1109/icse-seip66354.2025.00021": {
+   "title": "Towards Better Static Analysis Bug Reports in the Clang Static Analyzer",
+   "year": 2025,
+   "doi": "10.1109/icse-seip66354.2025.00021"
+  },
+  "doi:10.1109/icse48619.2023.00022": {
+   "title": "Data Quality for Software Vulnerability Datasets",
+   "year": 2023,
+   "doi": "10.1109/icse48619.2023.00022",
+   "abstract": "The use of learning-based techniques to achieve automated software vulnerability detection has been of longstanding interest within the software security domain. These data-driven solutions are enabled by large software vulnerability datasets used for training and benchmarking. However, we observe that the quality of the data powering these solutions is currently ill-considered, hindering the reli"
+  },
+  "doi:10.1109/icse48619.2023.00088": {
+   "title": "Fine-grained Commit-level Vulnerability Type Prediction by CWE Tree Structure",
+   "year": 2023,
+   "doi": "10.1109/icse48619.2023.00088",
+   "abstract": "Identifying security patches via code commits to allow early warnings and timely fixes for Open Source Software (OSS) has received increasing attention. However, the existing detection methods can only identify the presence of a patch (i.e., a binary classification) but fail to pinpoint the vulnerability type. In this work, we take the first step to categorize the security patches into fine-graine"
+  },
+  "doi:10.1109/icse48619.2023.00111": {
+   "title": "KNOD: Domain Knowledge Distilled Tree Decoder for Automated Program Repair",
+   "year": 2023,
+   "doi": "10.1109/icse48619.2023.00111"
+  },
+  "doi:10.1109/icse48619.2023.00125": {
+   "title": "Impact of Code Language Models on Automated Program Repair",
+   "year": 2023,
+   "doi": "10.1109/icse48619.2023.00125"
+  },
+  "doi:10.1109/icse48619.2023.00129": {
+   "title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+   "year": 2023,
+   "doi": "10.1109/icse48619.2023.00129",
+   "abstract": "Automated Program Repair (APR) aims to help developers automatically patch software bugs. However, current state-of-the-art traditional and learning-based APR techniques face the problem of limited patch variety, failing to fix complicated bugs. This is mainly due to the reliance on bug-fixing datasets to craft fix templates (traditional) or directly predict potential patches (learning-based). Lar"
+  },
+  "doi:10.1109/icse48619.2023.00188": {
+   "title": "An Empirical Study of Deep Learning Models for Vulnerability Detection",
+   "year": 2023,
+   "doi": "10.1109/icse48619.2023.00188"
+  },
+  "doi:10.1109/icse55347.2025.00038": {
+   "title": "Vulnerability Detection with Code Language Models: How Far are We?",
+   "year": 2025,
+   "doi": "10.1109/icse55347.2025.00038",
+   "abstract": "In the context of the rising interest in code language models (code LMs) and vulnerability detection, we study the effectiveness of code LMs for detecting vulnerabilities. Our analysis reveals significant shortcomings in existing vulnerability datasets, including poor data quality, low label accuracy, and high duplication rates, leading to unreliable model performance in realistic vulnerability de"
+  },
+  "doi:10.1109/icsme58944.2024.00039": {
+   "title": "The Impact of Program Reduction on Automated Program Repair",
+   "year": 2024,
+   "doi": "10.1109/icsme58944.2024.00039"
+  },
+  "doi:10.1109/icsme64153.2025.00019": {
+   "title": "Code Property Graph Meets Typestate: A Scalable Framework to Behavioral Bug Detection",
+   "year": 2025,
+   "doi": "10.1109/icsme64153.2025.00019"
+  },
+  "doi:10.1109/icst60714.2024.00036": {
+   "title": "Improving Patch Correctness Analysis via Random Testing and Large Language Models",
+   "year": 2024,
+   "doi": "10.1109/icst60714.2024.00036"
+  },
+  "doi:10.1109/icst69053.2026.00041": {
+   "title": "Improving Automated Patch Correctness Assessment by Designing LLM-Based Oracles",
+   "year": 2026,
+   "doi": "10.1109/icst69053.2026.00041",
+   "abstract": "Automated Program Repair (APR) suffers from the overfitting problem, in which generated patches pass the available test suite while remaining semantically incorrect. FixCheck, a recent Automated Patch Correctness Assessment (APCA) technique, aims to mitigate this issue by leveraging large language models (LLMs) to generate additional tests that expose incorrect patches. However, our empirical anal"
+  },
+  "doi:10.1109/iisec69317.2026.11418496": {
+   "title": "Evaluating LLM Performance on CWE Identification and CVSS Estimation",
+   "year": 2026,
+   "doi": "10.1109/iisec69317.2026.11418496"
+  },
+  "doi:10.1109/ijcnn55064.2022.9892280": {
+   "title": "VulBERTa: Simplified Source Code Pre-Training for Vulnerability Detection",
+   "year": 2022,
+   "doi": "10.1109/ijcnn55064.2022.9892280"
+  },
+  "doi:10.1109/ijcnn64981.2025.11229292": {
+   "title": "VulnTeam: A Team Collaboration Framework for LLM-based Vulnerability Detection",
+   "year": 2025,
+   "doi": "10.1109/ijcnn64981.2025.11229292"
+  },
+  "doi:10.1109/iscas58744.2024.10558497": {
+   "title": "Code Property Graph based Cross-Domain Vulnerability Detection via Deep Fused Feature",
+   "year": 2024,
+   "doi": "10.1109/iscas58744.2024.10558497"
+  },
+  "doi:10.1109/isci69762.2026.11763369": {
+   "title": "VulnBridge: A Unified Function-Level Benchmark for Vulnerability Detection and CWE Classification",
+   "year": 2026,
+   "doi": "10.1109/isci69762.2026.11763369"
+  },
+  "doi:10.1109/issre52982.2021.00054": {
+   "title": "Vu1SPG: Vulnerability detection based on slice property graph representation learning",
+   "year": 2021,
+   "doi": "10.1109/issre52982.2021.00054"
+  },
+  "doi:10.1109/jiot.2025.3630683": {
+   "title": "LEGEM: A Scalable and Adversarial-Resilient Framework for Cross-Platform IoT Binary Vulnerability Detection",
+   "year": 2025,
+   "doi": "10.1109/jiot.2025.3630683"
+  },
+  "doi:10.1109/msr52588.2021.00063": {
+   "title": "Applying CodeBERT for Automated Program Repair of Java Simple Bugs",
+   "year": 2021,
+   "doi": "10.1109/msr52588.2021.00063"
+  },
+  "doi:10.1109/qrs-c60940.2023.00074": {
+   "title": "Modeling and Discovering Data Race with Concurrent Code Property Graphs",
+   "year": 2023,
+   "doi": "10.1109/qrs-c60940.2023.00074"
+  },
+  "doi:10.1109/qrs65678.2025.00024": {
+   "title": "Peft: Multiline Complex Patch Correctness Assessment Based on Fine-Tuning Large Language Model with “Golden Data”",
+   "year": 2025,
+   "doi": "10.1109/qrs65678.2025.00024"
+  },
+  "doi:10.1109/saner60148.2024.00075": {
+   "title": "Reducing False Positives of Static Bug Detectors Through Code Representation Learning",
+   "year": 2024,
+   "doi": "10.1109/saner60148.2024.00075"
+  },
+  "doi:10.1109/smc63593.2026.11788194": {
+   "title": "Patch-Aware Binary Vulnerability Detection via Multi-Stage Retrieval",
+   "year": 2026,
+   "doi": "10.1109/smc63593.2026.11788194"
+  },
+  "doi:10.1109/svm59160.2023.00007": {
+   "title": "VrT: A CWE-Based Vulnerability Report Tagger : Machine Learning Driven Cybersecurity Tool for Vulnerability Classification",
+   "year": 2023,
+   "doi": "10.1109/svm59160.2023.00007"
+  },
+  "doi:10.1109/tce.2026.3676742": {
+   "title": "CorrEvator: Evaluating Patch Correctness in Automated Program Repair From Online Community Discussions",
+   "year": 2026,
+   "doi": "10.1109/tce.2026.3676742"
+  },
+  "doi:10.1109/tdsc.2022.3199769": {
+   "title": "mVulPreter: A Multi-Granularity Vulnerability Detection System With Interpretations",
+   "year": 2022,
+   "doi": "10.1109/tdsc.2022.3199769"
+  },
+  "doi:10.1109/tifs.2021.3139777": {
+   "title": "Gradient Leakage Attack Resilient Deep Learning",
+   "year": 2021,
+   "doi": "10.1109/tifs.2021.3139777"
+  },
+  "doi:10.1109/tifs.2026.3750757": {
+   "title": "From Miscontextion to Misconceptions: Rethinking LLM-Based Vulnerability Detection Through Context-Rich Evaluation",
+   "year": 2026,
+   "doi": "10.1109/tifs.2026.3750757"
+  },
+  "doi:10.1109/tkde.2021.3095196": {
+   "title": "Combining Graph Neural Networks with Expert Knowledge for Smart Contract Vulnerability Detection",
+   "year": 2021,
+   "doi": "10.1109/tkde.2021.3095196",
+   "abstract": "Smart contract vulnerability detection draws extensive attention in recent years due to the substantial losses caused by hacker-attacks. Existing efforts for contract security analysis heavily rely on rigid rules defined by experts, which is labor-intensive and non-scalable. More importantly, expert-defined rules tend to be error-prone and suffer the inherent risk of being cheated by crafty attack"
+  },
+  "doi:10.1109/tlt.2024.3403710": {
+   "title": "Automated Program Repair for Introductory Programming Assignments",
+   "year": 2024,
+   "doi": "10.1109/tlt.2024.3403710"
+  },
+  "doi:10.1109/tps-isa58951.2023.00044": {
+   "title": "Large Language Model-Powered Smart Contract Vulnerability Detection: New Perspectives",
+   "year": 2023,
+   "doi": "10.1109/tps-isa58951.2023.00044",
+   "abstract": "This paper provides a systematic analysis of the opportunities, challenges, and potential solutions of harnessing Large Language Models (LLMs) such as GPT-4 to dig out vulnerabilities within smart contracts based on our ongoing research. For the task of smart contract vulnerability detection, achieving practical usability hinges on identifying as many true vulnerabilities as possible while minimiz"
+  },
+  "doi:10.1109/tr.2026.3716597": {
+   "title": "LLMKernelBench: Benchmarking Large Language Models on Software Vulnerability Detection in Linux Kernel",
+   "year": 2026,
+   "doi": "10.1109/tr.2026.3716597"
+  },
+  "doi:10.1109/trustcom56396.2022.00046": {
+   "title": "CPGBERT: An Effective Model for Defect Detection by Learning Program Semantics via Code Property Graph",
+   "year": 2022,
+   "doi": "10.1109/trustcom56396.2022.00046"
+  },
+  "doi:10.1109/tse.2023.3255177": {
+   "title": "Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+   "year": 2023,
+   "doi": "10.1109/tse.2023.3255177",
+   "abstract": "Automated program repair (APR) has been gaining ground recently. However, a significant challenge that still remains is test overfitting, in which APR-generated patches plausibly pass the validation test suite but fail to generalize. A common practice to assess the correctness of APR-generated patches is to judge whether they are equivalent to ground truth, i.e., developer-written patches, by eith"
+  },
+  "doi:10.1109/tse.2023.3329667": {
+   "title": "Mitigating False Positive Static Analysis Warnings: Progress, Challenges, and Opportunities",
+   "year": 2023,
+   "doi": "10.1109/tse.2023.3329667",
+   "abstract": "Static analysis (SA) tools can generate useful static warnings to reveal the problematic code snippets in a software system without dynamically executing the corresponding source code. In the literature, static warnings are of paramount importance because they can easily indicate specific types of software defects in the early stage of a software development process, which accordingly reduces the "
+  },
+  "doi:10.1109/tse.2023.3332732": {
+   "title": "PatchDiscovery: Patch Presence Test for Identifying Binary Vulnerabilities Based on Key Basic Blocks",
+   "year": 2023,
+   "doi": "10.1109/tse.2023.3332732",
+   "abstract": "Software vulnerabilities are easily propagated through code reuses, which pose dire threats to software system security. Automatic patch presence test offers an effective way to detect whether vulnerabilities have been patched, which is significant for large-scale software system maintenance. However, most existing approaches cannot handle binary codes. They suffer from low accuracy and poor effic"
+  },
+  "doi:10.1109/tse.2024.3354969": {
+   "title": "APPT: Boosting Automated Patch Correctness Prediction via Fine-Tuning Pre-Trained Models",
+   "year": 2024,
+   "doi": "10.1109/tse.2024.3354969",
+   "abstract": "Automated program repair (APR) aims to fix software bugs automatically without human debugging efforts and plays a crucial role in software development and maintenance. Despite the recent significant progress in the number of fixed bugs, APR is still challenged by a long-standing overfitting problem (i.e., the generated patch is plausible but overfitting). Various techniques have thus been propose"
+  },
+  "doi:10.1109/tse.2024.3427815": {
+   "title": "Vulnerability Detection via Multiple-Graph-Based Code Representation",
+   "year": 2024,
+   "doi": "10.1109/tse.2024.3427815"
+  },
+  "doi:10.1109/tse.2024.3452252": {
+   "title": "Leveraging Large Language Model for Automatic Patch Correctness Assessment",
+   "year": 2024,
+   "doi": "10.1109/tse.2024.3452252"
+  },
+  "doi:10.1109/tse.2025.3605442": {
+   "title": "Towards Explainable Vulnerability Detection With Large Language Models",
+   "year": 2025,
+   "doi": "10.1109/tse.2025.3605442"
+  },
+  "doi:10.1109/tse.2025.3649250": {
+   "title": "Evaluating Large Language Models for Line-Level Vulnerability Localization",
+   "year": 2025,
+   "doi": "10.1109/tse.2025.3649250",
+   "abstract": "Recently, Automated Vulnerability Localization (AVL) has attracted growing attention, aiming to facilitate diagnosis by pinpointing the specific lines of code responsible for vulnerabilities. Large Language Models (LLMs) have shown potential in various domains, yet their effectiveness in line-level vulnerability localization remains underexplored. In this work, we present the first comprehensive e"
+  },
+  "doi:10.1109/tse.2026.3684016": {
+   "title": "Parameter-Efficient Fine-Tuning With Attributed Patch Semantic Graph for Automated Patch Correctness Assessment",
+   "year": 2026,
+   "doi": "10.1109/tse.2026.3684016"
+  },
+  "doi:10.1109/tse.2026.3742453": {
+   "title": "LLM-based Vulnerability Detection at Project Scale: An Empirical Study",
+   "year": 2026,
+   "doi": "10.1109/tse.2026.3742453"
+  },
+  "doi:10.1109/wi-iat59888.2023.00056": {
+   "title": "Boosting Patch Correctness Checking via Combining Code-Edit Embeddings as Additional What-to-Change Information",
+   "year": 2023,
+   "doi": "10.1109/wi-iat59888.2023.00056"
+  },
+  "doi:10.1117/12.3108854": {
+   "title": "GraphCodeNet: a semantic-aware code generation framework integrating code property graph neural networks and large language models",
+   "year": 2026,
+   "doi": "10.1117/12.3108854"
+  },
+  "doi:10.1145/3468264.3468597": {
+   "title": "Vulnerability detection with fine-grained interpretations",
+   "year": 2021,
+   "doi": "10.1145/3468264.3468597",
+   "abstract": "Despite the successes of machine learning (ML) and deep learning (DL)-based vulnerability detectors (VD), they are limited to providing only the decision on whether a given code is vulnerable or not, without details on what part of the code is relevant to the detected vulnerability. We present IVDetect, an interpretable vulnerability detector with the philosophy of using Artificial Intelligence (A"
+  },
+  "doi:10.1145/3485447.3512235": {
+   "title": "HiddenCPG: Large-Scale Vulnerable Clone Detection Using Subgraph Isomorphism of Code Property Graphs",
+   "year": 2022,
+   "doi": "10.1145/3485447.3512235"
+  },
+  "doi:10.1145/3505247": {
+   "title": "Context-Aware Code Change Embedding for Better Patch Correctness Assessment",
+   "year": 2022,
+   "doi": "10.1145/3505247",
+   "abstract": "Despite the capability in successfully fixing more and more real-world bugs, existing Automated Program Repair (APR) techniques are still challenged by the long-standing overfitting problem (i.e., a generated patch that passes all tests is actually incorrect). Plenty of approaches have been proposed for automated patch correctness assessment (APCA). Nonetheless, dynamic ones (i.e., those that need"
+  },
+  "doi:10.1145/3508352.3549369": {
+   "title": "Don't CWEAT It: Toward CWE Analysis Techniques in Early Stages of Hardware Design",
+   "year": 2022,
+   "doi": "10.1145/3508352.3549369",
+   "abstract": "To help prevent hardware security vulnerabilities from propagating to later design stages where fixes are costly, it is crucial to identify security concerns as early as possible, such as in RTL designs. In this work, we investigate the practical implications and feasibility of producing a set of security-specific scanners that operate on Verilog source files. The scanners indicate parts of code t"
+  },
+  "doi:10.1145/3510003.3510153": {
+   "title": "Learning to reduce false positives in analytic bug detectors",
+   "year": 2022,
+   "doi": "10.1145/3510003.3510153",
+   "abstract": "Due to increasingly complex software design and rapid iterative development, code defects and security vulnerabilities are prevalent in modern software. In response, programmers rely on static analysis tools to regularly scan their codebases and find potential bugs. In order to maximize coverage, however, these tools generally tend to report a significant number of false positives, requiring devel"
+  },
+  "doi:10.1145/3510003.3510166": {
+   "title": "Striking a balance: pruning false-positives from static call graphs",
+   "year": 2022,
+   "doi": "10.1145/3510003.3510166"
+  },
+  "doi:10.1145/3510003.3510177": {
+   "title": "DEAR: a novel deep learning-based approach for automated program repair",
+   "year": 2022,
+   "doi": "10.1145/3510003.3510177",
+   "abstract": "The existing deep learning (DL)-based automated program repair (APR) models are limited in fixing general software defects. We present DEAR, a DL-based approach that supports fixing for the general bugs that require dependent changes at once to one or multiple consecutive statements in one or multiple hunks of code. We first design a novel fault localization (FL) technique for multi-hunk, multi-st"
+  },
+  "doi:10.1145/3510003.3510219": {
+   "title": "MVD: memory-related vulnerability detection based on flow-sensitive graph neural networks",
+   "year": 2022,
+   "doi": "10.1145/3510003.3510219",
+   "abstract": "Memory-related vulnerabilities constitute severe threats to the security of modern software. Despite the success of deep learning-based approaches to generic vulnerability detection, they are still limited by the underutilization of flow information when applied for detecting memory-related vulnerabilities, leading to high false positives. In this paper, we propose MVD, a statement-level Memory-re"
+  },
+  "doi:10.1145/3510454.3516865": {
+   "title": "ReGVD: Revisiting Graph Neural Networks for Vulnerability Detection",
+   "year": 2022,
+   "doi": "10.1145/3510454.3516865",
+   "abstract": "Identifying vulnerabilities in the source code is essential to protect the software systems from cyber security attacks. It, however, is also a challenging step that requires specialized expertise in security and code representation. To this end, we aim to develop a general, practical, and programming language-independent model capable of running on various source codes and libraries without diffi"
+  },
+  "doi:10.1145/3511096": {
+   "title": "Predicting Patch Correctness Based on the Similarity of Failing Test Cases",
+   "year": 2022,
+   "doi": "10.1145/3511096",
+   "abstract": "How do we know a generated patch is correct? This is a key challenging question that automated program repair (APR) systems struggle to address given the incompleteness of available test suites. Our intuition is that we can triage correct patches by checking whether each generated patch implements code changes (i.e., behavior) that are relevant to the bug it addresses. Such a bug is commonly speci"
+  },
+  "doi:10.1145/3524842.3527949": {
+   "title": "LineVD: statement-level vulnerability detection using graph neural networks",
+   "year": 2022,
+   "doi": "10.1145/3524842.3527949",
+   "abstract": "Current machine-learning based software vulnerability detection methods are primarily conducted at the function-level. However, a key limitation of these methods is that they do not indicate the specific lines of code contributing to vulnerabilities. This limits the ability of developers to efficiently inspect and interpret the predictions from a learnt model, which is crucial for integrating mach"
+  },
+  "doi:10.1145/3529836.3529926": {
+   "title": "Learning-based Vulnerability Detection in Binary Code",
+   "year": 2022,
+   "doi": "10.1145/3529836.3529926"
+  },
+  "doi:10.1145/3533767.3534368": {
+   "title": "Patch correctness assessment in automated program repair based on the impact of patches on production and test code",
+   "year": 2022,
+   "doi": "10.1145/3533767.3534368"
+  },
+  "doi:10.1145/3540250.3549101": {
+   "title": "Less training, more repairing please: revisiting automated program repair via zero-shot learning",
+   "year": 2022,
+   "doi": "10.1145/3540250.3549101",
+   "abstract": "Due to the promising future of Automated Program Repair (APR), researchers have proposed various APR techniques, including heuristic-based, template-based, and constraint-based techniques. Among such classic APR techniques, template-based techniques have been widely recognized as state of the art. However, such template-based techniques require predefined templates to perform repair, and their eff"
+  },
+  "doi:10.1145/3551349.3556914": {
+   "title": "Is this Change the Answer to that Problem? Correlating Descriptions of Bug and Code Changes for Evaluating Patch Correctness",
+   "year": 2022,
+   "doi": "10.1145/3551349.3556914",
+   "abstract": "Patch correctness has been the focus of automated program repair (APR) in recent years due to the propensity of APR tools to generate overfitting patches. Given a generated patch, the oracle (e.g., test suites) is generally weak in establishing correctness. Therefore, the literature has proposed various approaches of leveraging machine learning with engineered and deep learned features, or explori"
+  },
+  "doi:10.1145/3551349.3559519": {
+   "title": "Shibboleth: Hybrid Patch Correctness Assessment in Automated Program Repair",
+   "year": 2022,
+   "doi": "10.1145/3551349.3559519"
+  },
+  "doi:10.1145/3551349.3560428": {
+   "title": "Reentrancy Vulnerability Detection and Localization: A Deep Learning Based Two-phase Approach",
+   "year": 2022,
+   "doi": "10.1145/3551349.3560428",
+   "abstract": "Smart contracts have been widely and rapidly used to automate financial and business transactions together with blockchains, helping people make agreements while minimizing trusts. With millions of smart contracts deployed on blockchain, various bugs and vulnerabilities in smart contracts have emerged. Following the rapid development of deep learning, many recent studies have used deep learning fo"
+  },
+  "doi:10.1145/3576915.3623084": {
+   "title": "AdCPG: Classifying JavaScript Code Property Graphs with Explanations for Ad and Tracker Blocking",
+   "year": 2023,
+   "doi": "10.1145/3576915.3623084"
+  },
+  "doi:10.1145/3585386": {
+   "title": "VulANalyzeR: Explainable Binary Vulnerability Detection with Multi-task Learning and Attentional Graph Convolution",
+   "year": 2023,
+   "doi": "10.1145/3585386",
+   "abstract": "Software vulnerabilities have been posing tremendous reliability threats to the general public as well as critical infrastructures, and there have been many studies aiming to detect and mitigate software defects at the binary level. Most of the standard practices leverage both static and dynamic analysis, which have several drawbacks like heavy manual workload and high complexity. Existing deep le"
+  },
+  "doi:10.1145/3597503.3623321": {
+   "title": "FuzzSlice: Pruning False Positives in Static Analysis Warnings through Function-Level Fuzzing",
+   "year": 2024,
+   "doi": "10.1145/3597503.3623321",
+   "abstract": "Manual confirmation of static analysis reports is a daunting task. This is due to both the large number of warnings and the high density of false positives among them. Fuzzing techniques have been proposed to verify static analysis warnings. However, a major limitation is that fuzzing the whole project to reach all static analysis warnings is not feasible. This can take several days and exponentia"
+  },
+  "doi:10.1145/3597503.3623345": {
+   "title": "Dataflow Analysis-Inspired Deep Learning for Efficient Vulnerability Detection",
+   "year": 2024,
+   "doi": "10.1145/3597503.3623345",
+   "abstract": "Deep learning-based vulnerability detection has shown great performance and, in some studies, outperformed static analysis tools. However, the highest-performing approaches use token-based transformer models, which are not the most efficient to capture code semantics required for vulnerability detection. Classical program analysis techniques such as dataflow analysis can detect many types of bugs "
+  },
+  "doi:10.1145/3607199.3607242": {
+   "title": "DiverseVul: A New Vulnerable Source Code Dataset for Deep Learning Based Vulnerability Detection",
+   "year": 2023,
+   "doi": "10.1145/3607199.3607242",
+   "abstract": "We propose and release a new vulnerable source code dataset. We curate the dataset by crawling security issue websites, extracting vulnerability-fixing commits and source codes from the corresponding projects. Our new dataset contains 18,945 vulnerable functions spanning 150 CWEs and 330,492 non-vulnerable functions extracted from 7,514 commits. Our dataset covers 295 more projects than all previo"
+  },
+  "doi:10.1145/3611643.3613078": {
+   "title": "Assisting Static Analysis with Large Language Models: A ChatGPT Experiment",
+   "year": 2023,
+   "doi": "10.1145/3611643.3613078",
+   "abstract": "Recent advances of Large Language Models (LLMs), e.g., ChatGPT, exhibited strong capabilities of comprehending and responding to questions across a variety of domains. Surprisingly, ChatGPT even possesses a strong understanding of program code. In this paper, we investigate where and how LLMs can assist static analysis by asking appropriate questions. In particular, we target a specific bug-findin"
+  },
+  "doi:10.1145/3611643.3616271": {
+   "title": "Copiloting the Copilots: Fusing Large Language Models with Completion Engines for Automated Program Repair",
+   "year": 2023,
+   "doi": "10.1145/3611643.3616271",
+   "abstract": "During Automated Program Repair (APR), it can be challenging to synthesize correct patches for real-world systems in general-purpose programming languages. Recent Large Language Models (LLMs) have been shown to be helpful “copilots” in assisting developers with various coding tasks, and have also been directly applied for patch synthesis. However, most LLMs treat programs as sequences of tokens, m"
+  },
+  "doi:10.1145/3618305.3623587": {
+   "title": "Large Language Models for Automated Program Repair",
+   "year": 2023,
+   "doi": "10.1145/3618305.3623587"
+  },
+  "doi:10.1145/3627673.3679726": {
+   "title": "Dynamic Neural Control Flow Execution: an Agent-Based Deep Equilibrium Approach for Binary Vulnerability Detection",
+   "year": 2024,
+   "doi": "10.1145/3627673.3679726"
+  },
+  "doi:10.1145/3631974": {
+   "title": "A Survey of Learning-based Automated Program Repair",
+   "year": 2023,
+   "doi": "10.1145/3631974",
+   "abstract": "Automated program repair (APR) aims to fix software bugs automatically and plays a crucial role in software development and maintenance. With the recent advances in deep learning (DL), an increasing number of APR techniques have been proposed to leverage neural networks to learn bug-fixing patterns from massive open-source code repositories. Such learning-based techniques usually treat APR as a ne"
+  },
+  "doi:10.1145/3639478.3643065": {
+   "title": "Prompt-Enhanced Software Vulnerability Detection Using ChatGPT",
+   "year": 2024,
+   "doi": "10.1145/3639478.3643065",
+   "abstract": "With the increase in software vulnerabilities that cause significant economic and social losses, automatic vulnerability detection has become essential in software development and maintenance. Recently, large language models (LLMs) have received considerable attention due to their stunning intelligence, and some studies consider using ChatGPT for vulnerability detection. However, they do not fully"
+  },
+  "doi:10.1145/3643991.3644878": {
+   "title": "BugsPHP: A dataset for Automated Program Repair in PHP",
+   "year": 2024,
+   "doi": "10.1145/3643991.3644878"
+  },
+  "doi:10.1145/3650212.3680323": {
+   "title": "Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT",
+   "year": 2024,
+   "doi": "10.1145/3650212.3680323"
+  },
+  "doi:10.1145/3650212.3680359": {
+   "title": "ThinkRepair: Self-Directed Automated Program Repair",
+   "year": 2024,
+   "doi": "10.1145/3650212.3680359"
+  },
+  "doi:10.1145/3650212.3685308": {
+   "title": "FixCheck: A Tool for Improving Patch Correctness Analysis",
+   "year": 2024,
+   "doi": "10.1145/3650212.3685308"
+  },
+  "doi:10.1145/3661167.3661211": {
+   "title": "VulDL: Tree-based and Graph-based Neural Networks for Vulnerability Detection and Localization",
+   "year": 2024,
+   "doi": "10.1145/3661167.3661211"
+  },
+  "doi:10.1145/3664646.3664777": {
+   "title": "Effectiveness of ChatGPT for Static Analysis: How Far Are We?",
+   "year": 2024,
+   "doi": "10.1145/3664646.3664777"
+  },
+  "doi:10.1145/3673277.3673305": {
+   "title": "BinVuGAL: Binary vulnerability detection method based on graph neural network combined with assembly language model",
+   "year": 2024,
+   "doi": "10.1145/3673277.3673305"
+  },
+  "doi:10.1145/3687251.3687253": {
+   "title": "Smart Contract Vulnerability Detection: The Role of Large Language Model (LLM)",
+   "year": 2024,
+   "doi": "10.1145/3687251.3687253"
+  },
+  "doi:10.1145/3691620.3695537": {
+   "title": "Enhancing Automated Program Repair with Solution Design",
+   "year": 2024,
+   "doi": "10.1145/3691620.3695537",
+   "abstract": "Automatic Program Repair (APR) endeavors to autonomously rectify issues within specific projects, which generally encompasses three categories of tasks: bug resolution, new feature development, and feature enhancement. Despite extensive research proposing various methodologies, their efficacy in addressing real issues remains unsatisfactory. It's worth noting that, typically, engineers have design"
+  },
+  "doi:10.1145/3691621.3694950": {
+   "title": "A Source Code Vulnerability Detection Method Based on Adaptive Graph Neural Networks",
+   "year": 2024,
+   "doi": "10.1145/3691621.3694950"
+  },
+  "doi:10.1145/3696450": {
+   "title": "Evolving Paradigms in Automated Program Repair: Taxonomy, Challenges, and Opportunities",
+   "year": 2024,
+   "doi": "10.1145/3696450"
+  },
+  "doi:10.1145/3702972": {
+   "title": "Patch Correctness Assessment: A Survey",
+   "year": 2025,
+   "doi": "10.1145/3702972"
+  },
+  "doi:10.1145/3715004": {
+   "title": "Hybrid Automated Program Repair by Combining Large Language Models and Program Analysis",
+   "year": 2025,
+   "doi": "10.1145/3715004",
+   "abstract": "Automated Program Repair (APR) has garnered significant attention due to its potential to streamline the bug repair process for human developers. Recently, LLM-based APR methods have shown promise in repairing real-world bugs. However, existing APR methods often utilize patches generated by LLMs without further optimization, resulting in reduced effectiveness due to the lack of program-specific kn"
+  },
+  "doi:10.1145/3769082": {
+   "title": "LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights",
+   "year": 2025,
+   "doi": "10.1145/3769082"
+  },
+  "doi:10.1145/3773365.3773410": {
+   "title": "LLM-Driven Adaptive Source–CSink Identification and False Positive Mitigation for Static Analysis",
+   "year": 2025,
+   "doi": "10.1145/3773365.3773410"
+  },
+  "doi:10.1145/3786165.3788441": {
+   "title": "Bridging Code Property Graphs and Language Models for Program Analysis",
+   "year": 2026,
+   "doi": "10.1145/3786165.3788441"
+  },
+  "doi:10.1145/3786583.3786910": {
+   "title": "Reducing False Positives in Static Bug Detection with LLMs: An Empirical Study in Industry",
+   "year": 2026,
+   "doi": "10.1145/3786583.3786910"
+  },
+  "doi:10.1145/3788082": {
+   "title": "Copiloting the Copilots for Automated Program Repair",
+   "year": 2026,
+   "doi": "10.1145/3788082"
+  },
+  "doi:10.1145/3797277": {
+   "title": "vul-rag: Enhancing LLM-based Vulnerability Detection via Knowledge-level RAG",
+   "year": 2026,
+   "doi": "10.1145/3797277",
+   "abstract": "Although LLMs have shown promising potential in vulnerability detection, this study reveals their limitations in distinguishing between vulnerable and similar-but-benign patched code (only 0.06–0.14 accuracy). It shows that LLMs struggle to capture the root causes of vulnerabilities during vulnerability detection. To address this challenge, we propose enhancing LLMs with multi-dimensional vulnerab"
+  },
+  "doi:10.1145/3799693": {
+   "title": "A Systematic Literature Review on Large Language Models for Automated Program Repair",
+   "year": 2026,
+   "doi": "10.1145/3799693"
+  },
+  "doi:10.1145/3811825": {
+   "title": "FURINA: A Multi-Agent Framework for Automated Patch Correctness Assessment",
+   "year": 2026,
+   "doi": "10.1145/3811825"
+  },
+  "doi:10.14529/secur260205": {
+   "title": "A METHODOLOGY FOR CONSTRUCTING VULNERABILITY CONTEXT FOR DETECTION BY LANGUAGE MODELS BASED ON CODE PROPERTY GRAPHS",
+   "year": 2026,
+   "doi": "10.14529/secur260205"
+  },
+  "doi:10.14722/bar.2026.23091": {
+   "title": "A Comparative Study of Program Graph Effectiveness for Binary Vulnerability Detection",
+   "year": 2026,
+   "doi": "10.14722/bar.2026.23091"
+  },
+  "doi:10.14722/ndss.2023.24415": {
+   "title": "VulHawk: Cross-architecture Vulnerability Detection with Entropy-based Binary Code Search",
+   "year": 2023,
+   "doi": "10.14722/ndss.2023.24415",
+   "abstract": "Code reuse is widespread in software development. It brings a heavy spread of vulnerabilities, threatening software security. Unfortunately, with the development and deployment of the Internet of Things (IoT), the harms of code reuse are magnified. Binary code search is a viable way to find these hidden vulnerabilities. Facing IoT firmware images compiled by different compilers with different opti"
+  },
+  "doi:10.17760/d20859549": {
+   "title": "Detecting Fowler's code smells using static analysis",
+   "year": 2026,
+   "doi": "10.17760/d20859549"
+  },
+  "doi:10.18653/v1/2021.findings-acl.111": {
+   "title": "Grammar-Based Patches Generation for Automated Program Repair",
+   "year": 2021,
+   "doi": "10.18653/v1/2021.findings-acl.111"
+  },
+  "doi:10.18653/v1/2024.findings-acl.973": {
+   "title": "RePair: Automated Program Repair with Process-based Feedback",
+   "year": 2024,
+   "doi": "10.18653/v1/2024.findings-acl.973"
+  },
+  "doi:10.18653/v1/2025.findings-emnlp.993": {
+   "title": "LastingBench: Defend Benchmarks Against Knowledge Leakage",
+   "year": 2025,
+   "doi": "10.18653/v1/2025.findings-emnlp.993"
+  },
+  "doi:10.20381/ruor-31586": {
+   "title": "Transformer and Graph Neural Networks Based Vulnerability Detection in Binary Code",
+   "year": 2025,
+   "doi": "10.20381/ruor-31586"
+  },
+  "doi:10.20944/preprints202509.0917.v1": {
+   "title": "LLM-Driven Adaptive Source–Sink Identification and False Positive Mitigation for Static Analysis",
+   "year": 2025,
+   "doi": "10.20944/preprints202509.0917.v1"
+  },
+  "doi:10.21203/rs.3.rs-11166234/v1": {
+   "title": "Repair Evidence Resolution: Separating Prediction, Structural Resolution, and Transfer in Automated Patch Correctness Assessment",
+   "year": 2026,
+   "doi": "10.21203/rs.3.rs-11166234/v1"
+  },
+  "doi:10.23919/icact51234.2021.9370442": {
+   "title": "Is a False Positive really False Positive?",
+   "year": 2021,
+   "doi": "10.23919/icact51234.2021.9370442"
+  },
+  "doi:10.23919/wac50355.2021.9559467": {
+   "title": "Binary Vulnerability Mining Based on Long Short-Term Memory Network",
+   "year": 2021,
+   "doi": "10.23919/wac50355.2021.9559467",
+   "abstract": "With the development of human society, the number of software and other computer products began to increase sharply, but the increase in the number of software also brought the increase of the application vulnerabilities behind. In recent years, due to the development of cloud computing and the improvement of computing power, deep learning began to be applied in the field of security, showing new "
+  },
+  "doi:10.33411/ijist/1623": {
+   "title": "Improving Software Security Through an LLM-Based Vulnerability Detection Model",
+   "year": 2025,
+   "doi": "10.33411/ijist/1623"
+  },
+  "doi:10.3390/info17080793": {
+   "title": "Efficient Software Vulnerability Detection Using Edge-Conditioned Graph Neural Networks on Heterogeneous Code Property Graphs",
+   "year": 2026,
+   "doi": "10.3390/info17080793"
+  },
+  "doi:10.3390/s22051829": {
+   "title": "Smart Contract Vulnerability Detection Model Based on Multi-Task Learning",
+   "year": 2022,
+   "doi": "10.3390/s22051829"
+  },
+  "doi:10.4230/lipics.esem.2026.21": {
+   "title": "How Reliable Is LLM-as-Judge for Patch Correctness Assessment? An Empirical Study",
+   "year": 2026,
+   "doi": "10.4230/lipics.esem.2026.21"
+  },
+  "doi:10.4230/lipics.esem.2026.77": {
+   "title": "APCA in the Loop: An Empirical Study of In-Loop Patch Correctness Assessment for APR",
+   "year": 2026,
+   "doi": "10.4230/lipics.esem.2026.77"
+  },
+  "doi:10.48550/arxiv.2104.04611": {
+   "title": "Self-Boosted Automated Program Repair",
+   "year": 2021,
+   "doi": "10.48550/arxiv.2104.04611"
+  },
+  "doi:10.48550/arxiv.2208.01853": {
+   "title": "Robust Graph Neural Networks using Weighted Graph Laplacian",
+   "year": 2022,
+   "doi": "10.48550/arxiv.2208.01853"
+  },
+  "doi:10.48550/arxiv.2209.05872": {
+   "title": "Smart Contract Vulnerability Detection Technique: A Survey",
+   "year": 2022,
+   "doi": "10.48550/arxiv.2209.05872"
+  },
+  "doi:10.48550/arxiv.2301.13246": {
+   "title": "Conversational Automated Program Repair",
+   "year": 2023,
+   "doi": "10.48550/arxiv.2301.13246"
+  },
+  "doi:10.48550/arxiv.2303.00202": {
+   "title": "PatchZero: Zero-Shot Automatic Patch Correctness Assessment",
+   "year": 2023,
+   "doi": "10.48550/arxiv.2303.00202",
+   "abstract": "Automated Program Repair (APR) techniques have shown more and more promising results in fixing real-world bugs. Despite the effectiveness, APR techniques still face an overfitting problem: a generated patch can be incorrect although it passes all tests. It is time-consuming to manually evaluate the correctness of generated patches that can pass all tests. To address this problem, many approaches h"
+  },
+  "doi:10.48550/arxiv.2304.07840": {
+   "title": "Enhancing Automated Program Repair through Fine-tuning and Prompt Engineering",
+   "year": 2023,
+   "doi": "10.48550/arxiv.2304.07840"
+  },
+  "doi:10.48550/arxiv.2311.07482": {
+   "title": "Quieting the Static: A Study of Static Analysis Alert Suppressions",
+   "year": 2023,
+   "doi": "10.48550/arxiv.2311.07482"
+  },
+  "doi:10.48550/arxiv.2311.12420": {
+   "title": "How Far Have We Gone in Vulnerability Detection Using Large Language Models",
+   "year": 2023,
+   "doi": "10.48550/arxiv.2311.12420"
+  },
+  "doi:10.48550/arxiv.2406.00083": {
+   "title": "BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models",
+   "year": 2024,
+   "doi": "10.48550/arxiv.2406.00083"
+  },
+  "doi:10.48550/arxiv.2406.07595": {
+   "title": "VulDetectBench: Evaluating the Deep Capability of Vulnerability Detection with Large Language Models",
+   "year": 2024,
+   "doi": "10.48550/arxiv.2406.07595"
+  },
+  "doi:10.48550/arxiv.2407.07922": {
+   "title": "Vulnerability Detection in Smart Contracts: A Comprehensive Survey",
+   "year": 2024,
+   "doi": "10.48550/arxiv.2407.07922"
+  },
+  "doi:10.48550/arxiv.2408.02329": {
+   "title": "From Generalist to Specialist: Exploring CWE-Specific Vulnerability Detection",
+   "year": 2024,
+   "doi": "10.48550/arxiv.2408.02329"
+  },
+  "doi:10.48550/arxiv.2408.07181": {
+   "title": "VulCatch: Enhancing Binary Vulnerability Detection through CodeT5 Decompilation and KAN Advanced Feature Extraction",
+   "year": 2024,
+   "doi": "10.48550/arxiv.2408.07181"
+  },
+  "doi:10.48550/arxiv.2411.06493": {
+   "title": "LProtector: An LLM-driven Vulnerability Detection System",
+   "year": 2024,
+   "doi": "10.48550/arxiv.2411.06493"
+  },
+  "doi:10.48550/arxiv.2501.18908": {
+   "title": "Streamlining Security Vulnerability Triage with Large Language Models",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2501.18908"
+  },
+  "doi:10.48550/arxiv.2502.01821": {
+   "title": "Agentic Bug Reproduction for Effective Automated Program Repair at Google",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2502.01821",
+   "abstract": "Bug reports often lack sufficient detail for developers to reproduce and fix the underlying defects. Bug Reproduction Tests (BRTs), tests that fail when the bug is present and pass when it has been resolved, are crucial for debugging, but they are rarely included in bug reports, both in open-source and in industrial settings. Thus, automatically generating BRTs from bug reports has the potential t"
+  },
+  "doi:10.48550/arxiv.2502.06215": {
+   "title": "LessLeak-Bench: A First Investigation of Data Leakage in LLMs Across 83 Software Engineering Benchmarks",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2502.06215",
+   "abstract": "Large Language Models (LLMs) are widely utilized in software engineering (SE) tasks, such as code generation and automated program repair. However, their reliance on extensive and often undisclosed pre-training datasets raises significant concerns about data leakage, where the evaluation benchmark data is unintentionally ``seen'' by LLMs during the model's construction phase. The data leakage issu"
+  },
+  "doi:10.48550/arxiv.2503.01449": {
+   "title": "Benchmarking Large Language Models for Multi-Language Software Vulnerability Detection",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2503.01449"
+  },
+  "doi:10.48550/arxiv.2505.22010": {
+   "title": "VulBinLLM: LLM-powered Vulnerability Detection for Stripped Binaries",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2505.22010",
+   "abstract": "Recognizing vulnerabilities in stripped binary files presents a significant challenge in software security. Although some progress has been made in generating human-readable information from decompiled binary files with Large Language Models (LLMs), effectively and scalably detecting vulnerabilities within these binary files is still an open problem. This paper explores the novel application of LL"
+  },
+  "doi:10.48550/arxiv.2506.05692": {
+   "title": "SafeGenBench: A Benchmark Framework for Security Vulnerability Detection in LLM-Generated Code",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2506.05692",
+   "abstract": "The code generation capabilities of large language models(LLMs) have emerged as a critical dimension in evaluating their overall performance. However, prior research has largely overlooked the security risks inherent in the generated code. In this work, we introduce SafeGenBench, a benchmark specifically designed to assess the security of LLM-generated code. The dataset encompasses a wide range of"
+  },
+  "doi:10.48550/arxiv.2507.16585": {
+   "title": "LLMxCPG: Context-Aware Vulnerability Detection Through Code Property Graph-Guided Large Language Models",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2507.16585",
+   "abstract": "Software vulnerabilities present a persistent security challenge, with over 25,000 new vulnerabilities reported in the Common Vulnerabilities and Exposures (CVE) database in 2024 alone. While deep learning based approaches show promise for vulnerability detection, recent studies reveal critical limitations in terms of accuracy and robustness: accuracy drops by up to 45% on rigorously verified data"
+  },
+  "doi:10.48550/arxiv.2507.17066": {
+   "title": "Risk In Context: Benchmarking Privacy Leakage of Foundation Models in Synthetic Tabular Data Generation",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2507.17066"
+  },
+  "doi:10.48550/arxiv.2509.03331": {
+   "title": "VulnRepairEval: An Exploit-Based Evaluation Framework for Assessing Large Language Model Vulnerability Repair Capabilities",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2509.03331"
+  },
+  "doi:10.48550/arxiv.2510.02534": {
+   "title": "ZeroFalse: Improving Precision in Static Analysis with LLMs",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2510.02534"
+  },
+  "doi:10.48550/arxiv.2511.03925": {
+   "title": "Collaborative Agents for Automated Program Repair in Ruby",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2511.03925"
+  },
+  "doi:10.48550/arxiv.2512.16538": {
+   "title": "A Systematic Study of Code Obfuscation Against LLM-based Vulnerability Detection",
+   "year": 2025,
+   "doi": "10.48550/arxiv.2512.16538"
+  },
+  "doi:10.48550/arxiv.2602.08263": {
+   "title": "Specification Vibing for Automated Program Repair",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2602.08263"
+  },
+  "doi:10.48550/arxiv.2603.09544": {
+   "title": "Compartmentalization-Aware Automated Program Repair",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2603.09544"
+  },
+  "doi:10.48550/arxiv.2603.14911": {
+   "title": "Fine-tuning RoBERTa for CVE-to-CWE Classification: A 125M Parameter Model Competitive with LLMs",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2603.14911"
+  },
+  "doi:10.48550/arxiv.2604.22176": {
+   "title": "FixV2W: Correcting Invalid CVE-CWE Mappings with Knowledge Graph Embeddings",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2604.22176",
+   "abstract": "Accurate mapping between Common Vulnerabilities and Exposures (CVE) and Common Weakness Enumeration (CWE) entries is critical for effective vulnerability management and risk assessment. However, public databases, such as the National Vulnerability Database (NVD), suffer from inconsistent and incomplete CVE to CWE mappings, complicating automated analysis and remediation. We introduce FixV2W, a lig"
+  },
+  "doi:10.48550/arxiv.2605.04000": {
+   "title": "Mitigating False Positives in Static Memory Safety Analysis of Rust Programs via Reinforcement Learning",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2605.04000",
+   "abstract": "Static analysis tools are essential for ensuring memory safety in Rust programs, particularly as Rust gains adoption in safety-critical domains. However, existing tools such as Rudra and MirChecker suffer from high false positive rates, which diminish developer trust, increase manual review effort, and may obscure genuine vulnerabilities. This paper presents a novel reinforcement learning (RL)-bas"
+  },
+  "doi:10.48550/arxiv.2605.05000": {
+   "title": "Agentic Vulnerability Reasoning on COTS Binaries",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2605.05000",
+   "abstract": "LLM agents have been increasingly adopted for solving security tasks. However, existing evaluations usually require source code access, while commercial off-the-shelf (COTS) binaries dominate deployed software and require reasoning from stripped, optimized machine code. This discrepancy raises an important question: can modern LLM agents reason about vulnerabilities in critical COTS binaries? Moti"
+  },
+  "doi:10.48550/arxiv.2605.09461": {
+   "title": "VulTriage: Triple-Path Context Augmentation for LLM-Based Vulnerability Detection",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2605.09461"
+  },
+  "doi:10.48550/arxiv.2606.22581": {
+   "title": "From CVE to CWE: Syscall-Based HIDS Generalisation",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2606.22581"
+  },
+  "doi:10.48550/arxiv.2607.12605": {
+   "title": "Multi-Perspective Agentic Program Repair via Code Property Graphs and Temporal Execution Graphs",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2607.12605"
+  },
+  "doi:10.48550/arxiv.2609.16433": {
+   "title": "Evaluating the NIST Bugs Framework Against CWE as a Successor for Automated Vulnerability Classification",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2609.16433"
+  },
+  "doi:10.48550/arxiv.2609.34963": {
+   "title": "JevVibe: Efficient Classification-Guided Secure Code Generation",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2609.34963"
+  },
+  "doi:10.48550/arxiv.2610.33716": {
+   "title": "VulDec: Vulnerability Detection in Binaries via Neural Decompilation",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2610.33716"
+  },
+  "doi:10.48550/arxiv.2611.19079": {
+   "title": "Using machine learning approaches to classify false-positives generated by static analysis tools - An empirical study using small datasets",
+   "year": 2026,
+   "doi": "10.48550/arxiv.2611.19079"
+  },
+  "doi:10.5281/zenodo.17861560": {
+   "title": "Using machine learning approaches to classify false positives generated by static analysis tools - An empirical study using small datasets - Replication Package",
+   "year": 2025,
+   "doi": "10.5281/zenodo.17861560"
+  },
+  "doi:10.5281/zenodo.19741275": {
+   "title": "A Statement-Level Hierarchical Transformer for CWE Vulnerability Classification in Source Code",
+   "year": 2026,
+   "doi": "10.5281/zenodo.19741275"
+  },
+  "doi:10.5281/zenodo.20088584": {
+   "title": "PatchCheck: A Web Platform for Automated and Human-in-the-Loop Patch Correctness Validation",
+   "year": 2026,
+   "doi": "10.5281/zenodo.20088584"
+  },
+  "doi:10.5281/zenodo.20616823": {
+   "title": "Execution-Guided Prompting for LLM–Based Vulnerability Detection and Localization",
+   "year": 2026,
+   "doi": "10.5281/zenodo.20616823"
+  },
+  "doi:10.5281/zenodo.20624103": {
+   "title": "LLM4PatchCorrect: A Language Model-Based Patch Correctness Assessment Tool for Automated Program Repair",
+   "year": 2026,
+   "doi": "10.5281/zenodo.20624103"
+  },
+  "doi:10.5281/zenodo.20625997": {
+   "title": "Separating Navigation from Generation: How Code Graphs Improve Patch Discovery but Not Patch Correctness in LLM Coding Agents",
+   "year": 2026,
+   "doi": "10.5281/zenodo.20625997"
+  },
+  "doi:10.5281/zenodo.21240149": {
+   "title": "A Real CVE-Backed Benchmark for WordPress Plugin Vulnerability Detection",
+   "year": 2026,
+   "doi": "10.5281/zenodo.21240149"
+  },
+  "doi:10.5281/zenodo.22809121": {
+   "title": "semantic-merge-joern: Semantic Three-Way Merge for Java on Joern's Code Property Graph",
+   "year": 2026,
+   "doi": "10.5281/zenodo.22809121"
+  },
+  "doi:10.5281/zenodo.23792099": {
+   "title": "Artifact for \"Benchmark Leakage in AI-Based Rust Vulnerability Detection: An Empirical Audit of Code Embeddings, Static Analysis, and Dataset Quality\" (IEEE AIxSE 2026)",
+   "year": 2026,
+   "doi": "10.5281/zenodo.23792099"
+  },
+  "doi:10.5281/zenodo.24039329": {
+   "title": "DEFECT CHARACTERISTICS AND AUTOMATED PATCH CORRECTNESS ACROSS C AND JAVA BENCHMARKS",
+   "year": 2023,
+   "doi": "10.5281/zenodo.24039329"
+  },
+  "doi:10.5281/zenodo.4717348": {
+   "title": "The dataset of the paper titled \"Context-Aware Code Change Embedding for Better Patch Correctness Assessment\"",
+   "year": 2021,
+   "doi": "10.5281/zenodo.4717348"
+  },
+  "doi:10.5281/zenodo.7475915": {
+   "title": "Materials for \"Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning\"",
+   "year": 2022,
+   "doi": "10.5281/zenodo.7475915"
+  },
+  "doi:10.56975/ijrti.v10i8.205645": {
+   "title": "Designing a Scalable Vulnerability Management Lifecycle Using CVSS v3 and CWE Classification",
+   "year": 2025,
+   "doi": "10.56975/ijrti.v10i8.205645"
+  },
+  "doi:10.58532/nbennur3439c2": {
+   "title": "CODESENTINEL-AI: CONTEXT-AWARE DEEP LEARNING FOR AUTOMATED SOFTWARE VULNERABILITY DETECTION AND CWE CLASSIFICATION",
+   "year": 2026,
+   "doi": "10.58532/nbennur3439c2"
+  },
+  "doi:10.6084/m9.figshare.30994396": {
+   "title": "Scalable Vulnerability Classification: Siamese Network with LLMs for CVE-CWE Mapping",
+   "year": 2026,
+   "doi": "10.6084/m9.figshare.30994396"
+  },
+  "doi:10.6084/m9.figshare.32885981": {
+   "title": "JavaVulBench: A Java Vulnerability Benchmark with Realistic Splits, a Unified Multi-Backend Harness, and a Leakage-Aware Evaluation Mode",
+   "year": 2026,
+   "doi": "10.6084/m9.figshare.32885981"
+  },
+  "doi:10.63336/eureka.47": {
+   "title": "Jailbreaking and Mitigation of Vulnerabilities in Large Language Models",
+   "year": 2026,
+   "doi": "10.63336/eureka.47"
+  },
+  "doi:10.66238/smsrj.v4i1.48": {
+   "title": "Leakage-Safe Benchmarks for Financial Stress Early Warning and Risk Forecasting",
+   "year": 2026,
+   "doi": "10.66238/smsrj.v4i1.48"
+  },
+  "doi:10.71317/kjard.2.11.2026.1093": {
+   "title": "Graph Neural Networks for Interprocedural Vulnerability Detection Using Software Dependency and Program-Flow Graphs",
+   "year": 2026,
+   "doi": "10.71317/kjard.2.11.2026.1093"
+  },
+  "doi:10.71465/ajainn3632": {
+   "title": "Structural Prompt Variants and Their Impact on LLM-Based Vulnerability Detection Accuracy",
+   "year": 2026,
+   "doi": "10.71465/ajainn3632"
+  },
+  "openalex:W7113752763": {
+   "title": "An approach for vulnerability detection in web applications using graph neural networks and transformers",
+   "year": 2024,
+   "doi": ""
+  },
+  "openalex:W7137578551": {
+   "title": "Software vulnerability detection via graph neural networks",
+   "year": 2024,
+   "doi": ""
+  },
+  "openalex:W7155248805": {
+   "title": "VulnDetect AI: reducing false positives in static vulnerability detection through LLM-enhanced multi-agent analysis",
+   "year": 2026,
+   "doi": ""
+  },
+  "openalex:W7197134613": {
+   "title": "LLM Agents for Bug Localization in Cloud-Native Network Functions via Code Property Graphs",
+   "year": 2026,
+   "doi": "",
+   "abstract": "LLM agents have become increasingly capable of automating software development processes, including debugging. Bug localization requires the ability to navigate codebases efficiently and understand their structure and functionality on repository-level. Graph-based approaches have gained traction for modeling codebases for LLM agents to capture program structure across files. The code property grap"
+  }
+ }
+}

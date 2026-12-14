@@ -14,3 +14,6 @@ a2a_cards/
 *.npy
 *.egg-info/
 .DS_Store
+# milvus-lite 的本地库是一个目录，几十 MB，本地重建即可
+*.db/
+milvus_*.db

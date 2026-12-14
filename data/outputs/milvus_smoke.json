@@ -1,0 +1,72 @@
+{
+ "summary": {
+  "chunks": 43887,
+  "dim": 384,
+  "facets": 10,
+  "mean_overlap@20": 1.0,
+  "recall@20_local": 0.4,
+  "recall@20_milvus": 0.4
+ },
+ "rows": [
+  {
+   "facet": "T01-F0",
+   "recall@20_local": 0.5,
+   "recall@20_milvus": 0.5,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T01-F2",
+   "recall@20_local": 0.5,
+   "recall@20_milvus": 0.5,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T02-F0",
+   "recall@20_local": 0.0,
+   "recall@20_milvus": 0.0,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T02-F5",
+   "recall@20_local": 0.5,
+   "recall@20_milvus": 0.5,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T03-F0",
+   "recall@20_local": 0.5,
+   "recall@20_milvus": 0.5,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T03-F2",
+   "recall@20_local": 0.5,
+   "recall@20_milvus": 0.5,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T04-F0",
+   "recall@20_local": 0.5,
+   "recall@20_milvus": 0.5,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T04-F6",
+   "recall@20_local": 0.5,
+   "recall@20_milvus": 0.5,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T05-F0",
+   "recall@20_local": 0.0,
+   "recall@20_milvus": 0.0,
+   "overlap@20": 1.0
+  },
+  {
+   "facet": "T05-F7",
+   "recall@20_local": 0.5,
+   "recall@20_milvus": 0.5,
+   "overlap@20": 1.0
+  }
+ ]
+}

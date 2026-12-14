@@ -143,18 +143,22 @@ class MilvusStore:
         embedder = embedder or embed_mod.get_embedder(config.EMBED_MODEL)
         vectors = embedder.encode([r["text"] for r in records])
         self.dim = int(vectors.shape[1])
-        self._ensure()
-        rows = [
-            [
-                r["chunk_id"], r["paper_id"], r["section"], r["text"][:60000],
-                int(r.get("year") or 0), bool(r.get("is_survey", False)), vec.tolist(),
-            ]
-            for r, vec in zip(records, vectors)
+        self.load()
+        # pymilvus 3.x 的 insert 走**列式**：外面是 7 个字段列表，不是一个行列表。
+        # 按行传会报 "expect 7 list, got N"——这个分支以前从没跑过，第一次实跑就撞上了。
+        cols = [
+            [r["chunk_id"] for r in records],
+            [r["paper_id"] for r in records],
+            [r["section"] for r in records],
+            [r["text"][:60000] for r in records],
+            [int(r.get("year") or 0) for r in records],
+            [bool(r.get("is_survey", False)) for r in records],
+            [vec.tolist() for vec in vectors],
         ]
-        self.collection.insert(rows)
+        self.collection.insert(cols)
         self.collection.flush()
         self.collection.load()
-        return {"chunks": len(rows), "dim": self.dim, "collection": self.name}
+        return {"chunks": len(records), "dim": self.dim, "collection": self.name}
 
     def load(self) -> "MilvusStore":
         self._ensure()
